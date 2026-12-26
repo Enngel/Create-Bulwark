@@ -1,0 +1,31 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.en001.bulwark.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.en001.bulwark.compat.BulwarkMixinPlugin",
+  "mixins": [
+    "riftborne.RiftJumpMixin",
+    "vanilla.ArrowAccess",
+    "vanilla.ExplosionDropMixin",
+    "ntgl.NtglProjectileMixin",
+    "cbc.MissileRackRecursionMixin",
+    "cbc.HeShellDetonationMixin",
+    "cec.CecLaserMixin",
+    "mowzie.SolarBeamMixin",
+    "mowzie.SunstrikeMixin",
+    "create.ContraptionShieldMixin",
+    "vanilla.LevelRainMixin",
+    "vanilla.ServerLevelWeatherMixin",
+    "vanilla.FlowingFluidMixin",
+    "optical.OpticalBeamMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "client": [
+    "vanilla.client.LevelRendererRainMixin",
+    "xaero.client.WorldMapHighlighterRegistryMixin",
+    "xaero.client.MinimapHighlighterRegistryMixin"
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/small_shield_generator.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/small_shield_generator",
+    "particle": "create_bulwark:block/machine/small_shield_generator"
+  },
+  "elements": [
+    {
+      "name": "crystal_body",
+      "from": [
+        5.5,
+        7,
+        5.5
+      ],
+      "to": [
+        10.5,
+        11.5,
+        10.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          10,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            11.25,
+            4.75,
+            12.5,
+            6
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            11.25,
+            4.75,
+            12.5,
+            6
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            11.25,
+            4.75,
+            12.5,
+            6
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            4.75,
+            12.5,
+            6
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13,
+            4.75,
+            14.25,
+            6
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0.25,
+            7.75,
+            1.5,
+            9
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "crystal_foot",
+      "from": [
+        6.5,
+        5,
+        6.5
+      ],
+      "to": [
+        9.5,
+        6,
+        9.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          10,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1.75,
+            12.75,
+            2.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            1.75,
+            12.75,
+            2.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            1.75,
+            12.75,
+            2.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            1.75,
+            12.75,
+            2.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            1,
+            9.5,
+            1.75,
+            10.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "crystal_lower",
+      "from": [
+        6,
+        6,
+        6
+      ],
+      "to": [
+        10,
+        7,
+        10
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          10,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0.25,
+            12.75,
+            1.25,
+            13
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0.25,
+            12.75,
+            1.25,
+            13
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0.25,
+            12.75,
+            1.25,
+            13
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.25,
+            12.75,
+            1.25,
+            13
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            12.25,
+            7.75,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            13.75,
+            7.75,
+            14.75,
+            8.75
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "crystal_shoulder",
+      "from": [
+        6.5,
+        13,
+        6.5
+      ],
+      "to": [
+        9.5,
+        14.5,
+        9.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          10,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            11.25,
+            9.5,
+            12,
+            10
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            11.25,
+            9.5,
+            12,
+            10
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            11.25,
+            9.5,
+            12,
+            10
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            9.5,
+            12,
+            10
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            1,
+            9.5,
+            1.75,
+            10.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "crystal_tip",
+      "from": [
+        7.25,
+        14.5,
+        7.25
+      ],
+      "to": [
+        8.75,
+        16,
+        8.75
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          10,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            14.5,
+            9.5,
+            15,
+            10
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            14.5,
+            9.5,
+            15,
+            10
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            14.5,
+            9.5,
+            15,
+            10
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            14.5,
+            9.5,
+            15,
+            10
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            11,
+            0.75,
+            11.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "crystal_upper",
+      "from": [
+        6,
+        11.5,
+        6
+      ],
+      "to": [
+        10,
+        13,
+        10
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          10,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.75,
+            9.5,
+            10.75,
+            10
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            9.75,
+            9.5,
+            10.75,
+            10
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            9.75,
+            9.5,
+            10.75,
+            10
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            9.75,
+            9.5,
+            10.75,
+            10
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            12.25,
+            7.75,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

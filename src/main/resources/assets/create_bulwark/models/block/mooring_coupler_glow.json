@@ -1,0 +1,112 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/mooring_coupler.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/mooring_coupler",
+    "particle": "create_bulwark:block/machine/mooring_coupler"
+  },
+  "elements": [
+    {
+      "name": "lamp_bottom_glow",
+      "from": [
+        6,
+        1,
+        10
+      ],
+      "to": [
+        10,
+        3,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            10,
+            3,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            2,
+            10,
+            3,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            2,
+            10,
+            3,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            9,
+            6,
+            10,
+            7
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "lamp_top_glow",
+      "from": [
+        6,
+        13,
+        10
+      ],
+      "to": [
+        10,
+        15,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            10,
+            3,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            2,
+            10,
+            3,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            2,
+            10,
+            3,
+            10.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            10.5,
+            6,
+            11.5,
+            7
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

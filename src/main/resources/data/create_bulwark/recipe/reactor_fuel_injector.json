@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "IPI",
+    "ICI"
+  ],
+  "key": {
+    "F": {
+      "item": "create:andesite_funnel"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "P": {
+      "item": "minecraft:piston"
+    },
+    "C": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:reactor_fuel_injector",
+    "count": 1
+  }
+}

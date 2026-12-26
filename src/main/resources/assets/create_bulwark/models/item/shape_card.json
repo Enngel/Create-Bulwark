@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "create_bulwark:item/shape_card"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "create_bulwark:shape": 0.015625
+      },
+      "model": "create_bulwark:card/shape/dome"
+    },
+    {
+      "predicate": {
+        "create_bulwark:shape": 0.03125
+      },
+      "model": "create_bulwark:card/shape/bubble"
+    },
+    {
+      "predicate": {
+        "create_bulwark:shape": 0.046875
+      },
+      "model": "create_bulwark:card/shape/hull_skin"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/threat_relay.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/threat_relay",
+    "particle": "create_bulwark:block/machine/threat_relay"
+  },
+  "elements": [
+    {
+      "name": "scope_lit_e",
+      "from": [
+        13.52,
+        3,
+        4
+      ],
+      "to": [
+        13.54,
+        8,
+        12
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          13.5,
+          3,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            7.75,
+            7,
+            9.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "scope_lit_n",
+      "from": [
+        4,
+        3,
+        2.46
+      ],
+      "to": [
+        12,
+        8,
+        2.48
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          3,
+          2.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.75,
+            7,
+            9.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "scope_lit_s",
+      "from": [
+        4,
+        3,
+        13.52
+      ],
+      "to": [
+        12,
+        8,
+        13.54
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          3,
+          13.5
+        ]
+      },
+      "faces": {
+        "south": {
+          "uv": [
+            7.75,
+            7,
+            9.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "scope_lit_w",
+      "from": [
+        2.46,
+        3,
+        4
+      ],
+      "to": [
+        2.48,
+        8,
+        12
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          2.5,
+          3,
+          8
+        ]
+      },
+      "faces": {
+        "west": {
+          "uv": [
+            7.75,
+            7,
+            9.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

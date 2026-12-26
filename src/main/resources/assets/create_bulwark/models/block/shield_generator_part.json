@@ -1,0 +1,6 @@
+{
+  "textures": {
+    "particle": "create_bulwark:block/machine/big_shield_generator"
+  },
+  "elements": []
+}

@@ -1,0 +1,865 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/regenerator_coil.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/regenerator_coil",
+    "particle": "create_bulwark:block/machine/regenerator_coil"
+  },
+  "elements": [
+    {
+      "name": "regenerator_coil_w3__pack_6_a",
+      "from": [
+        2.2,
+        3,
+        5.597561338236049
+      ],
+      "to": [
+        13.8,
+        5.5,
+        10.402438661763952
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            9,
+            3.25,
+            9.625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            9,
+            6.75,
+            9.625
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_6_b1",
+      "from": [
+        5.597561338236049,
+        3,
+        2.2
+      ],
+      "to": [
+        10.402438661763952,
+        5.5,
+        5.597561338236049
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.5,
+            9.875,
+            15.75,
+            10.375
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0.25,
+            10.625,
+            1.5,
+            11.125
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_6_b2",
+      "from": [
+        5.597561338236049,
+        3,
+        10.402438661763952
+      ],
+      "to": [
+        10.402438661763952,
+        5.5,
+        13.8
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.5,
+            9.875,
+            15.75,
+            10.375
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0.25,
+            10.625,
+            1.5,
+            11.125
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_6_c",
+      "from": [
+        2.2,
+        3.03,
+        5.597561338236049
+      ],
+      "to": [
+        13.8,
+        5.47,
+        10.402438661763952
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          4.25,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            9,
+            3.25,
+            9.625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            9,
+            6.75,
+            9.625
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_6_d",
+      "from": [
+        5.597561338236049,
+        3.06,
+        2.2
+      ],
+      "to": [
+        10.402438661763952,
+        5.44,
+        13.8
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          4.25,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            2,
+            4.25,
+            3.25,
+            5.75
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            4.25,
+            5,
+            5.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_13_a",
+      "from": [
+        2.2,
+        6.5,
+        5.597561338236049
+      ],
+      "to": [
+        13.8,
+        9.5,
+        10.402438661763952
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            9,
+            3.25,
+            9.625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            9,
+            6.75,
+            9.625
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_13_b1",
+      "from": [
+        5.597561338236049,
+        6.5,
+        2.2
+      ],
+      "to": [
+        10.402438661763952,
+        9.5,
+        5.597561338236049
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.5,
+            9.875,
+            15.75,
+            10.375
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0.25,
+            10.625,
+            1.5,
+            11.125
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_13_b2",
+      "from": [
+        5.597561338236049,
+        6.5,
+        10.402438661763952
+      ],
+      "to": [
+        10.402438661763952,
+        9.5,
+        13.8
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.5,
+            9.875,
+            15.75,
+            10.375
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0.25,
+            10.625,
+            1.5,
+            11.125
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_13_c",
+      "from": [
+        2.2,
+        6.53,
+        5.597561338236049
+      ],
+      "to": [
+        13.8,
+        9.47,
+        10.402438661763952
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            9,
+            3.25,
+            9.625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            9,
+            6.75,
+            9.625
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_13_d",
+      "from": [
+        5.597561338236049,
+        6.56,
+        2.2
+      ],
+      "to": [
+        10.402438661763952,
+        9.44,
+        13.8
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            2,
+            4.25,
+            3.25,
+            5.75
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            4.25,
+            5,
+            5.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_21_a",
+      "from": [
+        2.2,
+        10.5,
+        5.597561338236049
+      ],
+      "to": [
+        13.8,
+        13.25,
+        10.402438661763952
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            9,
+            3.25,
+            9.625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            9,
+            6.75,
+            9.625
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_21_b1",
+      "from": [
+        5.597561338236049,
+        10.5,
+        2.2
+      ],
+      "to": [
+        10.402438661763952,
+        13.25,
+        5.597561338236049
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.5,
+            9.875,
+            15.75,
+            10.375
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0.25,
+            10.625,
+            1.5,
+            11.125
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_21_b2",
+      "from": [
+        5.597561338236049,
+        10.5,
+        10.402438661763952
+      ],
+      "to": [
+        10.402438661763952,
+        13.25,
+        13.8
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.5,
+            9.875,
+            15.75,
+            10.375
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0.25,
+            10.625,
+            1.5,
+            11.125
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_21_c",
+      "from": [
+        2.2,
+        10.53,
+        5.597561338236049
+      ],
+      "to": [
+        13.8,
+        13.22,
+        10.402438661763952
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          11.875,
+          8
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            9,
+            3.25,
+            9.625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            9,
+            6.75,
+            9.625
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "regenerator_coil_w3__pack_21_d",
+      "from": [
+        5.597561338236049,
+        10.56,
+        2.2
+      ],
+      "to": [
+        10.402438661763952,
+        13.19,
+        13.8
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          11.875,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            5.5,
+            11.375,
+            6.75,
+            11.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            2,
+            4.25,
+            3.25,
+            5.75
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3.75,
+            4.25,
+            5,
+            5.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 12,
+        "sky_light": 12,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

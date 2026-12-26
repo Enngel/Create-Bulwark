@@ -1,0 +1,28 @@
+{
+  "name": "Ordenadores",
+  "icon": "create_bulwark:signal_interface",
+  "category": "create_bulwark:control",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Con $(item)CC: Tweaked$(), un ordenador o módem con cable en el generador, el ancla de campo, la interfaz de señales, el enlace de campo, el sensor de impactos o el relé de amenazas encuentra un periférico $(thing)bulwark_field$(). $(thing)getStatus()$() lo da todo en una llamada: estado, integridad, energía, calor...$(br2)local f = peripheral.find(\"bulwark_field\")$(br)print(f.getStatus().state)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cualquier ordenador puede leer lo que muestran las gafas. Para $(thing)controlar$() un campo, o leer quién lo atacó, necesita tu permiso: el programa llama a $(thing)requestControl()$() y tú, o alguien de tu confianza, pulsa $(thing)Permitir$() en el chat. La $(item)Mesa del arquitecto de campo$() muestra los ordenadores permitidos en $(thing)Acceso al campo$(); $(thing)Revocar$() lo anula."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Órdenes: setStandby, setSize, setStyle, setShieldType, setSideOpen, boostSide, y setPower, setProtocol, setPassage.$(br2)Las tres últimas se quedan como un ajuste de la mesa. Las demás terminan al apagar el ordenador o separarlo del campo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Eventos: bulwark_hit, _state, _online, _collapse, _rescued, _hostile, _low_energy, _heat, _sector, _perk, _protocol, _connected y _access. Un programa que llama al campo y espera eventos necesita ambas cosas en $(thing)parallel$(): los eventos que llegan durante una llamada se pierden.$(br2)Todo ordenador trae cinco programas listos: $(thing)bulwark status_monitor$(), redstone_alarm, base_defence, energy_manager y ship_panel. $(thing)help bulwark$() explica el resto."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un ordenador en la consola de un $(l:create_bulwark:field_reactor)Reactor de Campo$(/l) encuentra $(thing)bulwark_reactor$(). Lee isFormed, getState, getTemperature, getLevel, getOutput, getMaxOutput, getFuel, getCoolant, getFouling, getLimit e isScrammed.$(br2)setLimit, scram, start y reset necesitan el permiso de los campos que alimenta, como cualquier otra orden: canControl, requestControl."
+    }
+  ]
+}

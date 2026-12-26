@@ -1,0 +1,37 @@
+{
+  "name": "Field Anchor",
+  "icon": "create_bulwark:field_anchor",
+  "category": "create_bulwark:basics",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_anchor",
+      "text": "A portable generator for places without one: a building site, a mine, a camp. $(thing)1,500 integrity$(), radius $(thing)2 to 12 blocks$() (5 by default), strength x1. It takes no furnace fuel, no cables and no modules, and does not join a Field Bus. Right-click it to set its radius."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)The line.$() Right-click a generator with the anchor in hand, then place the anchor within $(thing)96 blocks$() of it. It draws its FE from that generator and copies its look, passage rules, frequency and protocol. The line loses more the longer it is, up to $(thing)half$() at full range. The generator must have its own field up, and always keeps half of its store for itself. Sneak and right-click in the air to remove the link."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Who feeds how many.$() Small: 1 anchor. Hull and Medium: 2. Big: 4. Large: 6. Gigantic: 8. The oldest anchors go first. You can link to your own generators and to those of players who trust you. An anchor cannot feed another anchor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)When the line is cut$() (generator broken, collapsed, unloaded, too far away) the anchor tells you, its lamp turns orange, and it goes on with its own store: about nine minutes at radius 5. Under a minute left, it beeps. Then the field switches off without a collapse, and comes back when there is energy again."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Emergency Cells.$() Put them in by hand, or with a funnel or hopper. The anchor opens one when the line is cut and its store falls below half; at radius 5 a cell lasts more than five minutes. A hopper takes the spent cells out, and an Emergency Rack charges them again. Sneak and right-click with an empty hand to take cells out yourself."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Moving it.$() Sneak and right-click with a wrench to pack it up: it keeps its link, radius and charge, so you can fill it at home and carry the energy out. On a ship or vehicle of up to $(thing)24 blocks$() per side it covers the whole vehicle. If the generator moves with a ship, the line follows it."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)The lamp.$() Blue: supplied. Yellow: on its own, by choice. Orange: the line is cut. Red: out of energy, or the vehicle is too large. Goggles tell you which, and how long the store lasts.$(br2)$(thing)Redstone.$() A signal switches the anchor off. A Service Meter gives a signal while time is paid, so to sell an anchor's protection put a redstone torch between the two."
+    }
+  ]
+}

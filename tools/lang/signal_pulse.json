@@ -1,0 +1,12 @@
+{
+  "en_us": {
+    "create_bulwark.signal.level": "Signal Interface: level mode (power holds standby)",
+    "create_bulwark.signal.pulse_enabled": "Signal Interface: pulse mode, field allowed to run",
+    "create_bulwark.signal.pulse_standby": "Signal Interface: pulse mode, standby latched"
+  },
+  "es_es": {
+    "create_bulwark.signal.level": "Interfaz de señales: modo nivel (la señal mantiene la espera)",
+    "create_bulwark.signal.pulse_enabled": "Interfaz de señales: modo pulso, campo habilitado",
+    "create_bulwark.signal.pulse_standby": "Interfaz de señales: modo pulso, espera fijada"
+  }
+}

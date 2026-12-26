@@ -1,0 +1,13 @@
+{
+  "name": "Proyector de patrones",
+  "icon": "create_bulwark:pattern_projector",
+  "category": "create_bulwark:modules",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:pattern_projector",
+      "text": "Decide el $(thing)aspecto$() del campo: mete una $(item)Tarjeta de estilo$() y el campo toma el estilo de la tarjeta. El color, la intensidad, la velocidad y la escala de textura (solo aspecto) se ajustan en la $(item)Mesa del arquitecto de campo$(), pestaña $(thing)Aspecto$(). Agachado y con la mano vacía, sacas la tarjeta."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Tipos de escudo",
+  "description": "Cambia la forma del campo: cada tipo tiene ventajas y desventajas.",
+  "icon": "create_bulwark:shape_lens",
+  "sortnum": 4
+}

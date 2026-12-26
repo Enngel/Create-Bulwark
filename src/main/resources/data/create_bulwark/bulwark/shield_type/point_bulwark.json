@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "order": 13,
+  "coverage": "local",
+  "shape": {
+    "ground": "sphere",
+    "ship": "sphere",
+    "max_radius": 3
+  },
+  "modifiers": {
+    "integrity": 0.5,
+    "regen": 2.0,
+    "sustain": 1.0,
+    "spool": 0.6
+  },
+  "resist": {},
+  "style": "create_bulwark:glass_bubble",
+  "enabled": false,
+  "fallback": "create_bulwark:bubble"
+}

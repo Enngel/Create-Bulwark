@@ -1,0 +1,46 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+render 16
+cmd fill -60 -60 -40 -51 -50 -31 minecraft:stone_bricks hollow
+cmd fill -57 -58 -40 -54 -52 -40 minecraft:light_blue_stained_glass
+cmd fill -30 -60 -55 -21 -43 -46 minecraft:polished_andesite hollow
+cmd fill -27 -58 -55 -24 -45 -55 minecraft:light_blue_stained_glass
+cmd fill 20 -60 -60 29 -36 -51 minecraft:bricks hollow
+cmd fill 20 -57 -60 29 -38 -51 minecraft:light_blue_stained_glass replace minecraft:bricks
+cmd fill 55 -60 -30 64 -46 -21 minecraft:stone_bricks hollow
+cmd fill 58 -58 -30 61 -48 -30 minecraft:light_blue_stained_glass
+cmd fill 60 -60 25 69 -39 34 minecraft:polished_andesite hollow
+cmd fill 63 -58 25 66 -41 25 minecraft:light_blue_stained_glass
+cmd fill 25 -60 55 34 -49 64 minecraft:bricks hollow
+cmd fill 25 -57 55 34 -51 64 minecraft:light_blue_stained_glass replace minecraft:bricks
+cmd fill -20 -60 60 -11 -42 69 minecraft:stone_bricks hollow
+cmd fill -17 -58 60 -14 -44 60 minecraft:light_blue_stained_glass
+cmd fill -55 -60 30 -46 -35 39 minecraft:polished_andesite hollow
+cmd fill -52 -58 30 -49 -37 30 minecraft:light_blue_stained_glass
+cmd fill -3 -61 -3 3 -61 3 minecraft:redstone_block
+cam 9 -52 9 0 -60 0
+wait 6
+cmd setblock 0 -60 0 create_bulwark:gigantic_shield_generator
+fe 0 -60 0 2000000000
+wait 260
+cmd bulwark setintegrity 100
+wait 160
+cam 12 -53 12 0 -58 0
+wait 40
+snap i_machine
+cam 30 -40 38 0 -54 0
+wait 60
+snap i_inside
+cam 210 -15 190 0 -40 0
+wait 100
+snap i_far
+perf giant_far 60
+cmd summon minecraft:tnt 80 0 60 {fuse:1}
+wait 6
+snap i_hit

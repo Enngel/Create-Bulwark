@@ -1,0 +1,25 @@
+{
+  "name": "Medium Shield Generator",
+  "icon": "create_bulwark:medium_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:medium_shield_generator",
+      "text": "$(thing)8,000 integrity$() and $(thing)3 %/s$() regeneration, strength up to $(thing)x5$(), radius $(thing)8 to 96 blocks$() (16 by default), up to $(thing)16 modules$(). Cost factor $(thing)0.70$(): each class above pays less for the same shield, each class below more."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is a $(thing)1 x 1 x 2$() machine: it needs the block above free. Every block of it is the generator: redstone on any outer face switches it on, and FE cables, funnels, goggles, Display Links and computers work on any of them. Breaking any block drops the generator; the modules on its bus stay where they are."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Power$(): a bare generator at x1 on its largest radius draws about $(thing)58,524 FE/t$(); at full strength with every slot on matrices about $(thing)1,308,633 FE/t$(). Its body takes up to 5,000 FE per tick; every $(item)Field Energy Port$() on its bus adds its own rate. After a collapse: 5 s down, then 3 s of cold start in which the field is already up and rebuilds its integrity."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Craft: top: $(item)Sturdy Sheets$() + $(item)Field Coils$(); middle: $(item)Precision Mechanisms$() + $(item)the Small Shield Generator$(); bottom: $(item)Sturdy Sheets$() + $(item)Brass Casing$()."
+    }
+  ]
+}

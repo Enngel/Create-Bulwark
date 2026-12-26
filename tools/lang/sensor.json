@@ -1,0 +1,22 @@
+{
+  "en_us": {
+    "block.create_bulwark.field_impact_sensor": "Field Impact Sensor",
+    "create_bulwark.module.impact_sensor": "Field Impact Sensor",
+    "create_bulwark.sensor.mode": "Mode: %s",
+    "create_bulwark.sensor.mode.pulse": "Pulse (a short signal per hit, stronger for harder hits)",
+    "create_bulwark.sensor.mode.alarm": "Alarm (stays on 5 s after the last hit)",
+    "create_bulwark.sensor.mode.directional": "Directional (only the face toward the side that was hit)",
+    "create_bulwark.sensor.hits": "Hits detected: %s",
+    "create_bulwark.sensor.side": "Last hit: %s side"
+  },
+  "es_es": {
+    "block.create_bulwark.field_impact_sensor": "Sensor de impactos del campo",
+    "create_bulwark.module.impact_sensor": "Sensor de impactos del campo",
+    "create_bulwark.sensor.mode": "Modo: %s",
+    "create_bulwark.sensor.mode.pulse": "Pulso (una señal corta por impacto, más fuerte cuanto más fuerte el golpe)",
+    "create_bulwark.sensor.mode.alarm": "Alarma (sigue encendido 5 s tras el último impacto)",
+    "create_bulwark.sensor.mode.directional": "Direccional (solo la cara hacia el lado golpeado)",
+    "create_bulwark.sensor.hits": "Impactos detectados: %s",
+    "create_bulwark.sensor.side": "Último impacto: lado %s"
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/reactor_fuel_channel.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/reactor_fuel_channel",
+    "particle": "create_bulwark:block/machine/reactor_fuel_channel"
+  },
+  "elements": [
+    {
+      "name": "pins__pin_nw",
+      "from": [
+        4.25,
+        3,
+        4.25
+      ],
+      "to": [
+        6.75,
+        13,
+        6.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "pins__pin_ne",
+      "from": [
+        9.25,
+        3,
+        4.25
+      ],
+      "to": [
+        11.75,
+        13,
+        6.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "pins__pin_sw",
+      "from": [
+        4.25,
+        3,
+        9.25
+      ],
+      "to": [
+        6.75,
+        13,
+        11.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "pins__pin_se",
+      "from": [
+        9.25,
+        3,
+        9.25
+      ],
+      "to": [
+        11.75,
+        13,
+        11.75
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            9.25,
+            0.5,
+            10,
+            5.5
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

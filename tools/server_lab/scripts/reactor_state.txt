@@ -1,0 +1,8 @@
+wait 3
+expect 1b <- data get block 16 -59 7 Formed
+expect 123456789L <- data get block 16 -59 7 Core.Charge
+expect 5000001L <- data get block 16 -59 7 Core.Buffer
+expect [3-8][0-9][0-9]\. <- data get block 16 -59 7 Core.Temperature
+expect 0.25d <- data get block 16 -59 7 Core.Fouling
+expect 2$ <- data get block 16 -59 7 Core.Trips
+expect count: 5 <- data get block 16 -58 6 Items.Items[0]

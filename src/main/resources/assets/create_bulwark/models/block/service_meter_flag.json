@@ -1,0 +1,148 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/service_meter.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/service_meter",
+    "particle": "create_bulwark:block/machine/service_meter"
+  },
+  "elements": [
+    {
+      "name": "axle",
+      "from": [
+        2,
+        11,
+        4.5
+      ],
+      "to": [
+        3.95,
+        12,
+        5.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.25,
+            12.75,
+            7.75,
+            13
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            12.25,
+            12.75,
+            12.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            7.25,
+            12.75,
+            7.75,
+            13
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            12.25,
+            12.75,
+            12.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8.25,
+            12.75,
+            8.75,
+            13
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            9.25,
+            12.75,
+            9.75,
+            13
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "flag",
+      "from": [
+        0.25,
+        12,
+        4.55
+      ],
+      "to": [
+        3.75,
+        15.95,
+        5.45
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14.75,
+            7.75,
+            15.75,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0.25,
+            10.25,
+            0.5,
+            11.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            14.75,
+            7.75,
+            15.75,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.25,
+            10.25,
+            0.5,
+            11.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            4.25,
+            12.75,
+            5.25,
+            13
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            5.75,
+            12.75,
+            6.75,
+            13
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Ancla de campo",
+  "icon": "create_bulwark:field_anchor",
+  "category": "create_bulwark:basics",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_anchor",
+      "text": "Un generador portátil para sitios que no tienen uno: una obra, una mina, un campamento. $(thing)1.500 de integridad$(), radio $(thing)de 2 a 12 bloques$() (5 por defecto), fuerza x1. No usa combustible, ni cables, ni módulos, y no se une a un Bus de campo. Haz clic derecho para ajustar su radio."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)La línea.$() Haz clic derecho en un generador con el ancla en la mano y colócala a menos de $(thing)96 bloques$(). Recibe su FE de ese generador y copia su aspecto, sus reglas de paso, su frecuencia y su protocolo. La línea pierde más cuanto más larga es, hasta $(thing)la mitad$() a la distancia máxima. El generador debe tener su propio campo activo y siempre se queda con la mitad de su almacén. Agáchate y haz clic derecho al aire para quitar el enlace."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Quién alimenta a cuántas.$() Pequeño: 1 ancla. De casco y Mediano: 2. Grande: 4. Enorme: 6. Gigantesco: 8. Las más antiguas van primero. Puedes enlazar con tus generadores y con los de jugadores que confían en ti. Un ancla no puede alimentar a otra."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Si se corta la línea$() (generador roto, colapsado, sin cargar, demasiado lejos) el ancla te avisa, su lámpara se pone naranja y sigue con su propio almacén: unos nueve minutos con radio 5. Con menos de un minuto, pita. Luego el campo se apaga sin colapsar y vuelve cuando hay energía otra vez."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Células de emergencia.$() Mételas a mano, o con un embudo o una tolva. El ancla abre una cuando se corta la línea y su almacén baja de la mitad; con radio 5 una célula dura más de cinco minutos. Una tolva saca las células gastadas, y un Bastidor de emergencia las vuelve a cargar. Agáchate y haz clic derecho con la mano vacía para sacarlas tú."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Moverla.$() Agáchate y haz clic derecho con una llave inglesa para recogerla: conserva su enlace, radio y carga, así que puedes llenarla en casa y llevarte la energía. En un barco o vehículo de hasta $(thing)24 bloques$() por lado cubre el vehículo entero. Si el generador se mueve con un barco, la línea lo sigue."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)La lámpara.$() Azul: alimentada. Amarilla: por sí sola, porque así la dejaste. Naranja: línea cortada. Roja: sin energía, o el vehículo es demasiado grande. Las gafas te dicen cuál es el caso y cuánto dura el almacén.$(br2)$(thing)Redstone.$() Una señal apaga el ancla. Un Contador de servicio da señal mientras hay tiempo pagado, así que para vender la protección de un ancla pon una antorcha de redstone entre los dos."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Unidad de campo personal",
+  "icon": "create_bulwark:personal_field_unit",
+  "category": "create_bulwark:basics",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:personal_field_unit",
+      "text": "Un campo pequeño para una sola persona. Llévala en la $(thing)mano secundaria$(): ocupa el sitio de un escudo o un tótem, no el de tu armadura. Actúa sobre el daño que atraviesa tu armadura y paga cada punto con su carga."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Carga.$() Una unidad llena guarda $(thing)40.000 de Pulso$(), que absorben 20 corazones de daño en total. Con una $(item)Célula de emergencia$() en la mano principal, haz clic derecho al aire: una célula llena del todo la unidad de la mano secundaria."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protocolos.$() Con la unidad en la mano principal, haz clic derecho para cambiar lo que hace. Se niega durante 10 segundos tras un golpe, así que elige antes del combate.$(br2)$(thing)Reserva$(): absorbe la mitad de cada golpe, hasta 4 corazones. Solo una célula la vuelve a llenar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Red$(): absorbe el 30 % de cada golpe, hasta 2,5 corazones. Dentro de tu propio campo, o del de alguien que confía en ti, se recarga hasta 16.000. Ese campo paga el Pulso, así que necesita Dinamos de campo para dar más que un poco. Se queda con la mitad del suyo y no da nada mientras está caliente. La unidad espera 5 segundos tras un golpe."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Emergencia$(): no hace nada hasta que un golpe te dejaría con menos de 3 corazones. Entonces lo absorbe todo durante 3 segundos, hasta 10 corazones, y descansa un minuto. Mientras una unidad descansa, ninguna otra que lleves se abre, y no se puede cambiar su protocolo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Lo que no detiene:$() caídas, fuego y lava, ahogarse, hambre, veneno y otra magia, el estallido del Warden, el vacío. Una unidad vacía no hace nada: la barra bajo el objeto muestra lo que queda."
+    }
+  ]
+}

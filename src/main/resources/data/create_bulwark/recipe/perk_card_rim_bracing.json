@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "minecraft:iron_bars"
+    },
+    {
+      "tag": "c:plates/iron"
+    }
+  ],
+  "result": {
+    "id": "create_bulwark:perk_card",
+    "count": 1,
+    "components": {
+      "create_bulwark:shield_perk": "create_bulwark:rim_bracing"
+    }
+  }
+}

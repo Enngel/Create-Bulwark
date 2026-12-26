@@ -1,0 +1,106 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/field_anchor.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/field_anchor",
+    "particle": "create_bulwark:block/machine/field_anchor"
+  },
+  "elements": [
+    {
+      "name": "lit__slot_n",
+      "from": [
+        6,
+        8,
+        2.96
+      ],
+      "to": [
+        10,
+        9,
+        3.2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.75,
+            8,
+            4.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "lit__slot_e",
+      "from": [
+        12.8,
+        8,
+        6
+      ],
+      "to": [
+        13.04,
+        9,
+        10
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            3.75,
+            8,
+            4.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "lit__slot_s",
+      "from": [
+        6,
+        8,
+        12.8
+      ],
+      "to": [
+        10,
+        9,
+        13.04
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            3.75,
+            8,
+            4.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "lit__slot_w",
+      "from": [
+        2.960000000000001,
+        8,
+        6
+      ],
+      "to": [
+        3.1999999999999993,
+        9,
+        10
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            3.75,
+            8,
+            4.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

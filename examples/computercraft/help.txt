@@ -1,0 +1,53 @@
+Create: Bulwark fields
+
+Put the computer, or a wired modem, on a block of the field: the generator, a Field Anchor, a Signal Interface, a Field Link,
+an Impact Sensor or a Threat Relay. Then:
+
+  local field = peripheral.find("bulwark_field")
+  print(field.getStatus().state)
+
+Ready programs: bulwark status_monitor, base_defence, redstone_alarm, energy_manager or ship_panel.
+Copy one to change it: cp rom/programs/bulwark/status_monitor.lua mine.lua
+
+PERMISSION
+Any computer may read. Before it can change a field somebody owns, or read who attacked it, the owner or a player they
+trust has to allow it once.
+  canControl()            true when this computer may
+  requestControl()        asks in chat: "allowed", "asked", "waiting", "busy", "refused" or "nobody_here"
+
+READING
+  getStatus()             everything in one table (each call takes a tick, so ask once):
+      connected canControl linked state online integrity maxIntegrity integrityPercent lockout shieldType style size
+      perk perkLevel protocol activeProtocol temperature heatBand pulse pulseCapacity pulseIncome power energy
+      energyCapacity energyUse energyInput energyPaid energyReserve secondsToFall secondsToOverheat cells cellSlots hits
+      collapses sinceHit hostile hostileDistance openSides modules
+      Missing (nil) while there is nothing to tell: energyReserve, secondsToFall, secondsToOverheat, hostileDistance.
+  getModules()            {integrity_matrix = 2, ...}
+  getSectors()            {{side, fill, open, gate, threat}, ...}, nil without sectors
+  getCells()              {{mode, linked, charge = {[slot] = 0-1}}, ...}: the Emergency Racks
+  getDamageLog()          {{tick, type, damage, leaked, sector, source}, ...}: source needs permission
+  getStyles() getShieldTypes() getPassage()
+  Single values too: getState() getIntegrity() getEnergy() getProtocol() getPerk() getSecondsToFall() ...
+
+CONTROL, ends when the computer is switched off or leaves the field
+  setStandby(true)        field down without a penalty
+  setSize(1.5)            0.5 to 3, nil = give it back
+  setStyle("glass_bubble") setShieldType("dome")    nil = give it back
+  setSideOpen("fore", true)    fore aft port starboard top bottom
+  boostSide("port")       3 seconds; needs a Sector Distributor
+  clearCommands()
+CONTROL, stays like a setting at the Architect's Table
+  setPower(1.5)           0.5 to 3
+  setProtocol("fortify")  balanced conservation fortify recovery automatic
+  setPassage("hostile=block,tnt=block")    nil = the normal rules
+
+EVENTS, the name of the peripheral always comes first
+  bulwark_hit name type damage count side       bulwark_state name state before
+  bulwark_online name yes                       bulwark_collapse name total reason
+  bulwark_rescued name rack integrity           bulwark_hostile name yes
+  bulwark_low_energy name yes percent           bulwark_heat name band before
+  bulwark_sector name side open                 bulwark_perk name perk working
+  bulwark_protocol name protocol                bulwark_connected name yes
+  bulwark_access name yes
+Events that arrive while a program waits for a call are lost. Listen in one function and call in another, together in
+parallel.waitForAny: see /rom/programs/bulwark/base_defence.lua.

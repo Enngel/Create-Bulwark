@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "RIR",
+    "MGM",
+    "CBC"
+  ],
+  "key": {
+    "R": {
+      "item": "create_bulwark:resonant_brass_ingot"
+    },
+    "I": {
+      "item": "create_bulwark:integrity_matrix"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "G": {
+      "item": "create_bulwark:medium_shield_generator"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "B": {
+      "item": "create:brass_block"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "create_bulwark:big_shield_generator"
+  }
+}

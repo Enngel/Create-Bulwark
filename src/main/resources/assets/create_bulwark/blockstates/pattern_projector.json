@@ -1,0 +1,57 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "create_bulwark:block/pattern_projector"
+      }
+    },
+    {
+      "when": {
+        "status": "off"
+      },
+      "apply": {
+        "model": "create_bulwark:block/pattern_projector_lamp_off"
+      }
+    },
+    {
+      "when": {
+        "status": "standby"
+      },
+      "apply": {
+        "model": "create_bulwark:block/pattern_projector_lamp_standby"
+      }
+    },
+    {
+      "when": {
+        "status": "active"
+      },
+      "apply": {
+        "model": "create_bulwark:block/pattern_projector_lamp_active"
+      }
+    },
+    {
+      "when": {
+        "status": "strained"
+      },
+      "apply": {
+        "model": "create_bulwark:block/pattern_projector_lamp_strained"
+      }
+    },
+    {
+      "when": {
+        "status": "critical"
+      },
+      "apply": {
+        "model": "create_bulwark:block/pattern_projector_lamp_critical"
+      }
+    },
+    {
+      "when": {
+        "status": "lockout"
+      },
+      "apply": {
+        "model": "create_bulwark:block/pattern_projector_lamp_lockout"
+      }
+    }
+  ]
+}

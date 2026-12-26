@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "order": 2,
+  "coverage": "full",
+  "shape": {
+    "ground": "sphere",
+    "ship": "sphere"
+  },
+  "modifiers": {
+    "integrity": 1.05
+  },
+  "resist": {},
+  "style": "create_bulwark:glass_bubble",
+  "perks": [
+    {
+      "id": "create_bulwark:rebound",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:thermal": 1.5,
+        "create_bulwark:energy": 1.3
+      }
+    },
+    {
+      "id": "create_bulwark:thermal_lining",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:thermal": 0.6,
+        "create_bulwark:energy": 0.8,
+        "create_bulwark:explosive": 1.15
+      },
+      "ability": "cool_hits"
+    },
+    {
+      "id": "create_bulwark:elastic_shell",
+      "cost": 0.5,
+      "resist": {
+        "create_bulwark:piercing": 1.2
+      },
+      "ability": "elastic",
+      "params": {
+        "share": 0.5,
+        "seconds": 6
+      }
+    },
+    {
+      "id": "create_bulwark:resonant_memory",
+      "cost": 1.0,
+      "ability": "memory",
+      "params": {
+        "step": 0.07,
+        "max": 0.42,
+        "window": 10,
+        "first": 1.1
+      }
+    },
+    {
+      "id": "create_bulwark:feather_field",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:impact": 1.25
+      },
+      "ability": "feather",
+      "params": {
+        "pulse": 40
+      }
+    }
+  ]
+}

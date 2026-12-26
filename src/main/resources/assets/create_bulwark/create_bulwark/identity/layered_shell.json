@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "description": "Two nested shells: an outer one with large framed openings, a dimmer finer inner one drifting the other way; the outer one breaks away on layer loss.",
+  "reveal": {
+    "coord": "emitter",
+    "duration": 28,
+    "ease": "ease_out_cubic"
+  },
+  "inner_shell": {
+    "opacity": 0.6
+  },
+  "style_opacity": 0.8,
+  "layers": [
+    {
+      "type": "create_bulwark:grid",
+      "id": "outer_frames",
+      "color": "style",
+      "cell_size": 3.5,
+      "line_width": 0.045,
+      "opacity": 0.27,
+      "shell": 0,
+      "emissive": 0.9
+    },
+    {
+      "type": "create_bulwark:hex_lattice",
+      "id": "inner_mesh",
+      "color": "#AFC9C6",
+      "cell_size": 0.85,
+      "line_width": 0.06,
+      "opacity": 0.19,
+      "shell": 1,
+      "scroll": [
+        -0.03,
+        0.02
+      ]
+    }
+  ],
+  "edge": {
+    "color": "style",
+    "opacity": 0.85,
+    "ground": 0.9,
+    "emissive": 1.0
+  },
+  "reactions": [
+    {
+      "on": "layer_lost",
+      "effects": [
+        {
+          "type": "ripple",
+          "radius": 12,
+          "speed": 14,
+          "thickness": 0.9,
+          "color": "#FFFFFF",
+          "duration": 20,
+          "intensity": 0.5
+        },
+        {
+          "type": "shatter",
+          "fragments": 40
+        }
+      ]
+    },
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "emitter",
+          "duration": 30,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "emitter",
+          "duration": 12,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

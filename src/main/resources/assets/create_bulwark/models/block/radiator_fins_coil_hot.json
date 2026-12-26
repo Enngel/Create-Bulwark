@@ -1,0 +1,160 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/radiator_fins.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/radiator_fins",
+    "particle": "create_bulwark:block/machine/radiator_fins"
+  },
+  "elements": [
+    {
+      "name": "hot_e",
+      "from": [
+        13.01,
+        2.5,
+        3
+      ],
+      "to": [
+        13.03,
+        12.5,
+        13
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            13.25,
+            0.25,
+            15.75,
+            2.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "hot_gauge",
+      "from": [
+        6.5,
+        15.7,
+        7.5
+      ],
+      "to": [
+        9.5,
+        15.72,
+        8.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            7.75,
+            8.75,
+            8.5,
+            9
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "hot_n",
+      "from": [
+        3,
+        2.5,
+        2.97
+      ],
+      "to": [
+        13,
+        12.5,
+        2.99
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13.25,
+            0.25,
+            15.75,
+            2.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "hot_s",
+      "from": [
+        3,
+        2.5,
+        13.01
+      ],
+      "to": [
+        13,
+        12.5,
+        13.03
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            13.25,
+            0.25,
+            15.75,
+            2.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "hot_w",
+      "from": [
+        2.97,
+        2.5,
+        3
+      ],
+      "to": [
+        2.99,
+        12.5,
+        13
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            13.25,
+            0.25,
+            15.75,
+            2.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

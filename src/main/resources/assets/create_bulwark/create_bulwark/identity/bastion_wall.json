@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "rim_sharpen": 2.0,
+  "description": "Aimed flat panel: strong frame, two pylon beams at the sides, wide slow scanlines, brighter base; builds from the pylons inward.",
+  "reveal": {
+    "coord": "polar",
+    "duration": 22,
+    "ease": "ease_in_out_cubic"
+  },
+  "layers": [
+    {
+      "type": "create_bulwark:ribs",
+      "id": "pylons",
+      "color": "style",
+      "mapping": "axial",
+      "count": 1,
+      "line_width": 0.035,
+      "cell_size": 1.0,
+      "opacity": 0.45,
+      "emissive": 0.88
+    },
+    {
+      "type": "create_bulwark:bands",
+      "id": "courses",
+      "color": "#A0BBC4",
+      "mapping": "axial",
+      "count": 1,
+      "line_width": 0.055,
+      "cell_size": 1.7,
+      "opacity": 0.17,
+      "scroll": [
+        0,
+        0.06
+      ],
+      "emissive": 0.7
+    },
+    {
+      "type": "create_bulwark:fill",
+      "id": "footing",
+      "color": "style",
+      "blend": "additive",
+      "opacity": 0.15,
+      "mask": "contact",
+      "mask_min": 0.0,
+      "mask_max": 1.0
+    },
+    {
+      "type": "create_bulwark:fill",
+      "id": "weak_zone",
+      "color": "#FFC46B",
+      "blend": "additive",
+      "mask": "zone",
+      "mask_min": 0.15,
+      "mask_max": 0.9,
+      "opacity": "0.05 + 0.28 * (1 - integrity_pct)",
+      "emissive": 0.9,
+      "pulse": {
+        "speed": 0.35,
+        "amplitude": 0.15
+      }
+    }
+  ],
+  "edge": {
+    "color": "style",
+    "opacity": 0.81,
+    "ground": 0.59,
+    "emissive": 0.95
+  },
+  "weak_zone": {
+    "flare": 1.8
+  },
+  "reactions": [
+    {
+      "on": "hit",
+      "effects": [
+        {
+          "type": "dent",
+          "radius": 3.5,
+          "depth": "clamp(strength * 0.004, 0.06, 0.4)",
+          "duration": 20
+        },
+        {
+          "type": "scorch",
+          "radius": 2.3,
+          "duration": 36,
+          "color": "#C4AB83",
+          "intensity": 0.38
+        }
+      ]
+    },
+    {
+      "on": "weak_zone_hit",
+      "effects": [
+        {
+          "type": "hex_flash",
+          "radius": 2.6,
+          "color": "#FFC46B",
+          "duration": 8,
+          "intensity": 1.6
+        },
+        {
+          "type": "ripple",
+          "radius": 4.16,
+          "speed": 9,
+          "thickness": 0.5,
+          "color": "#FFC46B",
+          "duration": 12,
+          "intensity": 1.1
+        }
+      ]
+    },
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 26,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 12,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

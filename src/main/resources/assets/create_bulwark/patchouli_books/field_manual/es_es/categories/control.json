@@ -1,0 +1,6 @@
+{
+  "name": "Control y automatización",
+  "description": "Redstone, cabinas, pantallas y radar.",
+  "icon": "create_bulwark:signal_interface",
+  "sortnum": 3
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "ECE",
+    " S "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:spyglass"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "S": {
+      "item": "create_bulwark:field_coil"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:shape_lens",
+    "count": 1
+  }
+}

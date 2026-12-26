@@ -1,0 +1,53 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+cmd place template minecraft:village/plains/houses/plains_small_house_1 -20 -61 -4
+cmd place template minecraft:village/plains/houses/plains_medium_house_1 -14 -61 9
+cmd place template minecraft:village/plains/houses/plains_library_1 9 -61 -16
+cmd place template minecraft:village/plains/houses/plains_temple_3 12 -61 6
+cmd place template minecraft:village/plains/houses/plains_small_house_4 -8 -61 -20
+cmd place template minecraft:village/plains/houses/plains_large_farm_1 -26 -61 6
+cmd place template minecraft:village/plains/houses/plains_tannery_1 2 -61 16
+cmd place template minecraft:village/plains/houses/plains_armorer_house_1 22 -61 -6
+cmd fill -2 -61 -24 1 -61 26 minecraft:dirt_path
+cmd fill -26 -61 -2 28 -61 0 minecraft:dirt_path
+cmd fill -32 -61 -30 34 -55 30 minecraft:oak_planks replace minecraft:jigsaw
+cmd fill -32 -54 -30 34 -48 30 minecraft:oak_planks replace minecraft:jigsaw
+cmd fill -4 -61 -4 4 -61 4 minecraft:stone_bricks
+wait 5
+cam 2.6 -58.5 2.6 0 -60 0
+wait 6
+cmd item replace entity @s weapon.mainhand with create_bulwark:big_shield_generator
+wait 3
+use 0 -61 0 up
+wait 6
+cmd item replace entity @s weapon.mainhand with minecraft:air
+cmd setblock 0 -61 0 minecraft:redstone_block
+cmd bulwark shape create_bulwark:dome
+fe 0 -60 0 50000000
+wait 400
+cmd bulwark setintegrity 100
+cmd bulwark setpulse 100
+cam 10 -55 12 0 -58 0
+wait 40
+snap b_square
+cam 52 -34 50 0 -56 0
+wait 60
+snap b_dome
+cam 47 -42 36 22 -48 16
+wait 30
+cmd summon minecraft:tnt 24 -44 18 {fuse:1}
+cmd summon minecraft:tnt 26 -50 20 {fuse:1}
+wait 6
+snap b_attack
+wait 40
+cmd bulwark setintegrity 100
+cmd time set 18000
+cam 46 -46 40 0 -54 0
+wait 60
+snap b_night

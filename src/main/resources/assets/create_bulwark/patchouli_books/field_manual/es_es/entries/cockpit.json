@@ -1,0 +1,16 @@
+{
+  "name": "Control desde cabina",
+  "icon": "create_bulwark:signal_interface",
+  "category": "create_bulwark:control",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Control desde cabina$() (sin código):$(br)- Encender/apagar: un receptor de Redstone Link junto al generador.$(br)- Espera: un receptor junto a una Interfaz de señales.$(br)Enlázalos con teclados de Aeroworks, Tweaked Controllers, mandos de Create o palancas de Create Connected."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Drive By Wire$(): lleva un cable desde el hub de la cabina al generador o a la Interfaz de señales.$(br2)$(thing)Respuesta$(): un Display Link en el generador o en la Interfaz muestra integridad, estado, carga, temperatura, el mapa de sectores o las reglas de paso en tubos nixie o pantallas."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Gigantic Shield Generator",
+  "icon": "create_bulwark:gigantic_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:gigantic_shield_generator",
+      "text": "$(thing)64,000 integrity$() and $(thing)1.5 %/s$() regeneration, strength up to $(thing)x20$(), radius $(thing)48 to 256 blocks$() (64 by default), up to $(thing)64 modules$(). Cost factor $(thing)0.50$(): the lowest; no class pays less for the same shield."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is a $(thing)5 x 5 x 3$() machine with four fins: the block you aim at becomes the bottom layer, the generator sits one up. Every block of it is the generator: redstone on any outer face switches it on, and FE cables, funnels, goggles, Display Links and computers work on any of them. Breaking any block drops the generator; the modules on its bus stay where they are."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Power$(): a bare generator at x1 on its largest radius draws about $(thing)792,704 FE/t$(); at full strength with every slot on matrices about $(thing)354,507,927 FE/t$(). Its body takes up to 100,000 FE per tick; every $(item)Field Energy Port$() on its bus adds its own rate. After a collapse: 20 s down, then 6 s of cold start in which the field is already up and rebuilds its integrity."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Craft: top: $(item)Netherite Ingots$() + $(item)a Nether Star$(); middle: $(item)Integrity Matrices$() + $(item)the Large Shield Generator$(); bottom: $(item)Netherite Ingots$() + $(item)Blocks of Brass$()."
+    }
+  ]
+}

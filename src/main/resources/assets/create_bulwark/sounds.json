@@ -1,0 +1,603 @@
+{
+  "field.activate": {
+    "subtitle": "subtitles.create_bulwark.field.activate",
+    "sounds": [
+      "create_bulwark:field/activate"
+    ]
+  },
+  "field.deactivate": {
+    "subtitle": "subtitles.create_bulwark.field.deactivate",
+    "sounds": [
+      "create_bulwark:field/deactivate"
+    ]
+  },
+  "field.hit_heavy": {
+    "subtitle": "subtitles.create_bulwark.field.hit_heavy",
+    "sounds": [
+      "create_bulwark:field/hit_heavy1",
+      "create_bulwark:field/hit_heavy2",
+      "create_bulwark:field/hit_heavy3"
+    ]
+  },
+  "field.overflow": {
+    "subtitle": "subtitles.create_bulwark.field.overflow",
+    "sounds": [
+      "create_bulwark:field/overflow"
+    ]
+  },
+  "field.collapse": {
+    "subtitle": "subtitles.create_bulwark.field.collapse",
+    "sounds": [
+      "create_bulwark:field/collapse"
+    ]
+  },
+  "field.online": {
+    "subtitle": "subtitles.create_bulwark.field.online",
+    "sounds": [
+      "create_bulwark:field/online"
+    ]
+  },
+  "field.layer_lost": {
+    "subtitle": "subtitles.create_bulwark.field.layer_lost",
+    "sounds": [
+      "create_bulwark:field/layer_lost"
+    ]
+  },
+  "field.reflect": {
+    "subtitle": "subtitles.create_bulwark.field.reflect",
+    "sounds": [
+      "create_bulwark:field/reflect"
+    ]
+  },
+  "field.hum": {
+    "subtitle": "subtitles.create_bulwark.field.hum",
+    "sounds": [
+      {
+        "name": "create_bulwark:field/hum",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "field.hum_bubble": {
+    "subtitle": "subtitles.create_bulwark.field.hum",
+    "sounds": [
+      {
+        "name": "create_bulwark:field/hum_bubble",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "field.hum_hull": {
+    "subtitle": "subtitles.create_bulwark.field.hum",
+    "sounds": [
+      {
+        "name": "create_bulwark:field/hum_hull",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "field.hum_strained": {
+    "subtitle": "subtitles.create_bulwark.field.hum_strained",
+    "sounds": [
+      {
+        "name": "create_bulwark:field/hum_strained",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "field.hum_critical": {
+    "subtitle": "subtitles.create_bulwark.field.hum_critical",
+    "sounds": [
+      {
+        "name": "create_bulwark:field/hum_critical",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "module.lens_click": {
+    "subtitle": "subtitles.create_bulwark.module.lens_click",
+    "sounds": [
+      "create_bulwark:module/lens_click"
+    ]
+  },
+  "field.low_energy": {
+    "subtitle": "subtitles.create_bulwark.field.low_energy",
+    "sounds": [
+      "create_bulwark:field/low_energy"
+    ]
+  },
+  "field.redistribute": {
+    "subtitle": "subtitles.create_bulwark.field.redistribute",
+    "sounds": [
+      "create_bulwark:field/redistribute"
+    ]
+  },
+  "field.repel": {
+    "subtitle": "subtitles.create_bulwark.field.repel",
+    "sounds": [
+      "create_bulwark:field/repel1",
+      "create_bulwark:field/repel2"
+    ]
+  },
+  "field.body_dome": {
+    "sounds": [
+      {
+        "name": "create_bulwark:field/body_dome1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "create_bulwark:field/body_dome2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "field.body_bubble": {
+    "sounds": [
+      "create_bulwark:field/body_bubble1",
+      "create_bulwark:field/body_bubble2"
+    ]
+  },
+  "field.body_hull": {
+    "sounds": [
+      "create_bulwark:field/body_hull1",
+      "create_bulwark:field/body_hull2"
+    ]
+  },
+  "perk.hit_cap": {
+    "subtitle": "subtitles.create_bulwark.perk.hit_cap",
+    "sounds": [
+      "create_bulwark:perk/hit_cap1",
+      "create_bulwark:perk/hit_cap2"
+    ]
+  },
+  "perk.deep_skirt": {
+    "subtitle": "subtitles.create_bulwark.perk.deep_skirt",
+    "sounds": [
+      "create_bulwark:perk/deep_skirt"
+    ]
+  },
+  "perk.sentry": {
+    "subtitle": "subtitles.create_bulwark.perk.sentry",
+    "sounds": [
+      "create_bulwark:perk/sentry"
+    ]
+  },
+  "perk.hearth": {
+    "subtitle": "subtitles.create_bulwark.perk.hearth",
+    "sounds": [
+      "create_bulwark:perk/hearth"
+    ]
+  },
+  "perk.second_dawn": {
+    "subtitle": "subtitles.create_bulwark.perk.second_dawn",
+    "sounds": [
+      "create_bulwark:perk/second_dawn"
+    ]
+  },
+  "perk.cool_hits": {
+    "subtitle": "subtitles.create_bulwark.perk.cool_hits",
+    "sounds": [
+      "create_bulwark:perk/cool_hits1",
+      "create_bulwark:perk/cool_hits2"
+    ]
+  },
+  "perk.elastic": {
+    "subtitle": "subtitles.create_bulwark.perk.elastic",
+    "sounds": [
+      "create_bulwark:perk/elastic1",
+      "create_bulwark:perk/elastic2"
+    ]
+  },
+  "perk.memory": {
+    "subtitle": "subtitles.create_bulwark.perk.memory",
+    "sounds": [
+      "create_bulwark:perk/memory"
+    ]
+  },
+  "perk.feather": {
+    "subtitle": "subtitles.create_bulwark.perk.feather",
+    "sounds": [
+      "create_bulwark:perk/feather1",
+      "create_bulwark:perk/feather2"
+    ]
+  },
+  "perk.chain_blast": {
+    "subtitle": "subtitles.create_bulwark.perk.chain_blast",
+    "sounds": [
+      "create_bulwark:perk/chain_blast1",
+      "create_bulwark:perk/chain_blast2"
+    ]
+  },
+  "perk.ram_energy": {
+    "subtitle": "subtitles.create_bulwark.perk.ram_energy",
+    "sounds": [
+      "create_bulwark:perk/ram_energy"
+    ]
+  },
+  "perk.slipstream": {
+    "subtitle": "subtitles.create_bulwark.perk.slipstream",
+    "sounds": [
+      "create_bulwark:perk/slipstream"
+    ]
+  },
+  "perk.dock": {
+    "subtitle": "subtitles.create_bulwark.perk.dock",
+    "sounds": [
+      "create_bulwark:perk/dock"
+    ]
+  },
+  "perk.silent": {
+    "subtitle": "subtitles.create_bulwark.perk.silent",
+    "sounds": [
+      "create_bulwark:perk/silent"
+    ]
+  },
+  "perk.silent_end": {
+    "subtitle": "subtitles.create_bulwark.perk.silent_end",
+    "sounds": [
+      "create_bulwark:perk/silent_end"
+    ]
+  },
+  "emergency.cell_in": {
+    "subtitle": "subtitles.create_bulwark.emergency.cell_in",
+    "sounds": [
+      "create_bulwark:emergency/cell_in"
+    ]
+  },
+  "emergency.cell_out": {
+    "subtitle": "subtitles.create_bulwark.emergency.cell_out",
+    "sounds": [
+      "create_bulwark:emergency/cell_out"
+    ]
+  },
+  "emergency.cell_charged": {
+    "subtitle": "subtitles.create_bulwark.emergency.cell_charged",
+    "sounds": [
+      "create_bulwark:emergency/cell_charged"
+    ]
+  },
+  "emergency.discharge": {
+    "subtitle": "subtitles.create_bulwark.emergency.discharge",
+    "sounds": [
+      "create_bulwark:emergency/discharge"
+    ]
+  },
+  "emergency.link_receive": {
+    "subtitle": "subtitles.create_bulwark.emergency.link_receive",
+    "sounds": [
+      "create_bulwark:emergency/link_receive"
+    ]
+  },
+  "mooring.join": {
+    "subtitle": "subtitles.create_bulwark.mooring.join",
+    "sounds": [
+      "create_bulwark:mooring/join"
+    ]
+  },
+  "mooring.release": {
+    "subtitle": "subtitles.create_bulwark.mooring.release",
+    "sounds": [
+      "create_bulwark:mooring/release"
+    ]
+  },
+  "machine.startup": {
+    "subtitle": "subtitles.create_bulwark.machine.startup",
+    "sounds": [
+      "create_bulwark:machine/startup"
+    ]
+  },
+  "machine.shutdown": {
+    "subtitle": "subtitles.create_bulwark.machine.shutdown",
+    "sounds": [
+      "create_bulwark:machine/shutdown"
+    ]
+  },
+  "machine.loop": {
+    "subtitle": "subtitles.create_bulwark.machine.loop",
+    "sounds": [
+      "create_bulwark:machine/loop"
+    ]
+  },
+  "machine.loop_heavy": {
+    "subtitle": "subtitles.create_bulwark.machine.loop",
+    "sounds": [
+      "create_bulwark:machine/loop_heavy"
+    ]
+  },
+  "machine.vent": {
+    "subtitle": "subtitles.create_bulwark.machine.vent",
+    "sounds": [
+      "create_bulwark:machine/vent1",
+      "create_bulwark:machine/vent2"
+    ]
+  },
+  "machine.scram": {
+    "subtitle": "subtitles.create_bulwark.machine.scram",
+    "sounds": [
+      {
+        "name": "create_bulwark:machine/scram",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "machine.link_lost": {
+    "subtitle": "subtitles.create_bulwark.machine.link_lost",
+    "sounds": [
+      "create_bulwark:machine/link_lost"
+    ]
+  },
+  "machine.link_found": {
+    "subtitle": "subtitles.create_bulwark.machine.link_found",
+    "sounds": [
+      "create_bulwark:machine/link_found"
+    ]
+  },
+  "machine.strain": {
+    "subtitle": "subtitles.create_bulwark.machine.strain",
+    "sounds": [
+      "create_bulwark:machine/strain1",
+      "create_bulwark:machine/strain2",
+      "create_bulwark:machine/strain3"
+    ]
+  },
+  "machine.latch": {
+    "subtitle": "subtitles.create_bulwark.machine.latch",
+    "sounds": [
+      "create_bulwark:machine/latch1",
+      "create_bulwark:machine/latch2"
+    ]
+  },
+  "field.impact_light": {
+    "subtitle": "subtitles.create_bulwark.field.impact_light",
+    "sounds": [
+      "create_bulwark:field/impact_light1",
+      "create_bulwark:field/impact_light2",
+      "create_bulwark:field/impact_light3"
+    ]
+  },
+  "field.impact_kinetic": {
+    "subtitle": "subtitles.create_bulwark.field.impact_kinetic",
+    "sounds": [
+      "create_bulwark:field/impact_kinetic1",
+      "create_bulwark:field/impact_kinetic2",
+      "create_bulwark:field/impact_kinetic3"
+    ]
+  },
+  "field.impact_piercing": {
+    "subtitle": "subtitles.create_bulwark.field.impact_piercing",
+    "sounds": [
+      "create_bulwark:field/impact_piercing1",
+      "create_bulwark:field/impact_piercing2",
+      "create_bulwark:field/impact_piercing3"
+    ]
+  },
+  "field.impact_thermal": {
+    "subtitle": "subtitles.create_bulwark.field.impact_thermal",
+    "sounds": [
+      "create_bulwark:field/impact_thermal1",
+      "create_bulwark:field/impact_thermal2"
+    ]
+  },
+  "field.impact_energy": {
+    "subtitle": "subtitles.create_bulwark.field.impact_energy",
+    "sounds": [
+      "create_bulwark:field/impact_energy1",
+      "create_bulwark:field/impact_energy2",
+      "create_bulwark:field/impact_energy3"
+    ]
+  },
+  "field.impact_shrapnel": {
+    "subtitle": "subtitles.create_bulwark.field.impact_shrapnel",
+    "sounds": [
+      "create_bulwark:field/impact_shrapnel1",
+      "create_bulwark:field/impact_shrapnel2"
+    ]
+  },
+  "field.impact_explosive": {
+    "subtitle": "subtitles.create_bulwark.field.impact_explosive",
+    "sounds": [
+      "create_bulwark:field/impact_explosive1",
+      "create_bulwark:field/impact_explosive2"
+    ]
+  },
+  "field.impact_heavy": {
+    "subtitle": "subtitles.create_bulwark.field.hit_heavy",
+    "sounds": [
+      "create_bulwark:field/hit_heavy1",
+      "create_bulwark:field/hit_heavy2",
+      "create_bulwark:field/hit_heavy3"
+    ]
+  },
+  "field.boom_far": {
+    "subtitle": "subtitles.create_bulwark.field.boom_far",
+    "sounds": [
+      {
+        "name": "create_bulwark:field/boom_far1",
+        "attenuation_distance": 96
+      },
+      {
+        "name": "create_bulwark:field/boom_far2",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "field.crackle_near": {
+    "subtitle": "subtitles.create_bulwark.field.crackle_near",
+    "sounds": [
+      "create_bulwark:field/crackle_near1",
+      "create_bulwark:field/crackle_near2"
+    ]
+  },
+  "field.recharge_start": {
+    "subtitle": "subtitles.create_bulwark.field.recharge_start",
+    "sounds": [
+      "create_bulwark:field/recharge_start"
+    ]
+  },
+  "field.recharge_full": {
+    "subtitle": "subtitles.create_bulwark.field.recharge_full",
+    "sounds": [
+      "create_bulwark:field/recharge_full"
+    ]
+  },
+  "field.overheat": {
+    "subtitle": "subtitles.create_bulwark.field.overheat",
+    "sounds": [
+      "create_bulwark:field/overheat1",
+      "create_bulwark:field/overheat2"
+    ]
+  },
+  "field.critical": {
+    "subtitle": "subtitles.create_bulwark.field.critical",
+    "sounds": [
+      "create_bulwark:field/critical"
+    ]
+  },
+  "field.type_change": {
+    "subtitle": "subtitles.create_bulwark.field.type_change",
+    "sounds": [
+      "create_bulwark:field/type_change"
+    ]
+  },
+  "field.leak": {
+    "subtitle": "subtitles.create_bulwark.field.leak",
+    "sounds": [
+      "create_bulwark:field/leak1",
+      "create_bulwark:field/leak2"
+    ]
+  },
+  "field.rain": {
+    "subtitle": "subtitles.create_bulwark.field.rain",
+    "sounds": [
+      "create_bulwark:field/rain1",
+      "create_bulwark:field/rain2",
+      "create_bulwark:field/rain3"
+    ]
+  },
+  "field.impact_light_glass": {
+    "subtitle": "subtitles.create_bulwark.field.impact_light",
+    "sounds": [
+      "create_bulwark:field/glass/impact_light1",
+      "create_bulwark:field/glass/impact_light2",
+      "create_bulwark:field/glass/impact_light3"
+    ]
+  },
+  "field.impact_kinetic_glass": {
+    "subtitle": "subtitles.create_bulwark.field.impact_kinetic",
+    "sounds": [
+      "create_bulwark:field/glass/impact_kinetic1",
+      "create_bulwark:field/glass/impact_kinetic2"
+    ]
+  },
+  "field.impact_shrapnel_glass": {
+    "subtitle": "subtitles.create_bulwark.field.impact_shrapnel",
+    "sounds": [
+      "create_bulwark:field/glass/impact_shrapnel1",
+      "create_bulwark:field/glass/impact_shrapnel2"
+    ]
+  },
+  "field.rain_glass": {
+    "subtitle": "subtitles.create_bulwark.field.rain",
+    "sounds": [
+      "create_bulwark:field/glass/rain1",
+      "create_bulwark:field/glass/rain2",
+      "create_bulwark:field/glass/rain3"
+    ]
+  },
+  "field.impact_light_metal": {
+    "subtitle": "subtitles.create_bulwark.field.impact_light",
+    "sounds": [
+      "create_bulwark:field/metal/impact_light1",
+      "create_bulwark:field/metal/impact_light2",
+      "create_bulwark:field/metal/impact_light3"
+    ]
+  },
+  "field.impact_kinetic_metal": {
+    "subtitle": "subtitles.create_bulwark.field.impact_kinetic",
+    "sounds": [
+      "create_bulwark:field/metal/impact_kinetic1",
+      "create_bulwark:field/metal/impact_kinetic2",
+      "create_bulwark:field/metal/impact_kinetic3"
+    ]
+  },
+  "field.impact_shrapnel_metal": {
+    "subtitle": "subtitles.create_bulwark.field.impact_shrapnel",
+    "sounds": [
+      "create_bulwark:field/metal/impact_shrapnel1",
+      "create_bulwark:field/metal/impact_shrapnel2"
+    ]
+  },
+  "field.impact_explosive_metal": {
+    "subtitle": "subtitles.create_bulwark.field.impact_explosive",
+    "sounds": [
+      "create_bulwark:field/metal/impact_explosive1",
+      "create_bulwark:field/metal/impact_explosive2"
+    ]
+  },
+  "field.impact_light_storm": {
+    "subtitle": "subtitles.create_bulwark.field.impact_light",
+    "sounds": [
+      "create_bulwark:field/storm/impact_light1",
+      "create_bulwark:field/storm/impact_light2",
+      "create_bulwark:field/storm/impact_light3"
+    ]
+  },
+  "field.impact_kinetic_storm": {
+    "subtitle": "subtitles.create_bulwark.field.impact_kinetic",
+    "sounds": [
+      "create_bulwark:field/storm/impact_kinetic1",
+      "create_bulwark:field/storm/impact_kinetic2"
+    ]
+  },
+  "field.impact_energy_storm": {
+    "subtitle": "subtitles.create_bulwark.field.impact_energy",
+    "sounds": [
+      "create_bulwark:field/storm/impact_energy1",
+      "create_bulwark:field/storm/impact_energy2"
+    ]
+  },
+  "field.rain_storm": {
+    "subtitle": "subtitles.create_bulwark.field.rain",
+    "sounds": [
+      "create_bulwark:field/storm/rain1",
+      "create_bulwark:field/storm/rain2",
+      "create_bulwark:field/storm/rain3"
+    ]
+  },
+  "field.impact_light_soft": {
+    "subtitle": "subtitles.create_bulwark.field.impact_light",
+    "sounds": [
+      "create_bulwark:field/soft/impact_light1",
+      "create_bulwark:field/soft/impact_light2"
+    ]
+  },
+  "field.impact_kinetic_soft": {
+    "subtitle": "subtitles.create_bulwark.field.impact_kinetic",
+    "sounds": [
+      "create_bulwark:field/soft/impact_kinetic1",
+      "create_bulwark:field/soft/impact_kinetic2"
+    ]
+  },
+  "field.impact_light_hex": {
+    "subtitle": "subtitles.create_bulwark.field.impact_light",
+    "sounds": [
+      "create_bulwark:field/hex/impact_light1",
+      "create_bulwark:field/hex/impact_light2",
+      "create_bulwark:field/hex/impact_light3"
+    ]
+  },
+  "field.impact_kinetic_hex": {
+    "subtitle": "subtitles.create_bulwark.field.impact_kinetic",
+    "sounds": [
+      "create_bulwark:field/hex/impact_kinetic1",
+      "create_bulwark:field/hex/impact_kinetic2"
+    ]
+  },
+  "field.impact_light_ghost": {
+    "subtitle": "subtitles.create_bulwark.field.impact_light",
+    "sounds": [
+      "create_bulwark:field/ghost/impact_light1",
+      "create_bulwark:field/ghost/impact_light2"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Placa de guarda",
+  "icon": "create_bulwark:ward_plate",
+  "category": "create_bulwark:modules",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:ward_plate",
+      "text": "Marca el único lugar de un campo que debe aguantar. Ponla en el $(item)Bus de campo$(), junto a un motor, una cabina o una puerta. Cada campo puede tener una."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un impacto a menos de 6 bloques de la placa cuesta al campo hasta un 40 % menos, y esa parte la paga el Pulso. Sin Pulso no hay ayuda.$(br2)Funciona mejor con una $(thing)Piel de casco$(), donde el escudo pasa cerca de las máquinas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un campo sano llena poco a poco una pequeña reserva de la placa. Cuando el campo cae, todo se abre menos el lugar junto a la placa. Aguanta hasta 10 segundos, menos si recibe impactos. Después el campo colapsa como siempre. La reserva debe estar al menos medio llena."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:ward_plate",
+      "text": ""
+    }
+  ]
+}

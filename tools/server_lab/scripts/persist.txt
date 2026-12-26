@@ -1,0 +1,39 @@
+include field.txt
+setblock 12 -60 12 create_bulwark:emergency_rack{Cell0:40000.0d,Cell1:12345.0d,Cell2:0.0d,ScrollValue:3,Remote:1b}
+data merge block 8 -60 8 {create_bulwark:{FeStored:1.0e9d,PerkOwed:300.0d,PerkOwedStep:2.5d,PerkDawnAt:9000L}}
+execute positioned 8 -60 8 run bulwark power 150
+execute positioned 8 -60 8 run bulwark setintegrity 80
+expect Power: 1.5d <- data get block 8 -60 8 create_bulwark
+wait 1
+restart
+expect 40000.0d <- data get block 12 -60 12 Cell0
+expect 12345.0d <- data get block 12 -60 12 Cell1
+expect Power: 1.5d <- data get block 8 -60 8 create_bulwark
+expect elastic_shell <- data get block 7 -60 8
+expect state=(ONLINE|STRAINED|CRITICAL) integrity=[1-9] <- execute positioned 8 -60 8 run bulwark inspect
+expect create_bulwark:bubble <- data get block 8 -60 8 create_bulwark.Field
+data merge block 8 -60 8 {create_bulwark:{FeStored:1.0e9d}}
+execute positioned 8 -60 8 run bulwark power 200
+save-all flush
+until 60 Saved the game
+execute positioned 8 -60 8 run bulwark power 50
+execute positioned 8 -60 8 run bulwark collapse
+kill
+expect 40000.0d <- data get block 12 -60 12 Cell0
+expect 12345.0d <- data get block 12 -60 12 Cell1
+expect Power: (2.0|0.5)d <- data get block 8 -60 8 create_bulwark
+expect state=(ONLINE|STRAINED|CRITICAL|LOCKOUT|COLD_START|OFFLINE) <- execute positioned 8 -60 8 run bulwark inspect
+gamerule spawnChunkRadius 0
+data merge block 8 -60 8 {create_bulwark:{FeStored:1.0e9d,Lockout:0}}
+wait 5
+forceload remove all
+wait 8
+expect not loaded <- data get block 8 -60 8
+forceload add 0 0 15 15
+wait 3
+expect 40000.0d <- data get block 12 -60 12 Cell0
+expect 12345.0d <- data get block 12 -60 12 Cell1
+data merge block 8 -60 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 6
+expect state=(ONLINE|STRAINED|CRITICAL) integrity=[1-9] <- execute positioned 8 -60 8 run bulwark inspect
+expect 1 core <- bulwark list

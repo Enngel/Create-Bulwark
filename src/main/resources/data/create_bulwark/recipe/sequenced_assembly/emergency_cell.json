@@ -1,0 +1,80 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create_bulwark:field_coil"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "create_bulwark:emergency_cell"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_emergency_cell"
+        },
+        {
+          "tag": "c:plates/brass"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_emergency_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_emergency_cell"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "minecraft:lava"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_emergency_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_emergency_cell"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_emergency_cell"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_emergency_cell"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_emergency_cell"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_bulwark:incomplete_emergency_cell"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Passage rules",
+  "icon": "create_bulwark:field_architect_table",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(item)Field Architect's Table$() has a $(thing)Passage$() tab: what may cross the field, and which way. Each kind of thing (players, hostile and passive mobs, villagers, items, XP, shots, vehicles, contraptions on carts, falling blocks, TNT) can $(2)pass$(), be $(4)blocked$(), only come $(6)in$() or only go $(6)out$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Things that may not cross bounce back where they came from. $(thing)Shots$() follow their rule whatever their speed: by default none come in and your own may leave. Blocking shots also turns your own shots back in. $(thing)Walk-through$() lets players and mobs slower than it pass: sneak in, runners bounce off."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The rules are kept by the generator itself and stay if you remove the table. With no rules of its own the field uses the default rules. A fallen sector lets everything through on its side."
+    }
+  ]
+}

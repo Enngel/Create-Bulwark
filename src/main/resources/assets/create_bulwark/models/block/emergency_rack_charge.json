@@ -1,0 +1,67 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/emergency_rack.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/emergency_rack",
+    "particle": "create_bulwark:block/machine/emergency_rack"
+  },
+  "elements": [
+    {
+      "name": "charge",
+      "from": [
+        0.95,
+        6,
+        5.95
+      ],
+      "to": [
+        3.05,
+        12,
+        8.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            11.5,
+            0.25,
+            12.25,
+            1.75
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            11.5,
+            0.25,
+            12.25,
+            1.75
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            11.5,
+            0.25,
+            12.25,
+            1.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            11.5,
+            0.25,
+            12.25,
+            1.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

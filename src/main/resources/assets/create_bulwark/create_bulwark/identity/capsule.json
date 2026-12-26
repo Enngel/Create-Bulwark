@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "description": "Long capsule: longitudinal rails on the body, a ring where each end cap starts, amber caps when damaged; lengthwise activation.",
+  "reveal": {
+    "coord": "axial",
+    "duration": 26,
+    "ease": "ease_in_out_sine"
+  },
+  "layers": [
+    {
+      "type": "create_bulwark:ribs",
+      "id": "rails",
+      "color": "style",
+      "mapping": "axial",
+      "count": 6,
+      "line_width": 0.05,
+      "cell_size": 1.0,
+      "opacity": 0.27,
+      "mask": "zone",
+      "mask_min": 0.1,
+      "mask_max": 0.6,
+      "mask_invert": 1,
+      "emissive": 0.9
+    },
+    {
+      "type": "create_bulwark:scanline",
+      "id": "cap_rings",
+      "color": "#B6CDCF",
+      "coord": "zone",
+      "speed": 0,
+      "offset": 0.18,
+      "width": 0.082,
+      "opacity": 0.31
+    },
+    {
+      "type": "create_bulwark:scanline",
+      "id": "travel",
+      "color": "style",
+      "coord": "axial",
+      "speed": 0.095,
+      "width": 0.075,
+      "opacity": 0.16
+    },
+    {
+      "type": "create_bulwark:fill",
+      "id": "weak_zone",
+      "color": "#FFC46B",
+      "blend": "additive",
+      "mask": "zone",
+      "mask_min": 0.15,
+      "mask_max": 0.9,
+      "opacity": "0.06 + 0.32 * (1 - integrity_pct)",
+      "emissive": 0.9,
+      "pulse": {
+        "speed": 0.35,
+        "amplitude": 0.15
+      }
+    }
+  ],
+  "edge": {
+    "color": "style",
+    "opacity": 0.85,
+    "ground": 0.9,
+    "emissive": 1.0
+  },
+  "weak_zone": {
+    "flare": 1.8
+  },
+  "reactions": [
+    {
+      "on": "weak_zone_hit",
+      "effects": [
+        {
+          "type": "hex_flash",
+          "radius": 2.6,
+          "color": "#FFC46B",
+          "duration": 8,
+          "intensity": 1.6
+        },
+        {
+          "type": "ripple",
+          "radius": 4.16,
+          "speed": 9,
+          "thickness": 0.5,
+          "color": "#FFC46B",
+          "duration": 12,
+          "intensity": 1.1
+        }
+      ]
+    },
+    {
+      "on": "weak_zone_hit",
+      "effects": [
+        {
+          "type": "dent",
+          "radius": 2.2,
+          "depth": 0.1,
+          "duration": 13
+        }
+      ]
+    },
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "axial",
+          "duration": 30,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "axial",
+          "duration": 12,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

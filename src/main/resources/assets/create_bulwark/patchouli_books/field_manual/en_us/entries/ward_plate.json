@@ -1,0 +1,26 @@
+{
+  "name": "Ward Plate",
+  "icon": "create_bulwark:ward_plate",
+  "category": "create_bulwark:modules",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:ward_plate",
+      "text": "Marks the one place of a field that must hold. Put it on the $(item)Field Bus$(), next to an engine, a cockpit or a gate. A field can have one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A hit within 6 blocks of the plate costs the field up to 40% less, and Pulse pays for that part. Without Pulse there is no help.$(br2)It works best on a $(thing)Hull Skin$(), where the shield runs close to the machines."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A healthy field slowly fills a small store in the plate. When the field falls, everything opens except the place around the plate. It holds for up to 10 seconds, less when it is hit. Then the field collapses as usual. The store must be at least half full."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:ward_plate",
+      "text": ""
+    }
+  ]
+}

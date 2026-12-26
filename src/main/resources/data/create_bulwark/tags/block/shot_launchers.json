@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:dispenser",
+    { "id": "createbigcannons:cannon_mount", "required": false },
+    { "id": "createbigcannons:fixed_cannon_mount", "required": false }
+  ]
+}

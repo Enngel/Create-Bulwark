@@ -1,0 +1,20 @@
+{
+  "name": "Field sectors",
+  "icon": "minecraft:compass",
+  "category": "create_bulwark:shapes",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When the server splits fields into $(thing)sectors$(), a field has six sides: fore (where the Shape Lens points), aft, port, starboard, top and bottom. Each holds a sixth of the integrity. The goggles and the table's Sides tab show every side."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A side that runs out $(thing)opens$(): shots go through there while the rest holds, and half of the excess spills to its neighbours. Integrity slowly flows to the side being hit; a broken side closes again once regeneration refills it. All six down = collapse."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Gates$(): a side can also be opened on purpose, for example the bottom to land or dock a ship. It lets everything through and costs nothing, with or without sectors. Open it on the $(item)Field Architect's Table$() ($(thing)Sides$() tab), or with a $(item)Field Link$() on an Open side channel while its signal is on."
+    }
+  ]
+}

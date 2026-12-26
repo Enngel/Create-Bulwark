@@ -1,0 +1,10 @@
+{
+  "en_us": {
+    "create_bulwark.passage.repel": "Repulsion: %s",
+    "create_bulwark.passage.repel_tip": "How strongly the field pushes back hostile mobs and other entities caught by Repulsion. 0 % = no extra push, 100 % = full push. Each push costs Pulse. This does not change Mirror Shells or passage rules for shots."
+  },
+  "es_es": {
+    "create_bulwark.passage.repel": "Repulsión: %s",
+    "create_bulwark.passage.repel_tip": "Con cuánta fuerza empuja el campo a los mobs hostiles y otras entidades afectadas por Repulsión. 0 % = sin empuje extra, 100 % = empuje completo. Cada empujón cuesta Pulso. Esto no cambia las Capas espejo ni las reglas de paso de los disparos."
+  }
+}

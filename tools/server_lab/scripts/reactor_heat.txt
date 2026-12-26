@@ -1,0 +1,154 @@
+gamerule spawnChunkRadius 0
+forceload add 0 0 31 31
+wait 3
+fill 7 -60 7 9 -56 9 create_bulwark:reactor_casing
+fill 8 -59 8 8 -57 8 create_bulwark:reactor_fuel_channel
+setblock 8 -56 8 create_bulwark:reactor_rod_drive
+setblock 8 -59 7 create_bulwark:field_reactor_console[facing=north]{HandStop:1b,ScrollValue:20}
+setblock 9 -58 6 create_bulwark:reactor_fuel_injector[facing=north]
+data merge block 9 -58 6 {Items:{Size:3,Items:[{Slot:0,id:"create_bulwark:resonant_fuel_rod",count:64}]}}
+fill 6 -59 8 6 -57 8 create_bulwark:reactor_circulator[facing=west]
+setblock 6 -59 7 create:creative_motor[facing=south]{ScrollValue:256}
+setblock 6 -58 7 create:creative_motor[facing=south]{ScrollValue:256}
+setblock 6 -57 7 create:creative_motor[facing=south]{ScrollValue:256}
+fill 4 -59 8 4 -57 8 create:creative_fluid_tank
+data merge block 4 -59 8 {TankContent:{Fluid:{id:"minecraft:water",amount:1000}}}
+data merge block 4 -58 8 {TankContent:{Fluid:{id:"minecraft:water",amount:1000}}}
+data merge block 4 -57 8 {TankContent:{Fluid:{id:"minecraft:water",amount:1000}}}
+fill 5 -59 8 5 -57 8 create:mechanical_pump[facing=east]
+setblock 5 -56 8 create:cogwheel[axis=x]
+setblock 4 -56 8 create:creative_motor[facing=east]{ScrollValue:256}
+setblock 10 -59 8 create_bulwark:reactor_field_coupling[facing=east]
+fill 11 -59 8 14 -59 8 create_bulwark:field_bus
+setblock 17 -61 8 minecraft:redstone_block
+setblock 17 -59 8 create_bulwark:gigantic_shield_generator
+wait 5
+expect 1b <- data get block 8 -59 7 Formed
+expect 256.0f <- data get block 6 -59 8 Speed
+expect 256.0f <- data get block 6 -58 8 Speed
+expect 256.0f <- data get block 6 -57 8 Speed
+data merge block 17 -59 8 {create_bulwark:{ClassRadius:192.0d,Power:12.0d}}
+wait 5
+expect minecraft:water <- data get block 6 -59 8 Tanks
+expect minecraft:water <- data get block 6 -58 8 Tanks
+expect minecraft:water <- data get block 6 -57 8 Tanks
+data merge block 8 -59 7 {HandStop:0b}
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+expect Level: 1.0d <- data get block 8 -59 7 Core
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+expect Temperature: 6[5-9][0-9] <- data get block 8 -59 7 Core
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+expect Temperature: (6[6-9][0-9]|70[0-9]) <- data get block 8 -59 7 Core
+expect State: 3 <- data get block 8 -59 7 Core
+expect Trips: 0 <- data get block 8 -59 7 Core
+fill 6 -59 8 6 -57 8 air
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+expect State: 3 <- data get block 8 -59 7 Core
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+data merge block 17 -59 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 4
+expect State: 5 <- data get block 8 -59 7 Core
+expect Trips: 1 <- data get block 8 -59 7 Core
+expect Charge: 0L <- data get block 8 -59 7 Core
+expect 1b <- data get block 8 -59 7 Formed

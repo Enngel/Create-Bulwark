@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "create:mechanical_drill", "required": false },
+    { "id": "create:deployer", "required": false },
+    { "id": "offroad:wheel_mount", "required": false },
+    { "id": "offroad:rockcutting_wheel", "required": false },
+    { "id": "aeronautics:andesite_propeller", "required": false },
+    { "id": "aeronautics:wooden_propeller", "required": false },
+    { "id": "aeronautics:smart_propeller", "required": false },
+    { "id": "aeronautics:propeller_bearing", "required": false },
+    { "id": "aeronautics:gyroscopic_propeller_bearing", "required": false },
+    { "id": "create_radar:radar_bearing", "required": false },
+    { "id": "create_radar:radar_dish_block", "required": false },
+    { "id": "createbigcannons:bronze_cannon_barrel", "required": false },
+    { "id": "createbigcannons:cast_iron_cannon_barrel", "required": false },
+    { "id": "createbigcannons:steel_cannon_barrel", "required": false },
+    { "id": "createbigcannons:nethersteel_cannon_barrel", "required": false },
+    { "id": "createbigcannons:built_up_steel_cannon_barrel", "required": false },
+    { "id": "createbigcannons:built_up_nethersteel_cannon_barrel", "required": false },
+    { "id": "createbigcannons:bronze_autocannon_barrel", "required": false },
+    { "id": "createbigcannons:cast_iron_autocannon_barrel", "required": false },
+    { "id": "createbigcannons:steel_autocannon_barrel", "required": false }
+  ]
+}

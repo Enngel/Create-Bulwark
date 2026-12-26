@@ -1,0 +1,76 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/field_energy_port.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/field_energy_port",
+    "particle": "create_bulwark:block/machine/field_energy_port"
+  },
+  "elements": [
+    {
+      "name": "field_energy_port_cap_lit__0",
+      "from": [
+        6.46,
+        14.56,
+        6.46
+      ],
+      "to": [
+        9.54,
+        16.04,
+        9.54
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            14.25,
+            0.25,
+            15,
+            0.75
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            14.25,
+            0.25,
+            15,
+            0.75
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            14.25,
+            0.25,
+            15,
+            0.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            14.25,
+            0.25,
+            15,
+            0.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.25,
+            1,
+            15,
+            1.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

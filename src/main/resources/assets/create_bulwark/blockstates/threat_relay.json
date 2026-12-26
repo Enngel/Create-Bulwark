@@ -1,0 +1,65 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "create_bulwark:block/threat_relay"
+      }
+    },
+    {
+      "when": {
+        "status": "off"
+      },
+      "apply": {
+        "model": "create_bulwark:block/threat_relay_lamp_off"
+      }
+    },
+    {
+      "when": {
+        "status": "standby"
+      },
+      "apply": {
+        "model": "create_bulwark:block/threat_relay_lamp_standby"
+      }
+    },
+    {
+      "when": {
+        "status": "active"
+      },
+      "apply": {
+        "model": "create_bulwark:block/threat_relay_lamp_active"
+      }
+    },
+    {
+      "when": {
+        "status": "strained"
+      },
+      "apply": {
+        "model": "create_bulwark:block/threat_relay_lamp_strained"
+      }
+    },
+    {
+      "when": {
+        "status": "critical"
+      },
+      "apply": {
+        "model": "create_bulwark:block/threat_relay_lamp_critical"
+      }
+    },
+    {
+      "when": {
+        "status": "lockout"
+      },
+      "apply": {
+        "model": "create_bulwark:block/threat_relay_lamp_lockout"
+      }
+    },
+    {
+      "when": {
+        "status": "standby|active|strained|critical|lockout"
+      },
+      "apply": {
+        "model": "create_bulwark:block/threat_relay_scope_lit"
+      }
+    }
+  ]
+}

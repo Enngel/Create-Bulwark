@@ -1,0 +1,13 @@
+{
+  "name": "Dinamo de campo",
+  "icon": "create_bulwark:field_dynamo",
+  "category": "create_bulwark:modules",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_dynamo",
+      "text": "Convierte rotación en $(thing)pulso$() (FC): 0,5 FC/t por RPM (10 FC/s por RPM), con 8 SU de estrés por RPM. Por debajo de 32 RPM o con sobreesfuerzo, se para. El pulso paga disparos salientes, el Rebote de la Burbuja, empujes y regeneración."
+    }
+  ]
+}

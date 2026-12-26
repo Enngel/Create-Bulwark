@@ -1,0 +1,20 @@
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.jar binary
+*.png binary
+*.ogg binary
+*.nbt binary
+
+/.agents export-ignore
+/.claude export-ignore
+/AGENTS.md export-ignore
+/docs/history export-ignore
+/docs/m0-signatures export-ignore
+/docs/research export-ignore
+/art/blockbench/concepts export-ignore
+/tools/capture_on_marker.ps1 export-ignore
+/tools/name_check.py export-ignore
+/tools/prepare_github.py export-ignore

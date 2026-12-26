@@ -1,0 +1,12 @@
+{
+  "name": "Escudo automático por radar",
+  "icon": "create_bulwark:threat_relay",
+  "category": "create_bulwark:control",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Escudo automático por radar$(): radar → Controlador de red con un Filtro de identificación con tus códigos de transpondedor → Relé de amenazas tocándolo → Bus de campo → núcleo. Los aliados nunca levantan el campo; los hostiles sí."
+    }
+  ]
+}

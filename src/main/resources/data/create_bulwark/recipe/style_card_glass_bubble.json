@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_bulwark:style_card"
+    },
+    {
+      "item": "minecraft:glass_pane"
+    }
+  ],
+  "result": {
+    "id": "create_bulwark:style_card",
+    "count": 1,
+    "components": {
+      "create_bulwark:style": "create_bulwark:glass_bubble"
+    }
+  }
+}

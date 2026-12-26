@@ -1,0 +1,16 @@
+{
+  "en_us": {
+    "create_bulwark.jade.field": "Field: ",
+    "create_bulwark.jade.upkeep": "Upkeep %s FE/t",
+    "create_bulwark.jade.not_linked": "Not linked to a field yet (place it on a Field Bus that reaches a Shield Generator)",
+    "config.jade.plugin_create_bulwark.field": "Bulwark field",
+    "create_bulwark.jade.generator": "Works for the Shield Generator at %s"
+  },
+  "es_es": {
+    "create_bulwark.jade.field": "Campo: ",
+    "create_bulwark.jade.upkeep": "Mantenimiento %s FE/t",
+    "create_bulwark.jade.not_linked": "Aún no está unido a un campo (ponlo en un Bus de campo que llegue a un Generador de escudo)",
+    "config.jade.plugin_create_bulwark.field": "Campo de Bulwark",
+    "create_bulwark.jade.generator": "Trabaja para el Generador de escudo en %s"
+  }
+}

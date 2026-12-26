@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "create_bulwark:ember_mix"
+    }
+  ],
+  "results": [
+    {
+      "id": "create_bulwark:ember_briquette"
+    }
+  ]
+}

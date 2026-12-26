@@ -1,0 +1,13 @@
+{
+  "name": "Lattice Cage",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): everything inside.$(br2)$(2)+ A tight box for boxy builds: less shell than a dome or bubble$()$(br2)$(4)- Flat faces don't deflect (x1.15 kinetic) and the corners take x1.4$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

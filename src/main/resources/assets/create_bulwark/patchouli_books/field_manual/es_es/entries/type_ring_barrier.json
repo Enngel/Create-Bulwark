@@ -1,0 +1,13 @@
+{
+  "name": "Barrera anular",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): los lados alrededor, abierta arriba y abajo. Solo en tierra.$(br2)$(2)+ Un anillo alto alrededor de la base: protección barata contra asaltos y fuego directo$()$(br2)$(4)- Abierta por arriba y por abajo: morteros, bombas y aeronaves entran directos. Solo en tierra$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

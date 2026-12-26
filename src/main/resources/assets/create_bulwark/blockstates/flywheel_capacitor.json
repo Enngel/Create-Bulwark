@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "charge=0,reversed=false": {
+      "model": "create_bulwark:block/flywheel_capacitor_0"
+    },
+    "charge=0,reversed=true": {
+      "model": "create_bulwark:block/flywheel_capacitor_0"
+    },
+    "charge=1,reversed=false": {
+      "model": "create_bulwark:block/flywheel_capacitor_1"
+    },
+    "charge=1,reversed=true": {
+      "model": "create_bulwark:block/flywheel_capacitor_1"
+    },
+    "charge=2,reversed=false": {
+      "model": "create_bulwark:block/flywheel_capacitor_2"
+    },
+    "charge=2,reversed=true": {
+      "model": "create_bulwark:block/flywheel_capacitor_2"
+    },
+    "charge=3,reversed=false": {
+      "model": "create_bulwark:block/flywheel_capacitor_3"
+    },
+    "charge=3,reversed=true": {
+      "model": "create_bulwark:block/flywheel_capacitor_3"
+    },
+    "charge=4,reversed=false": {
+      "model": "create_bulwark:block/flywheel_capacitor_4"
+    },
+    "charge=4,reversed=true": {
+      "model": "create_bulwark:block/flywheel_capacitor_4"
+    }
+  }
+}

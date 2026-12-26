@@ -1,0 +1,310 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+cmd fill -2 -47 -4 2 -47 4 minecraft:barrier
+cmd fill -1 -35 -15 1 -35 -15 minecraft:white_wool
+cmd fill -2 -34 -15 2 -34 -15 minecraft:white_wool
+cmd fill -1 -33 -15 1 -33 -15 minecraft:white_wool
+cmd fill -1 -36 -14 1 -36 -14 minecraft:white_wool
+cmd fill -2 -35 -14 2 -35 -14 minecraft:white_wool
+cmd fill -3 -34 -14 3 -34 -14 minecraft:white_wool
+cmd fill -2 -33 -14 2 -33 -14 minecraft:white_wool
+cmd fill -1 -32 -14 1 -32 -14 minecraft:white_wool
+cmd fill -3 -36 -13 3 -36 -13 minecraft:white_wool
+cmd fill -3 -35 -13 3 -35 -13 minecraft:white_wool
+cmd fill -3 -34 -13 3 -34 -13 minecraft:white_wool
+cmd fill -3 -33 -13 3 -33 -13 minecraft:white_wool
+cmd fill -3 -32 -13 3 -32 -13 minecraft:white_wool
+cmd fill -2 -37 -12 2 -37 -12 minecraft:white_wool
+cmd fill -3 -36 -12 3 -36 -12 minecraft:white_wool
+cmd fill -4 -35 -12 4 -35 -12 minecraft:white_wool
+cmd fill -4 -34 -12 4 -34 -12 minecraft:white_wool
+cmd fill -4 -33 -12 4 -33 -12 minecraft:white_wool
+cmd fill -3 -32 -12 3 -32 -12 minecraft:white_wool
+cmd fill -2 -31 -12 2 -31 -12 minecraft:white_wool
+cmd fill -3 -37 -11 3 -37 -11 minecraft:orange_wool
+cmd fill -4 -36 -11 4 -36 -11 minecraft:orange_wool
+cmd fill -4 -35 -11 4 -35 -11 minecraft:orange_wool
+cmd fill -5 -34 -11 5 -34 -11 minecraft:orange_wool
+cmd fill -4 -33 -11 4 -33 -11 minecraft:orange_wool
+cmd fill -4 -32 -11 4 -32 -11 minecraft:orange_wool
+cmd fill -3 -31 -11 3 -31 -11 minecraft:orange_wool
+cmd fill -1 -38 -10 1 -38 -10 minecraft:white_wool
+cmd fill -3 -37 -10 3 -37 -10 minecraft:white_wool
+cmd fill -4 -36 -10 4 -36 -10 minecraft:white_wool
+cmd fill -5 -35 -10 5 -35 -10 minecraft:white_wool
+cmd fill -5 -34 -10 5 -34 -10 minecraft:white_wool
+cmd fill -5 -33 -10 5 -33 -10 minecraft:white_wool
+cmd fill -4 -32 -10 4 -32 -10 minecraft:white_wool
+cmd fill -3 -31 -10 3 -31 -10 minecraft:white_wool
+cmd fill -1 -30 -10 1 -30 -10 minecraft:white_wool
+cmd fill -2 -38 -9 2 -38 -9 minecraft:white_wool
+cmd fill -4 -37 -9 4 -37 -9 minecraft:white_wool
+cmd fill -5 -36 -9 5 -36 -9 minecraft:white_wool
+cmd fill -5 -35 -9 5 -35 -9 minecraft:white_wool
+cmd fill -5 -34 -9 5 -34 -9 minecraft:white_wool
+cmd fill -5 -33 -9 5 -33 -9 minecraft:white_wool
+cmd fill -5 -32 -9 5 -32 -9 minecraft:white_wool
+cmd fill -4 -31 -9 4 -31 -9 minecraft:white_wool
+cmd fill -2 -30 -9 2 -30 -9 minecraft:white_wool
+cmd fill -3 -38 -8 3 -38 -8 minecraft:white_wool
+cmd fill -4 -37 -8 4 -37 -8 minecraft:white_wool
+cmd fill -5 -36 -8 5 -36 -8 minecraft:white_wool
+cmd fill -5 -35 -8 5 -35 -8 minecraft:white_wool
+cmd fill -5 -34 -8 5 -34 -8 minecraft:white_wool
+cmd fill -5 -33 -8 5 -33 -8 minecraft:white_wool
+cmd fill -5 -32 -8 5 -32 -8 minecraft:white_wool
+cmd fill -4 -31 -8 4 -31 -8 minecraft:white_wool
+cmd fill -3 -30 -8 3 -30 -8 minecraft:white_wool
+cmd fill -3 -38 -7 3 -38 -7 minecraft:white_wool
+cmd fill -4 -37 -7 4 -37 -7 minecraft:white_wool
+cmd fill -5 -36 -7 5 -36 -7 minecraft:white_wool
+cmd fill -6 -35 -7 6 -35 -7 minecraft:white_wool
+cmd fill -6 -34 -7 6 -34 -7 minecraft:white_wool
+cmd fill -6 -33 -7 6 -33 -7 minecraft:white_wool
+cmd fill -5 -32 -7 5 -32 -7 minecraft:white_wool
+cmd fill -4 -31 -7 4 -31 -7 minecraft:white_wool
+cmd fill -3 -30 -7 3 -30 -7 minecraft:white_wool
+cmd fill -4 -38 -6 4 -38 -6 minecraft:white_wool
+cmd fill -5 -37 -6 5 -37 -6 minecraft:white_wool
+cmd fill -5 -36 -6 5 -36 -6 minecraft:white_wool
+cmd fill -6 -35 -6 6 -35 -6 minecraft:white_wool
+cmd fill -6 -34 -6 6 -34 -6 minecraft:white_wool
+cmd fill -6 -33 -6 6 -33 -6 minecraft:white_wool
+cmd fill -5 -32 -6 5 -32 -6 minecraft:white_wool
+cmd fill -5 -31 -6 5 -31 -6 minecraft:white_wool
+cmd fill -4 -30 -6 4 -30 -6 minecraft:white_wool
+cmd fill -1 -39 -5 1 -39 -5 minecraft:orange_wool
+cmd fill -4 -38 -5 4 -38 -5 minecraft:orange_wool
+cmd fill -5 -37 -5 5 -37 -5 minecraft:orange_wool
+cmd fill -6 -36 -5 6 -36 -5 minecraft:orange_wool
+cmd fill -6 -35 -5 6 -35 -5 minecraft:orange_wool
+cmd fill -6 -34 -5 6 -34 -5 minecraft:orange_wool
+cmd fill -6 -33 -5 6 -33 -5 minecraft:orange_wool
+cmd fill -6 -32 -5 6 -32 -5 minecraft:orange_wool
+cmd fill -5 -31 -5 5 -31 -5 minecraft:orange_wool
+cmd fill -4 -30 -5 4 -30 -5 minecraft:orange_wool
+cmd fill -1 -29 -5 1 -29 -5 minecraft:orange_wool
+cmd fill -2 -39 -4 2 -39 -4 minecraft:orange_wool
+cmd fill -4 -38 -4 4 -38 -4 minecraft:orange_wool
+cmd fill -5 -37 -4 5 -37 -4 minecraft:orange_wool
+cmd fill -6 -36 -4 6 -36 -4 minecraft:orange_wool
+cmd fill -6 -35 -4 6 -35 -4 minecraft:orange_wool
+cmd fill -6 -34 -4 6 -34 -4 minecraft:orange_wool
+cmd fill -6 -33 -4 6 -33 -4 minecraft:orange_wool
+cmd fill -6 -32 -4 6 -32 -4 minecraft:orange_wool
+cmd fill -5 -31 -4 5 -31 -4 minecraft:orange_wool
+cmd fill -4 -30 -4 4 -30 -4 minecraft:orange_wool
+cmd fill -2 -29 -4 2 -29 -4 minecraft:orange_wool
+cmd fill -2 -39 -3 2 -39 -3 minecraft:white_wool
+cmd fill -4 -38 -3 4 -38 -3 minecraft:white_wool
+cmd fill -5 -37 -3 5 -37 -3 minecraft:white_wool
+cmd fill -6 -36 -3 6 -36 -3 minecraft:white_wool
+cmd fill -6 -35 -3 6 -35 -3 minecraft:white_wool
+cmd fill -6 -34 -3 6 -34 -3 minecraft:white_wool
+cmd fill -6 -33 -3 6 -33 -3 minecraft:white_wool
+cmd fill -6 -32 -3 6 -32 -3 minecraft:white_wool
+cmd fill -5 -31 -3 5 -31 -3 minecraft:white_wool
+cmd fill -4 -30 -3 4 -30 -3 minecraft:white_wool
+cmd fill -2 -29 -3 2 -29 -3 minecraft:white_wool
+cmd fill -2 -39 -2 2 -39 -2 minecraft:white_wool
+cmd fill -4 -38 -2 4 -38 -2 minecraft:white_wool
+cmd fill -5 -37 -2 5 -37 -2 minecraft:white_wool
+cmd fill -6 -36 -2 6 -36 -2 minecraft:white_wool
+cmd fill -6 -35 -2 6 -35 -2 minecraft:white_wool
+cmd fill -6 -34 -2 6 -34 -2 minecraft:white_wool
+cmd fill -6 -33 -2 6 -33 -2 minecraft:white_wool
+cmd fill -6 -32 -2 6 -32 -2 minecraft:white_wool
+cmd fill -5 -31 -2 5 -31 -2 minecraft:white_wool
+cmd fill -4 -30 -2 4 -30 -2 minecraft:white_wool
+cmd fill -2 -29 -2 2 -29 -2 minecraft:white_wool
+cmd fill -2 -39 -1 2 -39 -1 minecraft:white_wool
+cmd fill -4 -38 -1 4 -38 -1 minecraft:white_wool
+cmd fill -5 -37 -1 5 -37 -1 minecraft:white_wool
+cmd fill -6 -36 -1 6 -36 -1 minecraft:white_wool
+cmd fill -6 -35 -1 6 -35 -1 minecraft:white_wool
+cmd fill -6 -34 -1 6 -34 -1 minecraft:white_wool
+cmd fill -6 -33 -1 6 -33 -1 minecraft:white_wool
+cmd fill -6 -32 -1 6 -32 -1 minecraft:white_wool
+cmd fill -5 -31 -1 5 -31 -1 minecraft:white_wool
+cmd fill -4 -30 -1 4 -30 -1 minecraft:white_wool
+cmd fill -2 -29 -1 2 -29 -1 minecraft:white_wool
+cmd fill -2 -39 0 2 -39 0 minecraft:white_wool
+cmd fill -4 -38 0 4 -38 0 minecraft:white_wool
+cmd fill -5 -37 0 5 -37 0 minecraft:white_wool
+cmd fill -6 -36 0 6 -36 0 minecraft:white_wool
+cmd fill -6 -35 0 6 -35 0 minecraft:white_wool
+cmd fill -6 -34 0 6 -34 0 minecraft:white_wool
+cmd fill -6 -33 0 6 -33 0 minecraft:white_wool
+cmd fill -6 -32 0 6 -32 0 minecraft:white_wool
+cmd fill -5 -31 0 5 -31 0 minecraft:white_wool
+cmd fill -4 -30 0 4 -30 0 minecraft:white_wool
+cmd fill -2 -29 0 2 -29 0 minecraft:white_wool
+cmd fill -2 -39 1 2 -39 1 minecraft:white_wool
+cmd fill -4 -38 1 4 -38 1 minecraft:white_wool
+cmd fill -5 -37 1 5 -37 1 minecraft:white_wool
+cmd fill -6 -36 1 6 -36 1 minecraft:white_wool
+cmd fill -6 -35 1 6 -35 1 minecraft:white_wool
+cmd fill -6 -34 1 6 -34 1 minecraft:white_wool
+cmd fill -6 -33 1 6 -33 1 minecraft:white_wool
+cmd fill -6 -32 1 6 -32 1 minecraft:white_wool
+cmd fill -5 -31 1 5 -31 1 minecraft:white_wool
+cmd fill -4 -30 1 4 -30 1 minecraft:white_wool
+cmd fill -2 -29 1 2 -29 1 minecraft:white_wool
+cmd fill -2 -39 2 2 -39 2 minecraft:white_wool
+cmd fill -4 -38 2 4 -38 2 minecraft:white_wool
+cmd fill -5 -37 2 5 -37 2 minecraft:white_wool
+cmd fill -6 -36 2 6 -36 2 minecraft:white_wool
+cmd fill -6 -35 2 6 -35 2 minecraft:white_wool
+cmd fill -6 -34 2 6 -34 2 minecraft:white_wool
+cmd fill -6 -33 2 6 -33 2 minecraft:white_wool
+cmd fill -6 -32 2 6 -32 2 minecraft:white_wool
+cmd fill -5 -31 2 5 -31 2 minecraft:white_wool
+cmd fill -4 -30 2 4 -30 2 minecraft:white_wool
+cmd fill -2 -29 2 2 -29 2 minecraft:white_wool
+cmd fill -2 -39 3 2 -39 3 minecraft:white_wool
+cmd fill -4 -38 3 4 -38 3 minecraft:white_wool
+cmd fill -5 -37 3 5 -37 3 minecraft:white_wool
+cmd fill -6 -36 3 6 -36 3 minecraft:white_wool
+cmd fill -6 -35 3 6 -35 3 minecraft:white_wool
+cmd fill -6 -34 3 6 -34 3 minecraft:white_wool
+cmd fill -6 -33 3 6 -33 3 minecraft:white_wool
+cmd fill -6 -32 3 6 -32 3 minecraft:white_wool
+cmd fill -5 -31 3 5 -31 3 minecraft:white_wool
+cmd fill -4 -30 3 4 -30 3 minecraft:white_wool
+cmd fill -2 -29 3 2 -29 3 minecraft:white_wool
+cmd fill -2 -39 4 2 -39 4 minecraft:orange_wool
+cmd fill -4 -38 4 4 -38 4 minecraft:orange_wool
+cmd fill -5 -37 4 5 -37 4 minecraft:orange_wool
+cmd fill -6 -36 4 6 -36 4 minecraft:orange_wool
+cmd fill -6 -35 4 6 -35 4 minecraft:orange_wool
+cmd fill -6 -34 4 6 -34 4 minecraft:orange_wool
+cmd fill -6 -33 4 6 -33 4 minecraft:orange_wool
+cmd fill -6 -32 4 6 -32 4 minecraft:orange_wool
+cmd fill -5 -31 4 5 -31 4 minecraft:orange_wool
+cmd fill -4 -30 4 4 -30 4 minecraft:orange_wool
+cmd fill -2 -29 4 2 -29 4 minecraft:orange_wool
+cmd fill -1 -39 5 1 -39 5 minecraft:orange_wool
+cmd fill -4 -38 5 4 -38 5 minecraft:orange_wool
+cmd fill -5 -37 5 5 -37 5 minecraft:orange_wool
+cmd fill -6 -36 5 6 -36 5 minecraft:orange_wool
+cmd fill -6 -35 5 6 -35 5 minecraft:orange_wool
+cmd fill -6 -34 5 6 -34 5 minecraft:orange_wool
+cmd fill -6 -33 5 6 -33 5 minecraft:orange_wool
+cmd fill -6 -32 5 6 -32 5 minecraft:orange_wool
+cmd fill -5 -31 5 5 -31 5 minecraft:orange_wool
+cmd fill -4 -30 5 4 -30 5 minecraft:orange_wool
+cmd fill -1 -29 5 1 -29 5 minecraft:orange_wool
+cmd fill -4 -38 6 4 -38 6 minecraft:white_wool
+cmd fill -5 -37 6 5 -37 6 minecraft:white_wool
+cmd fill -5 -36 6 5 -36 6 minecraft:white_wool
+cmd fill -6 -35 6 6 -35 6 minecraft:white_wool
+cmd fill -6 -34 6 6 -34 6 minecraft:white_wool
+cmd fill -6 -33 6 6 -33 6 minecraft:white_wool
+cmd fill -5 -32 6 5 -32 6 minecraft:white_wool
+cmd fill -5 -31 6 5 -31 6 minecraft:white_wool
+cmd fill -4 -30 6 4 -30 6 minecraft:white_wool
+cmd fill -3 -38 7 3 -38 7 minecraft:white_wool
+cmd fill -4 -37 7 4 -37 7 minecraft:white_wool
+cmd fill -5 -36 7 5 -36 7 minecraft:white_wool
+cmd fill -6 -35 7 6 -35 7 minecraft:white_wool
+cmd fill -6 -34 7 6 -34 7 minecraft:white_wool
+cmd fill -6 -33 7 6 -33 7 minecraft:white_wool
+cmd fill -5 -32 7 5 -32 7 minecraft:white_wool
+cmd fill -4 -31 7 4 -31 7 minecraft:white_wool
+cmd fill -3 -30 7 3 -30 7 minecraft:white_wool
+cmd fill -3 -38 8 3 -38 8 minecraft:white_wool
+cmd fill -4 -37 8 4 -37 8 minecraft:white_wool
+cmd fill -5 -36 8 5 -36 8 minecraft:white_wool
+cmd fill -5 -35 8 5 -35 8 minecraft:white_wool
+cmd fill -5 -34 8 5 -34 8 minecraft:white_wool
+cmd fill -5 -33 8 5 -33 8 minecraft:white_wool
+cmd fill -5 -32 8 5 -32 8 minecraft:white_wool
+cmd fill -4 -31 8 4 -31 8 minecraft:white_wool
+cmd fill -3 -30 8 3 -30 8 minecraft:white_wool
+cmd fill -2 -38 9 2 -38 9 minecraft:white_wool
+cmd fill -4 -37 9 4 -37 9 minecraft:white_wool
+cmd fill -5 -36 9 5 -36 9 minecraft:white_wool
+cmd fill -5 -35 9 5 -35 9 minecraft:white_wool
+cmd fill -5 -34 9 5 -34 9 minecraft:white_wool
+cmd fill -5 -33 9 5 -33 9 minecraft:white_wool
+cmd fill -5 -32 9 5 -32 9 minecraft:white_wool
+cmd fill -4 -31 9 4 -31 9 minecraft:white_wool
+cmd fill -2 -30 9 2 -30 9 minecraft:white_wool
+cmd fill -1 -38 10 1 -38 10 minecraft:white_wool
+cmd fill -3 -37 10 3 -37 10 minecraft:white_wool
+cmd fill -4 -36 10 4 -36 10 minecraft:white_wool
+cmd fill -5 -35 10 5 -35 10 minecraft:white_wool
+cmd fill -5 -34 10 5 -34 10 minecraft:white_wool
+cmd fill -5 -33 10 5 -33 10 minecraft:white_wool
+cmd fill -4 -32 10 4 -32 10 minecraft:white_wool
+cmd fill -3 -31 10 3 -31 10 minecraft:white_wool
+cmd fill -1 -30 10 1 -30 10 minecraft:white_wool
+cmd fill -3 -37 11 3 -37 11 minecraft:orange_wool
+cmd fill -4 -36 11 4 -36 11 minecraft:orange_wool
+cmd fill -4 -35 11 4 -35 11 minecraft:orange_wool
+cmd fill -5 -34 11 5 -34 11 minecraft:orange_wool
+cmd fill -4 -33 11 4 -33 11 minecraft:orange_wool
+cmd fill -4 -32 11 4 -32 11 minecraft:orange_wool
+cmd fill -3 -31 11 3 -31 11 minecraft:orange_wool
+cmd fill -2 -37 12 2 -37 12 minecraft:white_wool
+cmd fill -3 -36 12 3 -36 12 minecraft:white_wool
+cmd fill -4 -35 12 4 -35 12 minecraft:white_wool
+cmd fill -4 -34 12 4 -34 12 minecraft:white_wool
+cmd fill -4 -33 12 4 -33 12 minecraft:white_wool
+cmd fill -3 -32 12 3 -32 12 minecraft:white_wool
+cmd fill -2 -31 12 2 -31 12 minecraft:white_wool
+cmd fill -3 -36 13 3 -36 13 minecraft:white_wool
+cmd fill -3 -35 13 3 -35 13 minecraft:white_wool
+cmd fill -3 -34 13 3 -34 13 minecraft:white_wool
+cmd fill -3 -33 13 3 -33 13 minecraft:white_wool
+cmd fill -3 -32 13 3 -32 13 minecraft:white_wool
+cmd fill -1 -36 14 1 -36 14 minecraft:white_wool
+cmd fill -2 -35 14 2 -35 14 minecraft:white_wool
+cmd fill -3 -34 14 3 -34 14 minecraft:white_wool
+cmd fill -2 -33 14 2 -33 14 minecraft:white_wool
+cmd fill -1 -32 14 1 -32 14 minecraft:white_wool
+cmd fill -1 -35 15 1 -35 15 minecraft:white_wool
+cmd fill -2 -34 15 2 -34 15 minecraft:white_wool
+cmd fill -1 -33 15 1 -33 15 minecraft:white_wool
+cmd fill -2 -46 -7 2 -46 7 minecraft:dark_oak_planks
+cmd fill -2 -45 -7 2 -45 7 minecraft:spruce_planks
+cmd fill -1 -45 -6 1 -45 6 minecraft:air
+cmd fill -1 -42 -7 1 -42 7 minecraft:dark_oak_slab
+cmd fill -2 -45 -7 -2 -38 -7 minecraft:dark_oak_fence
+cmd fill -2 -45 0 -2 -38 0 minecraft:dark_oak_fence
+cmd fill -2 -45 7 -2 -38 7 minecraft:dark_oak_fence
+cmd fill 2 -45 -7 2 -38 -7 minecraft:dark_oak_fence
+cmd fill 2 -45 0 2 -38 0 minecraft:dark_oak_fence
+cmd fill 2 -45 7 2 -38 7 minecraft:dark_oak_fence
+cmd setblock 0 -45 3 create_bulwark:hull_shield_generator[facing=south]
+cmd setblock 0 -45 4 minecraft:redstone_block
+cmd setblock 1 -45 3 create_bulwark:field_bus
+cmd setblock 1 -45 2 create_bulwark:shape_lens
+cmd setblock 0 -44 3 create_bulwark:creative_field_cell
+fuel 0 -45 3 minecraft:coal_block 64
+wait 40
+cam 20 -42 -20 0 -40 0
+cmd sable assemble area -7 -46 -15 7 -28 15
+wait 200
+cmd bulwark shape create_bulwark:bubble
+wait 60
+cmd bulwark setintegrity 100
+cam 24 -44 -26 0 -39 0
+wait 60
+snap f_airship
+cam 12 -59 14 0 -40 0
+wait 40
+snap f_below
+cmd summon minecraft:tnt 14 -38 4 {fuse:1}
+wait 5
+snap f_hit
+cmd time set 18000
+cam -24 -40 24 0 -39 0
+wait 60
+snap f_night

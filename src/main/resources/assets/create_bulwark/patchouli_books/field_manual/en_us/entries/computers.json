@@ -1,0 +1,28 @@
+{
+  "name": "Computers",
+  "icon": "create_bulwark:signal_interface",
+  "category": "create_bulwark:control",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "With $(item)CC: Tweaked$(), a computer or wired modem on the generator, Field Anchor, Signal Interface, Field Link, Impact Sensor or Threat Relay finds a $(thing)bulwark_field$() peripheral. $(thing)getStatus()$() gives everything in one call: state, integrity, energy, heat, protocol, time to the fall...$(br2)local f = peripheral.find(\"bulwark_field\")$(br)print(f.getStatus().state)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Any computer may read what goggles show. To $(thing)control$() a field, or to read who attacked it, a computer needs the owner's word: the program calls $(thing)requestControl()$() and you, or somebody you trust, click $(thing)Allow$() in chat. The $(item)Field Architect's Table$() lists allowed computers under $(thing)Field access$(); $(thing)Revoke$() takes the permission back."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Commands: setStandby, setSize, setStyle, setShieldType, setSideOpen, boostSide, and setPower, setProtocol, setPassage.$(br2)The last three stay like a setting at the Architect's Table. The others end when the computer is switched off or leaves the field."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Events: bulwark_hit, _state, _online, _collapse, _rescued, _hostile, _low_energy, _heat, _sector, _perk, _protocol, _connected and _access. A program that calls the field and waits for events needs both in $(thing)parallel$(): events that arrive during a call are lost.$(br2)Every computer has five ready programs: $(thing)bulwark status_monitor$(), redstone_alarm, base_defence, energy_manager and ship_panel. $(thing)help bulwark$() explains the rest."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A computer on the console of a $(l:create_bulwark:field_reactor)Field Reactor$(/l) finds $(thing)bulwark_reactor$(). It reads isFormed, getState, getTemperature, getLevel, getOutput, getMaxOutput, getFuel, getCoolant, getFouling, getLimit and isScrammed.$(br2)setLimit, scram, start and reset need the word of the fields it feeds, like any other command: canControl, requestControl."
+    }
+  ]
+}

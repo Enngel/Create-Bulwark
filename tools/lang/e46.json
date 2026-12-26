@@ -1,0 +1,8 @@
+{
+  "en_us": {
+    "create_bulwark.basemod.unpowered": "Shield Generator without Bulwark modules: its shield needs %s FE/t and switched off. Feed it FE, or build a Bulwark assembly."
+  },
+  "es_es": {
+    "create_bulwark.basemod.unpowered": "Generador de escudos sin módulos Bulwark: su escudo necesita %s FE/t y se ha apagado. Dale FE o monta un ensamblaje Bulwark."
+  }
+}

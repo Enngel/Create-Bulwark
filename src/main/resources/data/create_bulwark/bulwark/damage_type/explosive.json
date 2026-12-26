@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "integrity": 1.0,
+  "heat_per_10": 0.1,
+  "regen_delay_ticks": 0,
+  "panel_stress": 0.5,
+  "penetration": 0.0,
+  "category": "blast"
+}

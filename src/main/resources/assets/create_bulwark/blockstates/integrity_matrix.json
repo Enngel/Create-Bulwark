@@ -1,0 +1,105 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "create_bulwark:block/integrity_matrix"
+      }
+    },
+    {
+      "when": {
+        "status": "off"
+      },
+      "apply": {
+        "model": "create_bulwark:block/status_lamp_off"
+      }
+    },
+    {
+      "when": {
+        "status": "standby"
+      },
+      "apply": {
+        "model": "create_bulwark:block/status_lamp_standby"
+      }
+    },
+    {
+      "when": {
+        "status": "active"
+      },
+      "apply": {
+        "model": "create_bulwark:block/status_lamp_active"
+      }
+    },
+    {
+      "when": {
+        "status": "strained"
+      },
+      "apply": {
+        "model": "create_bulwark:block/status_lamp_strained"
+      }
+    },
+    {
+      "when": {
+        "status": "critical"
+      },
+      "apply": {
+        "model": "create_bulwark:block/status_lamp_critical"
+      }
+    },
+    {
+      "when": {
+        "status": "lockout"
+      },
+      "apply": {
+        "model": "create_bulwark:block/status_lamp_lockout"
+      }
+    },
+    {
+      "when": {
+        "bars": "0"
+      },
+      "apply": {
+        "model": "create_bulwark:block/integrity_matrix_bars_0"
+      }
+    },
+    {
+      "when": {
+        "bars": "1"
+      },
+      "apply": {
+        "model": "create_bulwark:block/integrity_matrix_bars_1"
+      }
+    },
+    {
+      "when": {
+        "bars": "2"
+      },
+      "apply": {
+        "model": "create_bulwark:block/integrity_matrix_bars_2"
+      }
+    },
+    {
+      "when": {
+        "bars": "3"
+      },
+      "apply": {
+        "model": "create_bulwark:block/integrity_matrix_bars_3"
+      }
+    },
+    {
+      "when": {
+        "bars": "4"
+      },
+      "apply": {
+        "model": "create_bulwark:block/integrity_matrix_bars_4"
+      }
+    },
+    {
+      "when": {
+        "bars": "5"
+      },
+      "apply": {
+        "model": "create_bulwark:block/integrity_matrix_bars_5"
+      }
+    }
+  ]
+}

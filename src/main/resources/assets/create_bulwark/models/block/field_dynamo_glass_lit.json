@@ -1,0 +1,70 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/field_dynamo.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/field_dynamo",
+    "particle": "create_bulwark:block/machine/field_dynamo"
+  },
+  "elements": [
+    {
+      "name": "field_dynamo_glass_lit__0",
+      "from": [
+        6.71,
+        6.71,
+        1.28
+      ],
+      "to": [
+        9.29,
+        9.29,
+        1.38
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            11.25,
+            2,
+            12,
+            2.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "field_dynamo_glass_lit__1",
+      "from": [
+        6.71,
+        6.71,
+        14.62
+      ],
+      "to": [
+        9.29,
+        9.29,
+        14.72
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            11.25,
+            2,
+            12,
+            2.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

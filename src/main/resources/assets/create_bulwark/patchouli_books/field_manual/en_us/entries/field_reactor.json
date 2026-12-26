@@ -1,0 +1,106 @@
+{
+  "name": "Field Reactor",
+  "icon": "create_bulwark:field_reactor_console",
+  "category": "create_bulwark:modules",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_reactor_console",
+      "text": "Burns processed fuel and feeds shield fields, and only them: no cable and no other machine can draw from it.$(br2)Do not start with it: coal or a few Field Dynamos are enough for a Small or Medium generator. A reactor pays off from the Big one on, or once a field needs more than about 1,000 FE per tick."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "One stage",
+      "text": "A base, one to three fuel channels, a rod drive on top, casings all round. The console takes the middle of one side.",
+      "multiblock": {
+        "mapping": {
+          "C": "create_bulwark:reactor_casing",
+          "0": "create_bulwark:reactor_casing",
+          "F": "create_bulwark:reactor_fuel_channel",
+          "D": "create_bulwark:reactor_rod_drive",
+          "O": "create_bulwark:field_reactor_console[facing=south]"
+        },
+        "pattern": [
+          [
+            "CCC",
+            "CDC",
+            "CCC"
+          ],
+          [
+            "CCC",
+            "CFC",
+            "COC"
+          ],
+          [
+            "CCC",
+            "C0C",
+            "CCC"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Look at an unfinished console with goggles: outlines show every missing block, and red ones show a wrong block.$(br2)One, two or three $(thing)stages$() give 1, 2.5 and 5 times the output, and 1, 2 and 3.2 times the heat.$(br2)Machines go on the outside, on any layer, and face away from the vessel."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:reactor_fuel_injector",
+      "text": "Takes fuel in and gives spent fuel out, by hand, funnel or chute. An empty hand takes the spent fuel. When there is no room for it, the reactor stops."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:reactor_circulator",
+      "text": "Moves 1 mB of water per tick for every 4 RPM. The water boils away, so keep it coming. It opens at 500 °C.$(br2)$(item)Radiator Fins$() on the shell also cool, up to 16 of them, if no field uses them."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:reactor_field_coupling",
+      "text": "Joins the reactor to one field, over a $(item)Field Bus$() or right beside a generator. It uses no module slot. With several couplings, the box on the front sets who is served first."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Ember Briquette$(): 20,000 FE per tick with one stage. Slow and cool, but slag builds up in the core.$(br2)$(thing)Clad Fuel Rod$(): 32 times as much. Follows the load within half a minute.$(br2)$(thing)Resonant Fuel Rod$(): 1,000 times as much and very fast. It never runs below a quarter, and it stays hot after a stop."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The rods follow what the fields ask for. When they are full, the reactor goes to standby and burns nothing.$(br2)A cold core first warms up to 250 °C. A lit $(item)Blaze Burner$() under the middle of the base makes that faster.$(br2)Slag washes out by itself while the reactor is stopped, below 150 °C, with a turning circulator that has water."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Above 850 °C the output falls. At 1000 °C the reactor makes an $(thing)emergency stop$(): the rods drop, the vents open and the fuel in the core is lost. Nothing around it is harmed. It starts again below 350 °C.$(br2)After three emergency stops in ten minutes of running it stays off until you right-click the console."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A signal on the console or the rod drive drops the rods at once. The lower box on the console changes that: run only with a signal, or follow its strength. The upper box limits the output.$(br2)Right-click the console with an empty hand to stop it by its handle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Comparators read the temperature at the console (12 or more is too hot), the fuel at the injector, the water at the circulator and the load at the coupling.$(br2)Display Links show state, temperature, output and fuel. Computers find it as $(thing)bulwark_reactor$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:field_reactor_console",
+      "recipe2": "create_bulwark:reactor_casing",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:reactor_fuel_channel",
+      "recipe2": "create_bulwark:reactor_rod_drive",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:reactor_fuel_injector",
+      "recipe2": "create_bulwark:reactor_circulator",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:reactor_field_coupling",
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Module limit",
+  "icon": "create_bulwark:integrity_matrix",
+  "category": "create_bulwark:modules",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Module limit$(): each core accepts 24 modules by default. Modules above the limit are ignored. Remove extra modules or raise the server limit; shape and style configuration is kept on the core."
+    }
+  ]
+}

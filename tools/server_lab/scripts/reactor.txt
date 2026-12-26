@@ -1,0 +1,27 @@
+gamerule spawnChunkRadius 0
+forceload add 0 0 31 15
+wait 3
+fill 15 -60 7 17 -58 9 create_bulwark:reactor_casing
+setblock 16 -59 8 create_bulwark:reactor_fuel_channel
+setblock 16 -58 8 create_bulwark:reactor_rod_drive
+setblock 16 -59 7 create_bulwark:field_reactor_console[facing=north]{HandStop:1b}
+setblock 16 -58 6 create_bulwark:reactor_fuel_injector[facing=north]
+wait 2
+data merge block 16 -58 6 {Items:{Size:5,Items:[{Slot:0,id:"create_bulwark:clad_fuel_rod",count:5}]}}
+data merge block 16 -59 7 {Core:{State:0,Fuel:"clad",Charge:123456789L,Buffer:5000001L,Temperature:900.0d,Fouling:0.25d,Trips:2}}
+expect 1b <- data get block 16 -59 7 Formed
+expect Test passed <- execute if block 15 -60 7 create_bulwark:reactor_casing[cell=north_west,layer=base]
+restart
+include reactor_state.txt
+save-all flush
+until 60 Saved the game
+setblock 15 -60 7 air
+wait 1
+expect 0b <- data get block 16 -59 7 Formed
+kill
+include reactor_state.txt
+forceload remove all
+wait 8
+expect not loaded <- data get block 16 -59 7
+forceload add 0 0 31 15
+include reactor_state.txt

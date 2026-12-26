@@ -1,0 +1,12 @@
+{
+  "name": "Tipos de daño",
+  "icon": "minecraft:arrow",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cada proyectil tiene un tipo de daño: cinético, explosivo, perforante, térmico, energía, metralla… Los proyectiles de Big Cannons, las balas de Gunsmithing y los de vanilla tienen perfil. Los impactos de refilón hacen menos daño."
+    }
+  ]
+}

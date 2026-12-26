@@ -1,0 +1,12 @@
+{
+  "name": "Resonancia dual",
+  "icon": "minecraft:amethyst_shard",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Resonancia dual$(): alimenta el núcleo con rotación $(l)y$() una fuente de cristales, combustible o FE a la vez. Da $(thing)x1,75$() de integridad y regenera $(thing)x1,5$(). Combustible/FE sin rotación da la mitad de regeneración."
+    }
+  ]
+}

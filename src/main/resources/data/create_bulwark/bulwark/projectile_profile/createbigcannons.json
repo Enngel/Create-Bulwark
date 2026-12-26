@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "match": {
+        "class": "rbasamoyai.createbigcannons.munitions.big_cannon.AbstractBigCannonProjectile"
+      },
+      "damage_type": "create_bulwark:piercing",
+      "damage": 300,
+      "speed_reference": 5.0,
+      "speed_exponent": 1.0,
+      "on_shield": "detonate"
+    },
+    {
+      "match": {
+        "class": "rbasamoyai.createbigcannons.munitions.autocannon.AbstractAutocannonProjectile"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 30,
+      "speed_reference": 5.0,
+      "speed_exponent": 1.0,
+      "on_shield": "stop",
+      "max_reflections": 0
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:he_shell"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 250,
+      "priority": 10
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:ap_shell"
+      },
+      "damage_type": "create_bulwark:piercing",
+      "damage": 450,
+      "priority": 10,
+      "speed_reference": 5.0,
+      "speed_exponent": 1.0
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:ap_shot"
+      },
+      "damage_type": "create_bulwark:piercing",
+      "damage": 450,
+      "priority": 10,
+      "speed_reference": 5.0,
+      "speed_exponent": 1.0
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:shrapnel_shell"
+      },
+      "damage_type": "create_bulwark:shrapnel",
+      "damage": 240,
+      "priority": 10
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:smoke_shell"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 5,
+      "priority": 10
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:fluid_shell"
+      },
+      "damage_type": "create_bulwark:fluid",
+      "damage": 60,
+      "priority": 10
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:drop_mortar_shell"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 250,
+      "priority": 10
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:flak_autocannon"
+      },
+      "damage_type": "create_bulwark:shrapnel",
+      "damage": 30,
+      "priority": 10,
+      "on_shield": "detonate",
+      "max_reflections": 0
+    },
+    {
+      "match": {
+        "entity": "createbigcannons:machine_gun_bullet"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 10,
+      "priority": 10,
+      "on_shield": "stop",
+      "max_reflections": 0
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.heavy_autocannon.munitions.AbstractHeavyAutocannonProjectile"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 60,
+      "speed_reference": 5.0,
+      "speed_exponent": 1.0,
+      "on_shield": "stop",
+      "max_reflections": 0
+    }
+  ]
+}

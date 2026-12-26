@@ -1,0 +1,217 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/field_architect_table.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/field_architect_table",
+    "particle": "create_bulwark:block/machine/field_architect_table"
+  },
+  "elements": [
+    {
+      "name": "field_architect_table_holo__h0",
+      "from": [
+        5.5,
+        16.5,
+        5.5
+      ],
+      "to": [
+        10.5,
+        17.5,
+        10.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2.5,
+            8.375,
+            3.75,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            8.375,
+            3.75,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            2.5,
+            8.375,
+            3.75,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            2.5,
+            8.375,
+            3.75,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            6.125,
+            1.5,
+            6.75
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            2,
+            6.125,
+            3.25,
+            6.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "field_architect_table_holo__h1",
+      "from": [
+        6.2,
+        17.5,
+        6.2
+      ],
+      "to": [
+        9.8,
+        18.4,
+        9.8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5.75,
+            8.375,
+            6.75,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            5.75,
+            8.375,
+            6.75,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            5.75,
+            8.375,
+            6.75,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.75,
+            8.375,
+            6.75,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            3.75,
+            6.125,
+            4.75,
+            6.625
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "field_architect_table_holo__h2",
+      "from": [
+        7,
+        18.4,
+        7
+      ],
+      "to": [
+        9,
+        19,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            11.5,
+            8.375,
+            12,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            11.5,
+            8.375,
+            12,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            11.5,
+            8.375,
+            12,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            11.5,
+            8.375,
+            12,
+            8.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            4.25,
+            7.5,
+            4.75,
+            7.75
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

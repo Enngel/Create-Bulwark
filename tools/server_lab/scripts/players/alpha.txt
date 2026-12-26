@@ -1,0 +1,22 @@
+hud off
+wait 40
+chat READY
+hear PLACE
+slot 0
+use 8 -61 8 up
+wait 20
+chat PLACED
+hear LOOK
+field 8 -60 8 status=(ONLINE|STRAINED|CRITICAL)/[1-9].* be=true .*drawn=true
+snap alpha_up
+chat SEEN
+hear BACK
+wait 60
+field 8 -60 8 status=(ONLINE|STRAINED|CRITICAL)/[1-9].* be=true .*drawn=true
+snap alpha_back
+chat SEEN
+hear DOWN
+field 8 -60 8 status=LOCKOUT/0
+snap alpha_down
+chat SEEN
+wait 40

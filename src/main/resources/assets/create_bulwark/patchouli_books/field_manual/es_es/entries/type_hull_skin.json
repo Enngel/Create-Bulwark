@@ -1,0 +1,64 @@
+{
+  "name": "Piel de casco",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): todo lo que queda dentro. Solo en naves.$(br2)$(2)+ Se ciñe al casco de la nave: barata y rápida de levantar$()$(br2)$(4)- Más débil (x0,85); las explosiones cercanas salpican dentro (x1,25 explosivo). Solo en naves$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perks",
+      "text": "$(thing)Tarjetas de ventaja$(): una cada vez. Haz clic derecho en la $(item)Lente de forma$() con la tarjeta, o usa su pantalla.$(br2)Lo que una tarjeta ahorra o hace cuesta $(thing)Pulso$(). Sin Pulso el escudo aguanta, pero la tarjeta deja de ayudar. Sus debilidades siempre cuentan.$(br2)Las gafas dicen qué tarjeta hay y con cuánta fuerza actúa."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_blast_baffles",
+      "title": "Deflectores antiexplosión",
+      "text": "Una explosión a menos de 2 segundos de la anterior cuesta la mitad, y todas cuestan x0,7. Cada impacto suavizado cuesta Pulso. Los proyectiles sólidos y perforantes pegan x1,1."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_ram_plating",
+      "title": "Blindaje de embestida",
+      "text": "Un choque devuelve en FE la mitad de lo que cuesta repararlo. Los choques y los proyectiles sólidos cuestan x0,7, a cambio de Pulso. Los láseres pegan x1,2."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_slipstream",
+      "title": "Estela",
+      "text": "Los proyectiles sólidos y perforantes cuestan menos cuanto más rápido vuela la nave: desde 4 bloques por segundo, hasta un 40 % menos a 20. Cuesta Pulso. Por debajo de esa velocidad pegan x1,1."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_dock_crew",
+      "title": "Equipo de muelle",
+      "text": "Tras 5 segundos en reposo el escudo se regenera el doble de rápido y empieza antes tras un impacto. El extra cuesta Pulso. En marcha se regenera a x0,75."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_silent_running",
+      "title": "Marcha silenciosa",
+      "text": "La piel no se ve hasta que algo la golpea; entonces se muestra 10 segundos. Mientras está oculta, los mobs notan a la tripulación desde la mitad de distancia. Gasta Pulso. Las explosiones pegan x1,15."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_0",
+      "recipe": "create_bulwark:perk_card_blast_baffles",
+      "recipe2": "create_bulwark:perk_card_ram_plating"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_1",
+      "recipe": "create_bulwark:perk_card_slipstream",
+      "recipe2": "create_bulwark:perk_card_dock_crew"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_2",
+      "recipe": "create_bulwark:perk_card_silent_running"
+    }
+  ]
+}

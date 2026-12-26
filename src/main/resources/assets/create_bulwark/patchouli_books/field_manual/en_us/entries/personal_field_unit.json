@@ -1,0 +1,33 @@
+{
+  "name": "Personal Field Unit",
+  "icon": "create_bulwark:personal_field_unit",
+  "category": "create_bulwark:basics",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:personal_field_unit",
+      "text": "A small field for one person. Carry it in your $(thing)off hand$(): it takes the place of a shield or a totem there, not of your armour. It works on the damage that gets past your armour and pays for each point from its charge."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Charge.$() A full unit holds $(thing)40,000 Pulse$(), enough to take 20 hearts of damage in all. Hold an $(item)Emergency Cell$() in your main hand and right-click in the air: one cell fills the unit in your off hand completely."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protocols.$() Hold the unit in your main hand and right-click to change what it does. It refuses for 10 seconds after a hit, so choose before the fight.$(br2)$(thing)Reserve$(): takes half of every hit, up to 4 hearts each. Only a cell fills it again."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Grid$(): takes 30 % of every hit, up to 2.5 hearts each. Inside your own field, or that of someone who trusts you, it fills up again to 16,000. That field pays the Pulse, so it needs Field Dynamos to do more than a little. It keeps half of its own and gives nothing while it is hot. The unit waits 5 seconds after a hit."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Emergency$(): does nothing until a hit would leave you with less than 3 hearts. Then it takes everything for 3 seconds, up to 10 hearts, and rests for a minute. While one unit rests, no other unit you carry opens, and its protocol cannot be changed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)What it does not stop:$() falls, fire and lava, drowning, hunger, poison and other magic, the Warden's boom, the void. An empty unit does nothing: the bar under the item shows what is left."
+    }
+  ]
+}

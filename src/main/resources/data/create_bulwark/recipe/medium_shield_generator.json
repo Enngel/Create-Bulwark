@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SFS",
+    "MGM",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "F": {
+      "item": "create_bulwark:field_coil"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "G": {
+      "item": "create_bulwark:small_shield_generator"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "create_bulwark:medium_shield_generator"
+  }
+}

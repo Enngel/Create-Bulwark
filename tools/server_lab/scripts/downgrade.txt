@@ -1,0 +1,10 @@
+include old_world.txt
+include old_world_checks.txt
+setblock 11 -59 8 create_bulwark:emergency_rack
+setblock 12 -60 12 create_bulwark:field_anchor
+config wardRadius = 7.0
+jar old
+include old_world_checks.txt
+expect The block at .* is not a block entity|not a block <- data get block 11 -59 8
+jar new
+config wardRadius is 6.0

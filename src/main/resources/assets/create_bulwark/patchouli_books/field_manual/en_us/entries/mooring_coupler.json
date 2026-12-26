@@ -1,0 +1,26 @@
+{
+  "name": "Mooring Coupler",
+  "icon": "create_bulwark:mooring_coupler",
+  "category": "create_bulwark:modules",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:mooring_coupler",
+      "text": "Fills the field of a docked ship from your base. Put one coupler on the $(item)Field Bus$() of each field, with the plugs facing each other."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "When both rest within 8 blocks for 2 seconds, a hose joins them. A base gives FE to a ship. Two ships, or two bases, share until both stores are about even. The hose lets go when the ship leaves."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Up to 2,000 FE/t leave the giver, and 10% is lost on the way. The giver always keeps a quarter of its store. Only a field whose owner trusts you gives you FE. Turn the value box to choose $(thing)Only give$(), $(thing)Only take$() or $(thing)Off$(). A comparator reads 15 while FE flows."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:mooring_coupler",
+      "text": ""
+    }
+  ]
+}

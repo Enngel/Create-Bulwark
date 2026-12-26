@@ -1,0 +1,24 @@
+{
+  "name": "Your first shield",
+  "icon": "create_bulwark:field_bus",
+  "category": "create_bulwark:basics",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A Bulwark shield generator is the $(thing)core$(): any class, starting with the $(item)Small Shield Generator$(). Connect $(item)Field Bus$() to it and touch the bus with modules: they join the core's $(thing)assembly$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Minimum shield:$(br)1. Generator + redstone signal.$(br)2. Field Bus.$(br)3. $(item)Field Dynamo$() on a shaft at 32 RPM or more.$(br)4. $(item)Integrity Matrix$().$(br)5. FE into the generator.$(br2)No crystals needed."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wear $(item)Engineer's Goggles$() and look at the generator or any module: state, integrity, Pulse, temperature and plain-language warnings with the fix."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Everything is done in the world: goggles to read the field, the $(item)Field Architect's Table$() to change it, and redstone, Field Links or a computer to automate it."
+    }
+  ]
+}

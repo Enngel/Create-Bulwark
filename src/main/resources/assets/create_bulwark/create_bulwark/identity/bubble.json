@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "description": "Closed sphere: smooth body, a soft double rim with a cool inner tint and a warm outer halo; boots by expanding evenly.",
+  "reveal": {
+    "coord": "polar",
+    "duration": 16,
+    "scale_from": 0.55,
+    "ease": "ease_out_back"
+  },
+  "style_opacity": 0.85,
+  "layers": [
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "id": "film_violet",
+      "color": "#D9CDE7",
+      "power": 4.0,
+      "opacity": 0.18,
+      "emissive": 0.8
+    },
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "id": "film_green",
+      "color": "#B5E2D7",
+      "power": 6.0,
+      "opacity": 0.15,
+      "emissive": 0.8
+    },
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "id": "inner_rim",
+      "color": "style",
+      "power": 8.0,
+      "opacity": 0.3,
+      "emissive": 1.0
+    },
+    {
+      "type": "create_bulwark:caustics",
+      "id": "sheen",
+      "color": "#FFFFFF",
+      "cell_size": 4.0,
+      "opacity": 0.07,
+      "scroll": [
+        0.012,
+        0.006
+      ]
+    },
+    {
+      "type": "create_bulwark:specular",
+      "id": "perk_rebound",
+      "visible_when": "perk == 1",
+      "opacity": "0.4 + 0.6 * perk_level",
+      "color": "#E8F0FF",
+      "power": 18,
+      "emissive": 1.0
+    },
+    {
+      "type": "create_bulwark:bands",
+      "id": "perk_cool_hits",
+      "visible_when": "perk == 7",
+      "opacity": "0.1 + 0.55 * perk_level",
+      "color": "#8FE6FF",
+      "mapping": "axial",
+      "count": 1,
+      "line_width": 0.03,
+      "cell_size": 2.2,
+      "scroll": [
+        0,
+        0.12
+      ],
+      "emissive": 0.9
+    },
+    {
+      "type": "create_bulwark:noise_flow",
+      "id": "perk_elastic",
+      "visible_when": "perk == 8 && perk_level > 0.02",
+      "opacity": "0 + 0.8 * perk_level",
+      "color": "#C08BFF",
+      "cell_size": 3.2,
+      "scroll": [
+        0.03,
+        0.05
+      ],
+      "emissive": 1.0
+    },
+    {
+      "type": "create_bulwark:tri_lattice",
+      "id": "perk_memory",
+      "visible_when": "perk == 9 && perk_level > 0.02",
+      "opacity": "0 + 0.25 * perk_level",
+      "color": "#7DFFB8",
+      "cell_size": 1.8,
+      "line_width": 0.05,
+      "emissive": 0.9
+    },
+    {
+      "type": "create_bulwark:caustics",
+      "id": "perk_feather",
+      "visible_when": "perk == 10",
+      "opacity": "0.05 + 0.3 * perk_level",
+      "color": "#FFFFFF",
+      "cell_size": 2.4,
+      "scroll": [
+        0.004,
+        0.02
+      ],
+      "emissive": 0.7
+    }
+  ],
+  "edge": {
+    "color": "style",
+    "opacity": 0.85,
+    "ground": 0.45,
+    "emissive": 1.0
+  },
+  "reactions": [
+    {
+      "on": "hit",
+      "effects": [
+        {
+          "type": "dent",
+          "radius": 3.0,
+          "depth": "clamp(strength * 0.006, 0.08, 0.45)",
+          "duration": 22
+        }
+      ]
+    },
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 22,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 12,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

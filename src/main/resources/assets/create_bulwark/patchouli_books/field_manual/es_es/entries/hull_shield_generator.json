@@ -1,0 +1,21 @@
+{
+  "name": "Generador de escudo de casco",
+  "icon": "create_bulwark:hull_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:hull_shield_generator",
+      "text": "La rama de vehículos aporta $(thing)3000 de integridad$(), un 4 % de regeneración por segundo y 16 ranuras. La Piel de casco sigue el exterior. Con Cúpula o Burbuja, el generador de casco admite un margen base de 0 a 8 bloques."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)fuerza$() llega a $(thing)x20$(), pero solo con $(thing)equipo de casco$(): cada $(item)Matriz de integridad$() sana en su bus de campo sostiene 400 m² de escudo un paso por encima de x1, y en el de casco no ocupa ranura de módulo. Los barcos más grandes necesitan más: las gafas muestran el tamaño del vehículo, la superficie del escudo y cuántas matrices pide la fuerza elegida."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Receta: arriba, $(item)Latón resonante$() entre $(item)Láminas resistentes$(); en medio, $(item)Revestimiento de latón$() entre $(item)Tubos de electrones$(); abajo, un $(item)Mecanismo de precisión$() entre $(item)Láminas resistentes$(). Una señal de redstone lo enciende. Su cuerpo acepta hasta 2.000 FE por tick de FE o combustible de horno; cada $(item)Puerto de energía del campo$() de su bus suma su propio caudal. Tras un colapso vuelve en 5 segundos (3 s caído y luego 2 s de arranque en frío en los que ya está en pie)."
+    }
+  ]
+}

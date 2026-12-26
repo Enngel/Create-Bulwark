@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_bulwark:shape_card"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "id": "create_bulwark:shape_card",
+    "count": 1,
+    "components": {
+      "create_bulwark:shield_type": "create_bulwark:dome"
+    }
+  }
+}

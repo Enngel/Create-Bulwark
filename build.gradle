@@ -1,0 +1,192 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = mod_version
+group = mod_group
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+    validateAccessTransformers = false
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+def inst = System.getenv('BULWARK_INSTANCE_MODS') ?: project.findProperty('instance_mods')
+if (inst == null || !file(inst).isDirectory()) {
+    throw new GradleException("Create: Bulwark needs the pack's mods folder to compile against. Set BULWARK_INSTANCE_MODS "
+            + "or -Pinstance_mods=<folder> (or instance_mods in gradle.properties). Current value: '" + inst + "'")
+}
+def packJar = { String name ->
+    def f = file("${inst}/${name}")
+    if (!f.isFile()) {
+        throw new GradleException("Missing compile-only dependency '" + name + "' in " + inst
+                + " (update the jar name in build.gradle if the pack was updated)")
+    }
+    return f
+}
+
+def createJar = packJar('create-1.21.1-6.0.10.jar')
+def sableJar = packJar('sable-neoforge-1.21.1-2.0.6.jar')
+def embedded = tasks.register('unpackCompileLibraries', Sync) {
+    from(zipTree(createJar)) {
+        include 'META-INF/jarjar/Registrate-MC1.21-1.3.0+67.jar',
+                'META-INF/jarjar/flywheel-neoforge-1.21.1-1.0.6.jar',
+                'META-INF/jarjar/ponder-neoforge-1.0.82+mc1.21.1.jar'
+    }
+    from(zipTree(sableJar)) { include 'META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar' }
+    into layout.buildDirectory.dir('compile-libraries')
+}
+
+dependencies {
+    compileOnly files(
+            createJar, sableJar,
+            packJar('create_radar-5.1.1-1.21.1.jar'),
+            packJar('vista-1.21.1-6.0.4-neoforge.jar'),
+            packJar('jei-1.21.1-neoforge-19.76.1.484.jar'),
+            packJar('cc-tweaked-1.21.1-forge-1.119.0.jar'),
+            packJar('Jade-1.21.1-NeoForge-15.10.6.jar'),
+            packJar('xaerominimap-neoforge-1.21.1-26.6.0.jar'),
+            packJar('xaeroworldmap-neoforge-1.21.1-1.47.0.jar')
+    )
+    compileOnly files(fileTree(layout.buildDirectory.dir('compile-libraries')) { include '**/*.jar' }).builtBy(embedded)
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.2'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+sourceSets {
+    test {
+        compileClasspath += sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.compileClasspath
+    }
+}
+
+test {
+    useJUnitPlatform { excludeTags 'perf' }
+    exclude '**/FieldPreview*'
+}
+
+tasks.register('perfCheck', Test) {
+    group = 'verification'
+    description = 'Runs the wall-clock performance checks (@Tag perf), not part of build'
+    testClassesDirs = sourceSets.test.output.classesDirs
+    classpath = sourceSets.test.runtimeClasspath
+    useJUnitPlatform { includeTags 'perf' }
+    exclude '**/FieldPreview*'
+    outputs.upToDateWhen { false }
+    testLogging { showStandardStreams = true; exceptionFormat = 'full' }
+}
+
+tasks.register('fieldPreview', Test) {
+    group = 'verification'
+    description = 'Renders offline previews of the shield field into build/preview'
+    testClassesDirs = sourceSets.test.output.classesDirs
+    classpath = sourceSets.test.runtimeClasspath
+    useJUnitPlatform()
+    filter { includeTestsMatching 'com.en001.bulwark.client.visual.FieldPreview' }
+    systemProperty 'bulwark.preview', layout.buildDirectory.dir('preview').get().asFile.absolutePath
+    systemProperty 'bulwark.preview.scenes', (project.findProperty('previewScenes') ?: 'all')
+    systemProperty 'bulwark.preview.resources', file('src/main/resources').absolutePath
+    systemProperty 'bulwark.preview.old', (project.findProperty('previewOld') ?: '')
+    systemProperty 'java.awt.headless', 'true'
+    maxHeapSize = '3g'
+    outputs.upToDateWhen { false }
+    testLogging { showStandardStreams = true; exceptionFormat = 'full' }
+}
+
+var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    var replaceProperties = [
+            mod_id     : mod_id,
+            mod_version: mod_version,
+            neo_version: neo_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from 'src/main/templates'
+    into 'build/generated/sources/modMetadata'
+}
+sourceSets.main.resources.srcDir generateModMetadata
+tasks.named('processResources', ProcessResources) {
+    from('examples/computercraft') {
+        include '*.lua'
+        exclude 'bulwark.lua'
+        into 'data/computercraft/lua/rom/programs/bulwark'
+    }
+    from('examples/computercraft') {
+        include 'bulwark.lua'
+        into 'data/computercraft/lua/rom/programs'
+    }
+    from('examples/computercraft') {
+        include 'help.txt'
+        rename { 'bulwark.txt' }
+        into 'data/computercraft/lua/rom/help'
+    }
+}
+neoForge.ideSyncTask generateModMetadata
+
+processResources {
+    from('DATA_FORMATS.md') { into 'assets/create_bulwark/docs' }
+    filteringCharset = 'UTF-8'
+    filesMatching(['**/*.json', '**/*.mcmeta', '**/*.toml', '**/*.md']) {
+        filter(org.apache.tools.ant.filters.FixCrLfFilter,
+                eol: org.apache.tools.ant.filters.FixCrLfFilter.CrLf.newInstance('lf'))
+    }
+}
+
+tasks.register('archiveOldJars') {
+    group = 'build'
+    description = 'Moves create_bulwark jars of other versions from build/libs to build/libs-old'
+    doLast {
+        def libs = layout.buildDirectory.dir('libs').get().asFile
+        def old = layout.buildDirectory.dir('libs-old').get().asFile
+        def keep = "${mod_id}-${mod_version}.jar"
+        libs.listFiles()?.findAll { it.name.startsWith("${mod_id}-") && it.name.endsWith('.jar') && it.name != keep }?.each { f ->
+            old.mkdirs()
+            def dest = new File(old, f.name)
+            if (dest.exists()) dest = new File(old, f.name + '.' + UUID.randomUUID())
+            if (!f.renameTo(dest)) logger.warn("could not move ${f.name} to build/libs-old")
+        }
+    }
+}
+
+jar {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    dependsOn 'archiveOldJars'
+    from(files('LICENSE', 'SOUND_CREDITS.md')) {
+        into 'META-INF'
+        filteringCharset = 'UTF-8'
+        filter(org.apache.tools.ant.filters.FixCrLfFilter,
+                eol: org.apache.tools.ant.filters.FixCrLfFilter.CrLf.newInstance('lf'))
+    }
+    manifest {
+        attributes([
+                'Specification-Title'   : mod_id,
+                'Specification-Vendor'  : 'Enngel_0',
+                'Implementation-Title'  : mod_id,
+                'Implementation-Version': mod_version,
+                'Implementation-Vendor' : 'Enngel_0'
+        ])
+    }
+}

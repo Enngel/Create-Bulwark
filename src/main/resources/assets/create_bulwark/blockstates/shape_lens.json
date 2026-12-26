@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_bulwark:block/shape_lens"
+    },
+    "facing=south": {
+      "model": "create_bulwark:block/shape_lens",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "create_bulwark:block/shape_lens",
+      "y": 90
+    },
+    "facing=west": {
+      "model": "create_bulwark:block/shape_lens",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "create_bulwark:block/shape_lens",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "create_bulwark:block/shape_lens",
+      "x": 90
+    }
+  }
+}

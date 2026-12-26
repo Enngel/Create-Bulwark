@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "order": 4,
+  "coverage": "plane",
+  "shape": {
+    "ground": "wall",
+    "ship": "none"
+  },
+  "modifiers": {
+    "integrity": 1.6,
+    "heat": 0.9
+  },
+  "resist": {
+    "create_bulwark:piercing": 0.75,
+    "create_bulwark:kinetic": 0.85
+  },
+  "style": "create_bulwark:riveted_bulkhead",
+  "weak_zone": {
+    "zone": "edge",
+    "multiplier": 1.3
+  },
+  "enabled": false,
+  "fallback": "create_bulwark:dome"
+}

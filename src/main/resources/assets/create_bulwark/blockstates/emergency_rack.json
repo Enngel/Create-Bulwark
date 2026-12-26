@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_bulwark:block/emergency_rack"
+    },
+    "facing=east": {
+      "model": "create_bulwark:block/emergency_rack",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_bulwark:block/emergency_rack",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_bulwark:block/emergency_rack",
+      "y": 270
+    }
+  }
+}

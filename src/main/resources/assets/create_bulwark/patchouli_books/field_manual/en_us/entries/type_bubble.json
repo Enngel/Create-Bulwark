@@ -1,0 +1,64 @@
+{
+  "name": "Bubble",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$() everything inside. Its large surface area costs more to maintain.$(br2)Install a $(item)Rebound Perk Card$() in the Shape Lens to reflect blocked shots at a Pulse cost. With Rebound installed, lasers deal 50% more damage and energy deals 30% more."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perks",
+      "text": "$(thing)Perk cards$(): one at a time. Right-click the $(item)Shape Lens$() with the card, or use its screen.$(br2)What a card saves or does costs $(thing)Pulse$(). Without Pulse the shield still holds, but the card stops helping. Its weaknesses always count.$(br2)The goggles name the card and show how strongly it works."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_rebound",
+      "title": "Rebound",
+      "text": "Blocked shots fly back at whoever fired them. Each one costs Pulse, heavy shots more. Lasers hit x1.5 and energy x1.3."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_thermal_lining",
+      "title": "Thermal Lining",
+      "text": "Lasers cost x0.6 and energy x0.8, and those hits don't heat the coils. Each softened hit costs Pulse. Explosions hit x1.15."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_elastic_shell",
+      "title": "Elastic Shell",
+      "text": "Half of each hit is paid over the next 6 seconds, so the shield can recover in between. The debt is always paid, even if it brings the shield down. Costs Pulse. Piercing shots hit x1.2."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_resonant_memory",
+      "title": "Resonant Memory",
+      "text": "Each repeated hit of the same kind costs 7% less, down to 42% less. A new kind of attack costs x1.1 and starts over. It forgets after 10 seconds. Costs Pulse."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_feather_field",
+      "title": "Feather Field",
+      "text": "Your side, its pets and villagers take no fall damage inside. Each landing costs Pulse for its height. Collisions hit x1.25."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_0",
+      "recipe": "create_bulwark:perk_card_rebound",
+      "recipe2": "create_bulwark:perk_card_thermal_lining"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_1",
+      "recipe": "create_bulwark:perk_card_elastic_shell",
+      "recipe2": "create_bulwark:perk_card_resonant_memory"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_2",
+      "recipe": "create_bulwark:perk_card_feather_field"
+    }
+  ]
+}

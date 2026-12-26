@@ -1,0 +1,25 @@
+{
+  "name": "Field Architect's Table",
+  "icon": "create_bulwark:field_architect_table",
+  "category": "create_bulwark:shapes",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_architect_table",
+      "text": "The $(item)Field Architect's Table$() edits its field with buttons and sliders. $(thing)Look$(): style, colour, intensity, speed, texture scale (look only). $(thing)Shape$(): the shield's radius, size and strength (the shield type comes from the Shape Lens card). $(thing)Passage$() and $(thing)Sides$(): see the next pages. Connect it to the Field Bus; on its own it says how."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Turn on $(thing)Live$() to see every change on the real field at once. Everything you apply is kept by the field itself (on its Shield Generator), so adding or removing modules never loses it. The look works with or without a Pattern Projector."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Sides$() tab: open any side of the field on purpose (the bottom to land a ship, one side as a door), see what each side has left, and read the $(thing)last hits$(): what hit the field, how hard, and whether it got through. A side button acts at once, like a lever."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Open $(thing)Overview$() and choose $(thing)Field access$(). As the owner, invite an online player by name to edit this field. Invited players can adjust it and swap cards. Use $(thing)Revoke$() to withdraw access, even if they are offline. Owners manage their own list."
+    }
+  ]
+}

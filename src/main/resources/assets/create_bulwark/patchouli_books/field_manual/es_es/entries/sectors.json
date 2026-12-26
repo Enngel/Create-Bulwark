@@ -1,0 +1,20 @@
+{
+  "name": "Sectores del campo",
+  "icon": "minecraft:compass",
+  "category": "create_bulwark:shapes",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cuando el servidor divide los campos en $(thing)sectores$(), un campo tiene seis lados: proa (hacia donde mira la Lente de forma), popa, babor, estribor, arriba y abajo. Cada uno guarda una sexta parte de la integridad. Las gafas y la pestaña Lados de la mesa muestran todos los lados."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un lado que se agota $(thing)se abre$(): por ahí pasan los disparos mientras el resto aguanta, y la mitad del exceso se reparte a sus vecinos. La integridad fluye poco a poco hacia el lado golpeado; un lado roto se cierra cuando la regeneración lo rellena. Los seis caídos = colapso."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Compuertas$(): también se puede abrir un lado a propósito, por ejemplo el de abajo para aterrizar o atracar una nave. Deja pasar todo y no gasta nada, haya sectores o no. Ábrelo en la $(item)Mesa del arquitecto de campo$() (pestaña $(thing)Lados$()), o con un $(item)Enlace de campo$() en un canal de Abrir lado mientras su señal esté encendida."
+    }
+  ]
+}

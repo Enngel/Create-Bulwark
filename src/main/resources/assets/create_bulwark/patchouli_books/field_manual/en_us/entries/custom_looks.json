@@ -1,0 +1,16 @@
+{
+  "name": "Custom looks",
+  "icon": "create_bulwark:style_card",
+  "category": "create_bulwark:control",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Your own looks$(): open the $(item)Field Architect's Table$(), $(thing)Look$() tab. Pick a colour, the intensity, the speed and the texture scale (look only; the shield's size is in the Shape tab); the style too, unless a $(item)Pattern Projector$() gives it with its card."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Share a look$(): in the table's Look tab, $(thing)Copy code$() gives a code; $(thing)Paste code$() it at another table, or send it to a friend, to get the same field. Modpacks can add styles of their own: they show up next to the built-in ones."
+    }
+  ]
+}

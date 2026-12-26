@@ -1,0 +1,25 @@
+{
+  "name": "Interfaz de señales",
+  "icon": "create_bulwark:signal_interface",
+  "category": "create_bulwark:modules",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:signal_interface",
+      "text": "La redstone que recibe la $(item)interfaz de señales$() da al campo una $(thing)orden$(); un comparador en ella lee uno de los $(thing)valores$() del campo. De serie: una señal es espera, y el comparador lee la integridad."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los dos $(thing)diales$() de sus lados lo cambian. Izquierda: qué hace la señal (espera, activar, tamaño, fuerza, abrir un lado, reforzar un lado, protocolo...). Derecha: qué lee el comparador (integridad, energía, calor, hostil cerca, tiempo hasta la caída...). Son los mismos canales que en un $(l:create_bulwark:field_link)enlace de campo$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Agachado y con la mano vacía pasas al $(thing)modo pulso$(). Entonces cada pulsación de un botón activa o desactiva la orden, y también el uso con la mano vacía. Para la espera, su memoria sustituye a la señal constante de redstone del generador."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un campo obedece a una interfaz o un enlace solo mientras quien lo configuró pueda cambiar el campo. Uno pegado con un esquema necesita que lo use una vez alguien autorizado. Separado de su generador, no ordena nada y su comparador lee 0."
+    }
+  ]
+}

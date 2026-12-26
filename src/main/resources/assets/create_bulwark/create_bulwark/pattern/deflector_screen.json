@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../../../../../docs/schema/pattern.schema.json",
+  "schema": 1,
+  "base_opacity": 0.015,
+  "layers": [
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "id": "sheen",
+      "color": "#86BCFF",
+      "power": 3.6,
+      "opacity": 0.24,
+      "emissive": 0.75
+    },
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "id": "edge",
+      "color": "#D8ECFF",
+      "power": 8.0,
+      "opacity": 0.33
+    },
+    {
+      "type": "create_bulwark:hex_lattice",
+      "id": "cells",
+      "color": "#A9D3FF",
+      "cell_size": 1.15,
+      "line_width": 0.082,
+      "opacity": 0.85,
+      "hit_only": 1,
+      "emissive": 1.0
+    },
+    {
+      "type": "create_bulwark:caustics",
+      "id": "shimmer",
+      "color": "#86BCFF",
+      "cell_size": 4.0,
+      "opacity": 0.04,
+      "scroll": [
+        0.01,
+        0.006
+      ]
+    }
+  ]
+}

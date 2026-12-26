@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_aeronautics_throwable_rope_connector"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_bulwark:style_card"
+    },
+    {
+      "item": "create_aeronautics_throwable_rope_connector:throwable_rope_connector"
+    }
+  ],
+  "result": {
+    "id": "create_bulwark:style_card",
+    "count": 1,
+    "components": {
+      "create_bulwark:style": "create_bulwark:kinetic_barrier"
+    }
+  }
+}

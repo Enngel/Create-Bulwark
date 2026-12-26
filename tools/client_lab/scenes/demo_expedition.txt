@@ -1,0 +1,90 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+render 10
+cmd fill -4 -61 -4 4 -61 4 minecraft:stone_bricks
+cmd fill -4 -60 -4 4 -57 -4 minecraft:spruce_planks
+cmd fill -4 -60 -4 -4 -57 2 minecraft:spruce_planks
+cmd fill -4 -56 -4 4 -56 3 minecraft:spruce_slab
+cmd fill 4 -60 3 4 -57 3 minecraft:spruce_log
+cmd fill -4 -60 3 -4 -57 3 minecraft:spruce_log
+cam 4 -57.5 5 0 -60 0
+wait 6
+cmd item replace entity @s weapon.mainhand with create_bulwark:medium_shield_generator
+wait 3
+use 0 -61 0 up
+wait 5
+cmd setblock 0 -61 0 minecraft:redstone_block
+cmd setblock -1 -60 0 create_bulwark:field_bus
+cmd setblock -2 -60 0 create_bulwark:emergency_rack[facing=south]
+fe 0 -60 0 5000000
+wait 260
+cmd bulwark setintegrity 100
+cmd item replace entity @s weapon.mainhand with create_bulwark:field_anchor
+wait 3
+use 0 -60 0 south
+wait 10
+cam 63 -57 6 60 -60 0
+wait 60
+cmd fill 53 -61 -7 67 -61 7 minecraft:coarse_dirt replace minecraft:grass_block
+cmd fill 53 -60 -9 67 -56 -6 minecraft:stone
+cmd fill 55 -55 -9 65 -54 -7 minecraft:stone
+cmd fill 59 -60 -9 61 -58 -6 minecraft:air
+cmd fill 58 -60 -6 58 -58 -6 minecraft:oak_log
+cmd fill 62 -60 -6 62 -58 -6 minecraft:oak_log
+cmd fill 58 -57 -6 62 -57 -6 minecraft:oak_log[axis=x]
+cmd fill 60 -60 -9 60 -60 3 minecraft:rail
+cmd setblock 56 -58 -6 minecraft:iron_ore
+cmd setblock 64 -59 -6 minecraft:copper_ore
+cmd setblock 65 -57 -6 minecraft:coal_ore
+cmd fill 62 -60 1 62 -60 4 minecraft:white_wool
+cmd fill 63 -59 1 63 -59 4 minecraft:white_wool
+cmd fill 64 -58 1 64 -58 4 minecraft:white_wool
+cmd fill 65 -59 1 65 -59 4 minecraft:white_wool
+cmd fill 66 -60 1 66 -60 4 minecraft:white_wool
+cmd setblock 57 -60 3 minecraft:campfire
+cmd setblock 55 -60 0 minecraft:barrel
+cmd setblock 55 -60 1 minecraft:barrel
+cmd setblock 55 -59 0 minecraft:barrel
+cmd setblock 56 -60 5 minecraft:lantern
+cam 61 -57 4 58 -60 0
+wait 10
+use 58 -61 0 up
+wait 100
+cmd item replace entity @s weapon.mainhand with minecraft:air
+ask data get block 58 -60 0 Shown
+wait 60
+cam 71 -54 14 59 -58 -1
+wait 60
+snap g_camp
+cam 59.8 -58.4 2.4 58 -59.6 0
+wait 30
+snap g_anchor
+stores 0 -60 0 58 -60 0
+wait 40
+stores 0 -60 0 58 -60 0
+cmd summon minecraft:tnt 63 -56 6 {fuse:1}
+wait 5
+cam 71 -54 14 59 -58 -1
+wait 1
+snap g_hit
+cmd setblock 0 -61 0 minecraft:stone
+wait 60
+ask data get block 58 -60 0 Shown
+cam 59.8 -58.4 2.4 58 -59.6 0
+wait 30
+snap g_cut
+cmd item replace entity @s weapon.mainhand with create_bulwark:emergency_cell 2
+wait 3
+use 58 -60 0 south
+wait 20
+ask data get block 58 -60 0 Shown
+cmd setblock 0 -61 0 minecraft:redstone_block
+wait 260
+ask data get block 58 -60 0 Shown
+stores 0 -60 0 58 -60 0

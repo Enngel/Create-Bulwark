@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "match": {
+        "class": "com.nukateam.ntgl.common.foundation.entity.ProjectileEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 8,
+      "on_shield": "stop",
+      "max_reflections": 0
+    },
+    {
+      "match": {
+        "class": "com.nukateam.ntgl.common.foundation.entity.LaserProjectile"
+      },
+      "damage_type": "create_bulwark:energy",
+      "damage": 10,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.nukateam.ntgl.common.foundation.entity.ContinuousLaserProjectile"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 4,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.nukateam.ntgl.common.foundation.entity.TeslaProjectile"
+      },
+      "damage_type": "create_bulwark:energy",
+      "damage": 14,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.simibubi.create.content.equipment.potatoCannon.PotatoProjectileEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 6
+    },
+    {
+      "match": {
+        "class": "net.mehvahdjukaar.supplementaries.common.entities.CannonBallEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 40
+    },
+    {
+      "match": {
+        "class": "net.mehvahdjukaar.supplementaries.common.entities.BombEntity"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 60
+    },
+    {
+      "match": {
+        "class": "net.mehvahdjukaar.supplementaries.common.entities.SlingshotProjectileEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 3
+    },
+    {
+      "match": {
+        "class": "immersive_aircraft.entity.bullet.BulletEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 12
+    },
+    {
+      "match": {
+        "class": "com.jesz.createdieselgenerators.content.tools.ChemicalSprayerProjectileEntity"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 6
+    },
+    {
+      "match": {
+        "class": "com.drmangotea.tfmg.content.items.weapons.explosives.pipe_bomb.PipeBomb"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 40
+    },
+    {
+      "match": {
+        "class": "com.example.cbcenhancedshells.rack.SmallMissileEntity"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 120,
+      "on_shield": "detonate"
+    },
+    {
+      "match": {
+        "class": "com.example.cbcenhancedshells.rack.ClusterBombletEntity"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 40,
+      "on_shield": "detonate",
+      "max_reflections": 0
+    },
+    {
+      "match": {
+        "class": "com.example.cbcenhancedshells.rocket.RocketEntity"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 200,
+      "priority": 10,
+      "on_shield": "detonate"
+    },
+    {
+      "match": {
+        "class": "com.nukateam.ntgl.common.foundation.entity.MissileEntity"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 120,
+      "priority": 10,
+      "on_shield": "detonate"
+    }
+  ]
+}

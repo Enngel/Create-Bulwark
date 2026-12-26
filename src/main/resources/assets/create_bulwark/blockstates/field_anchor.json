@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "create_bulwark:block/field_anchor"
+    },
+    "facing=north,lit=true": {
+      "model": "create_bulwark:block/field_anchor"
+    },
+    "facing=east,lit=false": {
+      "model": "create_bulwark:block/field_anchor",
+      "y": 90
+    },
+    "facing=east,lit=true": {
+      "model": "create_bulwark:block/field_anchor",
+      "y": 90
+    },
+    "facing=south,lit=false": {
+      "model": "create_bulwark:block/field_anchor",
+      "y": 180
+    },
+    "facing=south,lit=true": {
+      "model": "create_bulwark:block/field_anchor",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "create_bulwark:block/field_anchor",
+      "y": 270
+    },
+    "facing=west,lit=true": {
+      "model": "create_bulwark:block/field_anchor",
+      "y": 270
+    }
+  }
+}

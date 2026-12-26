@@ -1,0 +1,21 @@
+{
+  "name": "Shape Lens",
+  "icon": "create_bulwark:shape_lens",
+  "category": "create_bulwark:shapes",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:shape_lens",
+      "text": "Put a $(item)Shape Lens$() with a $(item)Shape Card$() on the Field Bus to give the field its $(thing)shield type$(): the card sets the type. Without a lens with a card the type cannot be changed. Sneak + right-click takes the card out."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The three shield types surround what they protect, so the lens has no direction to set. With no lens, the generator keeps its own dome, or its hull on a ship."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "No type is best at everything. Goggles on the lens or the generator show the type, what it protects and, on ships, how much of the ship it covers. Sneak with goggles for the numbers."
+    }
+  ]
+}

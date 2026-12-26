@@ -1,0 +1,11 @@
+forceload add 0 0 15 15
+setblock 8 -61 8 minecraft:redstone_block
+setblock 8 -60 8 create_bulwark:small_shield_generator
+setblock 9 -60 8 create_bulwark:field_bus
+setblock 9 -59 8 create_bulwark:creative_field_cell
+setblock 9 -60 9 create_bulwark:field_architect_table
+setblock 7 -60 8 create_bulwark:shape_lens{ShieldType:"create_bulwark:bubble",Card:{id:"create_bulwark:shape_card",count:1,components:{"create_bulwark:shield_type":"create_bulwark:bubble"}},PerkCard:{id:"create_bulwark:perk_card",count:1,components:{"create_bulwark:shield_perk":"create_bulwark:elastic_shell"}}}
+wait 1
+data merge block 8 -60 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 6
+expect state=(ONLINE|STRAINED|CRITICAL) integrity=[1-9] <- execute positioned 8 -60 8 run bulwark inspect

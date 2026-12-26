@@ -1,0 +1,59 @@
+forceload add 0 0 63 63
+gamerule doMobSpawning false
+setblock 8 -61 8 minecraft:redstone_block
+setblock 8 -60 8 create_bulwark:small_shield_generator
+setblock 9 -60 8 create_bulwark:field_bus
+setblock 10 -60 8 create_bulwark:field_bus
+setblock 11 -60 8 create_bulwark:field_bus
+setblock 9 -59 8 create_bulwark:creative_field_cell
+setblock 9 -60 9 create_bulwark:field_architect_table
+setblock 9 -60 7 create_bulwark:field_energy_port
+setblock 10 -60 9 create_bulwark:sector_distributor{Shares:[I;90,10,20,30,40,50],Styles:["create_bulwark:riveted_bulkhead","","create_bulwark:deflector_screen","","",""]}
+setblock 10 -60 7 create_bulwark:flywheel_capacitor
+setblock 10 -59 8 create_bulwark:threat_relay
+setblock 11 -60 9 create_bulwark:frequency_modulator{FreqA:{id:"minecraft:iron_ingot",count:1},FreqB:{id:"minecraft:redstone",count:1}}
+setblock 11 -60 7 create_bulwark:field_impact_sensor
+setblock 12 -60 8 create_bulwark:pattern_projector{Style:"create_bulwark:riveted_bulkhead",Color:1193046,Opacity:0.5f,Speed:1.5f,Scale:2.0f,Card:{id:"create_bulwark:style_card",count:1,components:{"create_bulwark:style":"create_bulwark:riveted_bulkhead"}}}
+setblock 7 -60 8 create_bulwark:shape_lens{ShieldType:"create_bulwark:bubble",Size:1.25d,Card:{id:"create_bulwark:shape_card",count:1,components:{"create_bulwark:shield_type":"create_bulwark:bubble"}},PerkCard:{id:"create_bulwark:perk_card",count:1,components:{"create_bulwark:shield_perk":"create_bulwark:rebound"}}}
+setblock 30 -61 8 minecraft:redstone_block
+setblock 30 -60 8 create_bulwark:medium_shield_generator{Fuel:{Size:1,Items:[{Slot:0,id:"minecraft:coal",count:40}]}}
+setblock 31 -60 8 create_bulwark:field_bus
+setblock 32 -60 8 create_bulwark:signal_interface
+setblock 33 -60 8 minecraft:redstone_block
+setblock 52 -60 8 create_bulwark:big_shield_generator
+setblock 52 -61 8 minecraft:redstone_block
+setblock 54 -60 8 create_bulwark:field_bus
+setblock 55 -60 8 create_bulwark:field_link{ScrollValue:1}
+setblock 58 -61 8 minecraft:redstone_block
+setblock 58 -60 8 create:redstone_link[facing=up]
+setblock 8 -59 40 create_bulwark:large_shield_generator
+setblock 8 -61 40 minecraft:redstone_block
+setblock 10 -60 40 create_bulwark:field_bus
+setblock 11 -60 40 create_bulwark:signal_interface{PulseMode:1b,LatchedStandby:1b}
+setblock 40 -59 40 create_bulwark:gigantic_shield_generator
+setblock 40 -61 40 minecraft:redstone_block
+fill 22 -60 28 30 -55 36 minecraft:iron_block hollow
+setblock 26 -59 32 create_bulwark:hull_shield_generator
+setblock 26 -60 32 minecraft:redstone_block
+setblock 27 -59 32 create_bulwark:shape_lens{ShieldType:"create_bulwark:hull_skin",Card:{id:"create_bulwark:shape_card",count:1,components:{"create_bulwark:shield_type":"create_bulwark:hull_skin"}}}
+await 120 6 core <- bulwark list
+execute positioned 8 -60 8 run bulwark power 150
+execute positioned 8 -60 8 run bulwark size 150
+execute positioned 8 -60 8 run bulwark sectors on
+execute positioned 8 -60 8 run bulwark gate fore open
+execute positioned 8 -60 8 run bulwark priority defense
+execute positioned 8 -60 8 run bulwark brownout hold
+execute positioned 8 -60 8 run bulwark multicore shared
+execute positioned 8 -60 8 run bulwark passage gate passive block
+execute positioned 8 -60 8 run bulwark passage speed walk 0.4
+execute positioned 8 -60 8 run bulwark owner Alpha
+execute positioned 8 -60 8 run bulwark trust add Beta
+execute positioned 30 -60 8 run bulwark owner Alpha
+execute positioned 52 -60 8 run bulwark owner Beta
+execute positioned 8 -59 40 run bulwark owner Alpha
+data merge block 8 -60 8 {create_bulwark:{FeStored:1.0e9d,Tuning:"kinetic"}}
+data merge block 30 -60 8 {create_bulwark:{FeStored:1.0e9d}}
+data merge block 52 -60 8 {create_bulwark:{FeStored:1.0e9d}}
+data merge block 8 -59 40 {create_bulwark:{FeStored:1.0e9d}}
+data merge block 40 -59 40 {create_bulwark:{FeStored:1.0e9d}}
+data merge block 26 -59 32 {create_bulwark:{FeStored:1.0e9d}}

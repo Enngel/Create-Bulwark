@@ -1,0 +1,49 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/lightning_collector.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/lightning_collector",
+    "particle": "create_bulwark:block/machine/lightning_collector"
+  },
+  "elements": [
+    {
+      "name": "lightning_collector_arc__0",
+      "from": [
+        14.65,
+        8,
+        4
+      ],
+      "to": [
+        14.85,
+        10,
+        12
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            12.5,
+            1.625,
+            14.5,
+            1.875
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            12.5,
+            1.625,
+            14.5,
+            1.875
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

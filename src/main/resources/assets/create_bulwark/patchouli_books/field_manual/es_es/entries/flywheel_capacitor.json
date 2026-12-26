@@ -1,0 +1,13 @@
+{
+  "name": "Condensador de volante",
+  "icon": "create_bulwark:flywheel_capacitor",
+  "category": "create_bulwark:modules",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:flywheel_capacitor",
+      "text": "Guarda 20.000 FC por condensador para picos y cuando paran los ejes. La capacidad es 2.000 FC en el núcleo más 20.000 FC por condensador."
+    }
+  ]
+}

@@ -1,0 +1,564 @@
+{
+ "files": {
+  "emergency/cell_charged": {
+   "seconds": 0.75,
+   "loudness_db": -16.0,
+   "sources": [
+    "499653"
+   ],
+   "recorded_share": 0.04
+  },
+  "emergency/cell_in": {
+   "seconds": 0.65,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "emergency/cell_out": {
+   "seconds": 0.42,
+   "loudness_db": -17.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "emergency/discharge": {
+   "seconds": 1.45,
+   "loudness_db": -11.0,
+   "sources": [
+    "112787",
+    "228295"
+   ],
+   "recorded_share": 0.19
+  },
+  "emergency/link_receive": {
+   "seconds": 1.25,
+   "loudness_db": -14.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.08
+  },
+  "field/activate": {
+   "seconds": 2.5,
+   "loudness_db": -12.5,
+   "sources": [
+    "112787",
+    "228295"
+   ],
+   "recorded_share": 0.23
+  },
+  "field/body_bubble1": {
+   "seconds": 0.75,
+   "loudness_db": -18.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "field/body_bubble2": {
+   "seconds": 0.75,
+   "loudness_db": -18.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "field/body_dome1": {
+   "seconds": 1.1,
+   "loudness_db": -18.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "field/body_dome2": {
+   "seconds": 1.1,
+   "loudness_db": -18.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "field/body_hull1": {
+   "seconds": 0.55,
+   "loudness_db": -18.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "field/body_hull2": {
+   "seconds": 0.55,
+   "loudness_db": -18.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "field/collapse": {
+   "seconds": 2.4,
+   "loudness_db": -10.3,
+   "sources": [
+    "416161",
+    "228295"
+   ],
+   "recorded_share": 0.17
+  },
+  "field/deactivate": {
+   "seconds": 1.45,
+   "loudness_db": -13.5,
+   "sources": [
+    "228295"
+   ],
+   "recorded_share": 0.08
+  },
+  "field/hit_heavy1": {
+   "seconds": 1.0,
+   "loudness_db": -12.0,
+   "sources": [
+    "416161"
+   ],
+   "recorded_share": 0.08
+  },
+  "field/hit_heavy2": {
+   "seconds": 1.0,
+   "loudness_db": -11.9,
+   "sources": [
+    "416161"
+   ],
+   "recorded_share": 0.07
+  },
+  "field/hit_heavy3": {
+   "seconds": 1.0,
+   "loudness_db": -12.0,
+   "sources": [
+    "416161"
+   ],
+   "recorded_share": 0.12
+  },
+  "field/hum": {
+   "seconds": 8.0,
+   "loudness_db": -18.0,
+   "sources": [
+    "270037"
+   ],
+   "recorded_share": 0.21
+  },
+  "field/hum_bubble": {
+   "seconds": 8.0,
+   "loudness_db": -18.0,
+   "sources": [
+    "112787"
+   ],
+   "recorded_share": 0.11
+  },
+  "field/hum_critical": {
+   "seconds": 8.0,
+   "loudness_db": -18.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "field/hum_hull": {
+   "seconds": 8.0,
+   "loudness_db": -18.0,
+   "sources": [
+    "200825"
+   ],
+   "recorded_share": 0.19
+  },
+  "field/hum_strained": {
+   "seconds": 8.0,
+   "loudness_db": -18.0,
+   "sources": [
+    "200825"
+   ],
+   "recorded_share": 0.32
+  },
+  "field/layer_lost": {
+   "seconds": 0.85,
+   "loudness_db": -11.5,
+   "sources": [
+    "228295"
+   ],
+   "recorded_share": 0.17
+  },
+  "field/low_energy": {
+   "seconds": 0.9,
+   "loudness_db": -15.0,
+   "sources": [
+    "200825"
+   ],
+   "recorded_share": 0.03
+  },
+  "field/online": {
+   "seconds": 1.3,
+   "loudness_db": -12.5,
+   "sources": [
+    "499653"
+   ],
+   "recorded_share": 0.02
+  },
+  "field/overflow": {
+   "seconds": 0.75,
+   "loudness_db": -11.1,
+   "sources": [
+    "416161"
+   ],
+   "recorded_share": 0.17
+  },
+  "field/redistribute": {
+   "seconds": 0.7,
+   "loudness_db": -16.0,
+   "sources": [
+    "228295"
+   ],
+   "recorded_share": 0.27
+  },
+  "field/reflect": {
+   "seconds": 0.7,
+   "loudness_db": -12.5,
+   "sources": [
+    "233853"
+   ],
+   "recorded_share": 0.28
+  },
+  "field/repel1": {
+   "seconds": 0.34,
+   "loudness_db": -17.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.04
+  },
+  "field/repel2": {
+   "seconds": 0.34,
+   "loudness_db": -17.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.03
+  },
+  "machine/latch1": {
+   "seconds": 0.2,
+   "loudness_db": -17.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "machine/latch2": {
+   "seconds": 0.2,
+   "loudness_db": -17.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "machine/link_found": {
+   "seconds": 0.85,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "machine/link_lost": {
+   "seconds": 1.05,
+   "loudness_db": -14.5,
+   "sources": [
+    "499653"
+   ],
+   "recorded_share": 0.07
+  },
+  "machine/loop": {
+   "seconds": 6.0,
+   "loudness_db": -18.0,
+   "sources": [
+    "200825"
+   ],
+   "recorded_share": 0.17
+  },
+  "machine/loop_heavy": {
+   "seconds": 6.0,
+   "loudness_db": -18.0,
+   "sources": [
+    "270037"
+   ],
+   "recorded_share": 0.16
+  },
+  "machine/scram": {
+   "seconds": 1.65,
+   "loudness_db": -11.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "machine/shutdown": {
+   "seconds": 1.5,
+   "loudness_db": -14.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "machine/startup": {
+   "seconds": 1.75,
+   "loudness_db": -14.0,
+   "sources": [
+    "200825"
+   ],
+   "recorded_share": 0.07
+  },
+  "machine/strain1": {
+   "seconds": 0.95,
+   "loudness_db": -17.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "machine/strain2": {
+   "seconds": 0.95,
+   "loudness_db": -17.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "machine/strain3": {
+   "seconds": 0.95,
+   "loudness_db": -17.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "machine/vent1": {
+   "seconds": 1.2,
+   "loudness_db": -14.5,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.21
+  },
+  "machine/vent2": {
+   "seconds": 1.2,
+   "loudness_db": -14.5,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.19
+  },
+  "module/lens_click": {
+   "seconds": 0.45,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "mooring/join": {
+   "seconds": 1.25,
+   "loudness_db": -15.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "mooring/release": {
+   "seconds": 0.8,
+   "loudness_db": -15.5,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "perk/chain_blast1": {
+   "seconds": 0.4,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "perk/chain_blast2": {
+   "seconds": 0.4,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "perk/cool_hits1": {
+   "seconds": 0.6,
+   "loudness_db": -17.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.12
+  },
+  "perk/cool_hits2": {
+   "seconds": 0.6,
+   "loudness_db": -17.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.12
+  },
+  "perk/deep_skirt": {
+   "seconds": 0.75,
+   "loudness_db": -15.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "perk/dock": {
+   "seconds": 1.4,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "perk/elastic1": {
+   "seconds": 0.62,
+   "loudness_db": -16.0,
+   "sources": [
+    "228295"
+   ],
+   "recorded_share": 0.05
+  },
+  "perk/elastic2": {
+   "seconds": 0.62,
+   "loudness_db": -16.0,
+   "sources": [
+    "228295"
+   ],
+   "recorded_share": 0.05
+  },
+  "perk/feather1": {
+   "seconds": 0.5,
+   "loudness_db": -17.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.05
+  },
+  "perk/feather2": {
+   "seconds": 0.5,
+   "loudness_db": -17.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.05
+  },
+  "perk/hearth": {
+   "seconds": 1.35,
+   "loudness_db": -17.0,
+   "sources": [
+    "270037"
+   ],
+   "recorded_share": 0.03
+  },
+  "perk/hit_cap1": {
+   "seconds": 0.42,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "perk/hit_cap2": {
+   "seconds": 0.42,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "perk/memory": {
+   "seconds": 0.65,
+   "loudness_db": -16.0,
+   "sources": [],
+   "recorded_share": 0.0
+  },
+  "perk/ram_energy": {
+   "seconds": 0.95,
+   "loudness_db": -14.0,
+   "sources": [
+    "416161"
+   ],
+   "recorded_share": 0.04
+  },
+  "perk/second_dawn": {
+   "seconds": 2.0,
+   "loudness_db": -13.5,
+   "sources": [
+    "112787",
+    "499653"
+   ],
+   "recorded_share": 0.11
+  },
+  "perk/sentry": {
+   "seconds": 0.8,
+   "loudness_db": -16.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.05
+  },
+  "perk/silent": {
+   "seconds": 1.1,
+   "loudness_db": -17.0,
+   "sources": [
+    "228295"
+   ],
+   "recorded_share": 0.07
+  },
+  "perk/silent_end": {
+   "seconds": 0.6,
+   "loudness_db": -16.0,
+   "sources": [
+    "405451"
+   ],
+   "recorded_share": 0.04
+  },
+  "perk/slipstream": {
+   "seconds": 1.2,
+   "loudness_db": -17.0,
+   "sources": [
+    "233853"
+   ],
+   "recorded_share": 0.35
+  }
+ },
+ "sources": {
+  "112787": {
+   "title": "Teleportation beam",
+   "author": "Kalle_Kula",
+   "url": "https://pixabay.com/sound-effects/film-special-effects-teleportation-beam-112787/",
+   "licence": "Pixabay Content License",
+   "published": "2022-06-06",
+   "file": "kalle_kula-teleportation-beam-112787.mp3",
+   "sha256": "ea4019b14c631ef4e8911f8bc58ac8a0ac9313cb7b9e82db3c429c7d82e142e8"
+  },
+  "270037": {
+   "title": "Sci-Fi Ambience - Stars Are Blinking",
+   "author": "KitsuneMusic",
+   "url": "https://pixabay.com/sound-effects/film-special-effects-sci-fi-ambience-stars-are-blinking-270037/",
+   "licence": "Pixabay Content License",
+   "published": "2024-11-29",
+   "file": "kitsunemusic-sci-fi-ambience-stars-are-blinking-270037.mp3",
+   "sha256": "4b12a384fed6b9ece444ebba239bf884603327b0ddb0678a19bab5c609a083b1"
+  },
+  "200825": {
+   "title": "Sci-Fi Sound Effect - Designed Circuits - Hum 24",
+   "author": "GregorQuendel",
+   "url": "https://pixabay.com/sound-effects/film-special-effects-sci-fi-sound-effect-designed-circuits-hum-24-200825/",
+   "licence": "Pixabay Content License",
+   "published": "2024-04-08",
+   "file": "gregorquendel-sci-fi-sound-effect-designed-circuits-hum-24-200825.mp3",
+   "sha256": "97470b680fb08c693433ded9ad2a239f3218ccd600894de08b701f61face0104"
+  },
+  "228295": {
+   "title": "Cinematic Designed Sci-Fi Whoosh - Transition - NexaWave",
+   "author": "RescopicSound",
+   "url": "https://pixabay.com/sound-effects/film-special-effects-cinematic-designed-sci-fi-whoosh-transition-nexawave-228295/",
+   "licence": "Pixabay Content License",
+   "published": "2024-07-31",
+   "file": "rescopicsound-cinematic-designed-sci-fi-whoosh-transition-nexawave-228295.mp3",
+   "sha256": "1ab09f917f98f8a8177c373da32e8b0be57719bcec1c27bed17b9946b1438bd9"
+  },
+  "233853": {
+   "title": "Sci-Fi Weapon - Projectile - Flyby Plasma 02",
+   "author": "RescopicSound",
+   "url": "https://pixabay.com/sound-effects/film-special-effects-sci-fi-weapon-projectile-flyby-plasma-02-233853/",
+   "licence": "Pixabay Content License",
+   "published": "2024-08-21",
+   "file": "rescopicsound-sci-fi-weapon-projectile-flyby-plasma-02-233853.mp3",
+   "sha256": "5926364ea61ee4d23956f6cab7e5ccf15d419b56842b3f894f162c19a7f1b507"
+  },
+  "499653": {
+   "title": "Futuristic Transition",
+   "author": "DRAGON-STUDIO",
+   "url": "https://pixabay.com/sound-effects/technology-futuristic-transition-499653/",
+   "licence": "Pixabay Content License",
+   "published": "2026-03-12",
+   "file": "dragon-studio-futuristic-transition-499653.mp3",
+   "sha256": "5e2e9e6743e81efb8dc3a738567b24f067e1c045819ef2df82f56d1f35c290f4"
+  },
+  "416161": {
+   "title": "Sci-fi Portal Jump 04",
+   "author": "DRAGON-STUDIO",
+   "url": "https://pixabay.com/sound-effects/film-special-effects-sci-fi-portal-jump-04-416161/",
+   "licence": "Pixabay Content License",
+   "published": "2025-10-13",
+   "file": "dragon-studio-sci-fi-portal-jump-04-416161.mp3",
+   "sha256": "ccae72774ee44c47c574e027fa99132a8d689fef742c1c0c0675f1b1e9ef6541"
+  },
+  "405451": {
+   "title": "Sci-Fi Swipe",
+   "author": "DRAGON-STUDIO",
+   "url": "https://pixabay.com/sound-effects/film-special-effects-sci-fi-swipe-405451/",
+   "licence": "Pixabay Content License",
+   "published": "2025-09-17",
+   "file": "dragon-studio-sci-fi-swipe-405451.mp3",
+   "sha256": "8e3764f027c94ee166b8d5ed6c89341b83f7523758a948ee9ab2afefed6a90a0"
+  }
+ }
+}

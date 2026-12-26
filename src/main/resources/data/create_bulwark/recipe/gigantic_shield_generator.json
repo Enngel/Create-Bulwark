@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "NSN",
+    "IGI",
+    "NBN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    },
+    "I": {
+      "item": "create_bulwark:integrity_matrix"
+    },
+    "G": {
+      "item": "create_bulwark:large_shield_generator"
+    },
+    "B": {
+      "item": "create:brass_block"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "create_bulwark:gigantic_shield_generator"
+  }
+}

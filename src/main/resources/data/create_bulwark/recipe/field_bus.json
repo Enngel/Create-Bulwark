@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PPP",
+    "RRR",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/brass"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:field_bus",
+    "count": 6
+  }
+}

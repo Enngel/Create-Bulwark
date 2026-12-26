@@ -1,0 +1,79 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/frequency_modulator.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/frequency_modulator",
+    "particle": "create_bulwark:block/machine/frequency_modulator"
+  },
+  "elements": [
+    {
+      "name": "matrix_lit",
+      "from": [
+        4,
+        3.5,
+        0.88
+      ],
+      "to": [
+        12,
+        11.5,
+        0.9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            4,
+            8.5,
+            5
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "meter_lit",
+      "from": [
+        2.5,
+        14.5,
+        10.8
+      ],
+      "to": [
+        13.5,
+        14.52,
+        13.8
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          8,
+          14,
+          10.8
+        ]
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            0.25,
+            7,
+            3,
+            7.375
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

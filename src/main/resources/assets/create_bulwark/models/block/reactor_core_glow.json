@@ -1,0 +1,61 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/reactor_fuel_channel.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/reactor_fuel_channel",
+    "particle": "create_bulwark:block/machine/reactor_fuel_channel"
+  },
+  "elements": [
+    {
+      "name": "glow__column",
+      "from": [
+        7,
+        2,
+        7
+      ],
+      "to": [
+        9,
+        14,
+        9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            8.25,
+            0.5,
+            8.75,
+            6.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            8.25,
+            0.5,
+            8.75,
+            6.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            8.25,
+            0.5,
+            8.75,
+            6.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8.25,
+            0.5,
+            8.75,
+            6.5
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

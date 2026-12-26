@@ -1,0 +1,12 @@
+{
+  "name": "Radar auto-shield",
+  "icon": "create_bulwark:threat_relay",
+  "category": "create_bulwark:control",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Radar auto-shield$(): Radar → Network Controller with an Identification Filter listing your transponder codes → Threat Relay touching it → Field Bus → core. Friends never raise the field; hostiles do."
+    }
+  ]
+}

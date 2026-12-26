@@ -1,0 +1,8 @@
+{
+  "$schema": "../../../../../../../docs/schema/sound_set.schema.json",
+  "schema": 1,
+  "sounds": {
+    "impact_light": "create_bulwark:field.impact_light_hex",
+    "impact_energy": "create_bulwark:field.impact_energy_storm"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Layered Shell",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): everything inside.$(br2)$(2)+ Two shells: when the outer one breaks, the inner one carries on with 30 % of the integrity$()$(br2)$(4)- Two shells cost double to keep up; runs hot (x1.3); slow to start (x1.5)$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

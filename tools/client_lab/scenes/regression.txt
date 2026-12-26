@@ -1,0 +1,76 @@
+hud off
+cmd time set 6000
+cmd gamemode creative @s
+cmd gamerule randomTickSpeed 0
+cmd setblock -12 -60 0 create_bulwark:big_shield_generator
+cmd setblock -6 -60 0 create_bulwark:large_shield_generator
+cmd setblock 0 -60 0 create_bulwark:hull_shield_generator
+cmd setblock 5 -60 0 create_bulwark:medium_shield_generator
+cmd setblock 9 -60 0 create_bulwark:small_shield_generator
+cmd fill -10 -61 5 10 -61 9 minecraft:smooth_stone
+cmd setblock -10 -60 6 create_bulwark:field_architect_table
+cmd setblock -8 -60 6 create_bulwark:shape_lens
+cmd setblock -6 -60 6 create_bulwark:pattern_projector
+cmd setblock -4 -60 6 create_bulwark:frequency_modulator
+cmd setblock -2 -60 6 create_bulwark:integrity_matrix
+cmd setblock 0 -60 6 create_bulwark:regenerator_coil
+cmd setblock 2 -60 6 create_bulwark:overcharge_coil
+cmd setblock 4 -60 6 create_bulwark:sector_distributor
+cmd setblock 6 -60 6 create_bulwark:radiator_fins
+cmd setblock 8 -60 6 create_bulwark:flywheel_capacitor
+cmd setblock 10 -60 6 create_bulwark:field_bus
+cmd setblock -9 -60 8 create_bulwark:field_energy_port
+cmd setblock -7 -60 8 create_bulwark:field_link
+cmd setblock -5 -60 8 create_bulwark:field_dynamo
+cmd setblock -3 -60 8 create_bulwark:field_analyzer
+cmd setblock -1 -60 8 create_bulwark:field_impact_sensor
+cmd setblock 1 -60 8 create_bulwark:signal_interface
+cmd setblock 3 -60 8 create_bulwark:threat_relay
+cmd setblock 5 -60 8 create_bulwark:lightning_collector
+cmd setblock 7 -60 8 create_bulwark:emergency_rack
+cmd setblock 9 -60 8 create_bulwark:creative_field_cell
+cam 0.5 -53 20 0.5 -59 2
+wait 60
+snap regress_machines
+cam 0.5 -57.5 13 0.5 -60 6
+wait 40
+snap regress_modules
+cmd setblock 60 -61 0 minecraft:redstone_block
+cmd setblock 60 -60 0 create_bulwark:small_shield_generator
+fe 60 -60 0 500000
+cam 74 -53 14 60 -58 0
+wait 240
+cmd execute positioned 60 -60 0 run bulwark setintegrity 100
+wait 40
+field 60 -60 0 status=(ONLINE|STRAINED)
+snap regress_dome_day
+cam 61.5 -58.4 2 70 -55 4
+wait 20
+snap regress_dome_inside
+cmd time set 18000
+cam 74 -53 14 60 -58 0
+wait 40
+snap regress_dome_night
+cmd execute positioned 60 -60 0 run bulwark setintegrity 15
+wait 40
+snap regress_dome_worn_night
+cmd time set 6000
+cmd setblock 100 -61 0 minecraft:redstone_block
+cmd setblock 100 -60 0 create_bulwark:small_shield_generator
+cmd setblock 99 -60 0 create_bulwark:shape_lens{ShieldType:"create_bulwark:bubble",Card:{id:"create_bulwark:shape_card",count:1,components:{"create_bulwark:shield_type":"create_bulwark:bubble"}}}
+fe 100 -60 0 500000
+cam 114 -53 14 100 -58 0
+wait 240
+cmd execute positioned 100 -60 0 run bulwark setintegrity 100
+wait 40
+field 100 -60 0 status=(ONLINE|STRAINED)
+snap regress_bubble_day
+cmd setblock 101 -60 0 create_bulwark:field_architect_table
+cam 103.5 -58 3.5 101.5 -59.5 0.5
+wait 30
+hud on
+use 101 -60 0 up
+wait 40
+screen
+snap regress_architect
+close

@@ -1,0 +1,13 @@
+{
+  "name": "Regenerator Coil",
+  "icon": "create_bulwark:regenerator_coil",
+  "category": "create_bulwark:modules",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:regenerator_coil",
+      "text": "Speeds up regeneration (up to 4 coils). Regen starts 3 s after the last hit, is fastest around half integrity and costs 2 FC per point by default. Regeneration competes with shots and pushes for Pulse."
+    }
+  ]
+}

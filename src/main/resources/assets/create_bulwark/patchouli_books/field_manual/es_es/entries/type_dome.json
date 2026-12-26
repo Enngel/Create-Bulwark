@@ -1,0 +1,64 @@
+{
+  "name": "Cúpula",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): arriba y los lados, abierta por debajo.$(br2)$(2)+ La estándar: cubre arriba y los lados, coste medio$()$(br2)$(4)- Abierta por debajo (túneles, minas, disparos desde abajo); el borde recibe x1,25$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perks",
+      "text": "$(thing)Tarjetas de ventaja$(): una cada vez. Haz clic derecho en la $(item)Lente de forma$() con la tarjeta, o usa su pantalla.$(br2)Lo que una tarjeta ahorra o hace cuesta $(thing)Pulso$(). Sin Pulso el escudo aguanta, pero la tarjeta deja de ayudar. Sus debilidades siempre cuentan.$(br2)Las gafas dicen qué tarjeta hay y con cuánta fuerza actúa."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_rim_bracing",
+      "title": "Refuerzo de borde",
+      "text": "Un impacto en el borde no puede quitar más del 8 % del escudo, y los del borde cuestan x0,8. Cada impacto suavizado cuesta Pulso."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_blast_skirt",
+      "title": "Faldón antiexplosión",
+      "text": "Las explosiones de fuera no pueden excavar bajo el borde: el suelo está a salvo 3 bloques hacia abajo. Las explosiones cuestan x0,7 y la metralla x0,8, a cambio de Pulso. Los proyectiles sólidos pegan x1,1."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_sentry_light",
+      "title": "Luz centinela",
+      "text": "Los monstruos a menos de 12 bloques brillan a través de las paredes, y también los extraños que entren. Solo gasta Pulso mientras ilumina a alguien. La energía pega x1,15."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_hearth",
+      "title": "Hogar",
+      "text": "Tras 10 segundos sin impactos, cura poco a poco a tu bando, sus mascotas y los aldeanos de dentro. Cada medio corazón cuesta Pulso. Los proyectiles perforantes pegan x1,15."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_second_dawn",
+      "title": "Segundo amanecer",
+      "text": "Tras un colapso el escudo vuelve en la mitad de tiempo. Necesita un cuarto del depósito de Pulso y funciona una vez cada 10 minutos. Los proyectiles sólidos pegan x1,1."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_0",
+      "recipe": "create_bulwark:perk_card_rim_bracing",
+      "recipe2": "create_bulwark:perk_card_blast_skirt"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_1",
+      "recipe": "create_bulwark:perk_card_sentry_light",
+      "recipe2": "create_bulwark:perk_card_hearth"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_2",
+      "recipe": "create_bulwark:perk_card_second_dawn"
+    }
+  ]
+}

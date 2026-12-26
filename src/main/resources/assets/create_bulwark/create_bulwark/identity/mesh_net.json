@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "description": "Open woven net: strands and knots with plain gaps, no solid film; a light shot slips through a gap, a heavy hit flexes the net.",
+  "reveal": {
+    "coord": "polar",
+    "duration": 24
+  },
+  "style_opacity": 0.28,
+  "base_opacity": 0.0,
+  "layers": [
+    {
+      "type": "create_bulwark:weave",
+      "id": "net",
+      "color": "style",
+      "blend": "alpha",
+      "cell_size": 2.1,
+      "line_width": 0.078,
+      "opacity": 0.89,
+      "emissive": 0.93
+    },
+    {
+      "type": "create_bulwark:weave",
+      "id": "net_glow",
+      "color": "style",
+      "cell_size": 2.1,
+      "line_width": 0.078,
+      "opacity": 0.18,
+      "emissive": 0.9
+    },
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "id": "frame",
+      "color": "style",
+      "power": 3.0,
+      "opacity": 0.3
+    }
+  ],
+  "edge": {
+    "color": "style",
+    "opacity": 0.85,
+    "ground": 0.9,
+    "emissive": 1.0
+  },
+  "reactions": [
+    {
+      "on": "leak",
+      "effects": [
+        {
+          "type": "ripple",
+          "radius": 1.2,
+          "speed": 4,
+          "thickness": 0.3,
+          "color": "#D8FFE6",
+          "duration": 8,
+          "intensity": 0.6
+        },
+        {
+          "type": "streak",
+          "length": 3,
+          "count": 8,
+          "speed": 0.5,
+          "particle": "minecraft:crit"
+        },
+        {
+          "type": "sound",
+          "sound": "@leak",
+          "volume": 0.5,
+          "pitch": [
+            0.9,
+            1.2
+          ]
+        }
+      ]
+    },
+    {
+      "on": "hit",
+      "effects": [
+        {
+          "type": "dent",
+          "radius": 4.0,
+          "depth": "clamp(strength * 0.005, 0.1, 0.55)",
+          "duration": 26
+        },
+        {
+          "type": "ripple",
+          "radius": 6,
+          "speed": 7,
+          "thickness": 0.9,
+          "color": "#FFFFFF",
+          "duration": 18,
+          "intensity": 0.6
+        }
+      ]
+    },
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 26,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 12,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

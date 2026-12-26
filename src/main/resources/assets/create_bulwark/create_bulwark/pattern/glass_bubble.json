@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../../../../../docs/schema/pattern.schema.json",
+  "schema": 1,
+  "base_opacity": 0.075,
+  "layers": [
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "color": "#E2F2F5",
+      "power": 5.5,
+      "opacity": 0.6
+    },
+    {
+      "type": "create_bulwark:caustics",
+      "color": "#9EBCC4",
+      "cell_size": 3.4,
+      "opacity": 0.085,
+      "scroll": [
+        0.009,
+        0.007
+      ]
+    }
+  ]
+}

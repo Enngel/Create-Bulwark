@@ -1,0 +1,24 @@
+{
+  "name": "Tu primer escudo",
+  "icon": "create_bulwark:field_bus",
+  "category": "create_bulwark:basics",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un generador de escudo de Bulwark es el $(thing)núcleo$(): cualquier clase, empezando por el $(item)Generador de escudo pequeño$(). Conéctale $(item)Bus de campo$() y toca el bus con módulos: se unen al $(thing)ensamblaje$() del núcleo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Escudo mínimo:$(br)1. Generador + señal de redstone.$(br)2. Bus de campo.$(br)3. $(item)Dinamo de campo$() en un eje a 32 RPM o más.$(br)4. $(item)Matriz de integridad$().$(br)5. FE al generador.$(br2)No hacen falta cristales."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ponte las $(item)Gafas de ingeniero$() y mira el generador o cualquier módulo: estado, integridad, pulso, temperatura y avisos que dicen cómo arreglar cada problema."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Todo se hace en el mundo: las gafas para leer el campo, la $(item)Mesa del arquitecto de campo$() para cambiarlo, y redstone, Enlaces de campo o un ordenador para automatizarlo."
+    }
+  ]
+}

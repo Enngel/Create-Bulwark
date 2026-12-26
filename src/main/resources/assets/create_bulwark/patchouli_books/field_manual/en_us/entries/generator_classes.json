@@ -1,0 +1,24 @@
+{
+  "name": "Bulwark generators",
+  "icon": "create_bulwark:small_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The $(item)Small Shield Generator$() is the first tier, crafted from Create parts. Each class above is crafted from the one below it, and each runs a full Bulwark field by itself, $(thing)no modules needed$(). Bigger classes cover more ground and take more modules, but need far more power."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Cost$(): a field pays its upkeep in FE every tick from the generator's store, which FE cables, $(item)Field Energy Ports$() or furnace fuel fill. The upkeep grows with the shell's surface to the power 1.5 (twice the radius, eight times the FE) and with the strength, and each class above pays less for the same shield. A city-sized field at full strength needs a power plant of hundreds of millions of FE per tick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Collapse$(): only lost integrity brings a field down. When it runs out the field drops for its class's lockout time, then comes back through a short cold start in which it is already up and rebuilds its integrity. A field also starts that way. Without power or without a redstone signal it is simply off."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Size and strength$() are set at the $(item)Field Architect's Table$(): the radius in blocks within the class's range, and the strength (integrity times the strength, cost rising faster). Modules on a Field Bus still add to it: matrices add integrity, coils regeneration, and so on."
+    }
+  ]
+}

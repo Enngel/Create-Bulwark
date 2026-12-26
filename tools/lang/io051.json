@@ -1,0 +1,26 @@
+{
+  "en_us": {
+    "create_bulwark.link.channel.threat_distance": "Threat distance (sends)",
+    "create_bulwark.link.range.threat_distance": "How close the nearest hostile is: 15 = right by the Threat Relay, 1 = at the edge of the radar range, 0 = none",
+    "create_bulwark.display_source.field_sectors": "Shield sectors",
+    "create_bulwark.display_source.field_passage": "Passage rules",
+    "create_bulwark.display.sectors_off": "Sectors off",
+    "create_bulwark.display.passage.block": "Blocked: %s",
+    "create_bulwark.display.passage.in_only": "In only: %s",
+    "create_bulwark.display.passage.out_only": "Out only: %s",
+    "create_bulwark.display.passage.all_pass": "Everything passes",
+    "create_bulwark.display.passage.walk": "Walk-through below %s b/t"
+  },
+  "es_es": {
+    "create_bulwark.link.channel.threat_distance": "Distancia de la amenaza (envía)",
+    "create_bulwark.link.range.threat_distance": "Lo cerca que está el hostil más próximo: 15 = junto al Relé de amenazas, 1 = en el límite del alcance del radar, 0 = ninguno",
+    "create_bulwark.display_source.field_sectors": "Sectores del escudo",
+    "create_bulwark.display_source.field_passage": "Reglas de paso",
+    "create_bulwark.display.sectors_off": "Sectores apagados",
+    "create_bulwark.display.passage.block": "Bloqueados: %s",
+    "create_bulwark.display.passage.in_only": "Solo entran: %s",
+    "create_bulwark.display.passage.out_only": "Solo salen: %s",
+    "create_bulwark.display.passage.all_pass": "Todo pasa",
+    "create_bulwark.display.passage.walk": "Se atraviesa por debajo de %s b/t"
+  }
+}

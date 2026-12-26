@@ -1,0 +1,6 @@
+{
+  "name": "Modules",
+  "description": "Every block you can connect to a core.",
+  "icon": "create_bulwark:field_dynamo",
+  "sortnum": 1
+}

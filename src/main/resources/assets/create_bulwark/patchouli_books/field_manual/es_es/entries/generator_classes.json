@@ -1,0 +1,24 @@
+{
+  "name": "Generadores de Bulwark",
+  "icon": "create_bulwark:small_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El $(item)Generador de escudo pequeño$() es el primer nivel y se fabrica con piezas de Create. Cada clase superior se fabrica a partir de la anterior, y cada una mantiene un campo Bulwark completo por sí sola, $(thing)sin módulos$(). Las clases mayores cubren más terreno y admiten más módulos, pero necesitan mucha más energía."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Coste$(): un campo paga su mantenimiento en FE cada tick desde la reserva del generador, que llenan los cables de FE, los $(item)Puertos de energía del campo$() o el combustible de horno. El mantenimiento crece con la superficie del escudo elevada a 1,5 (el doble de radio, ocho veces el FE) y con la fuerza, y cada clase superior paga menos por el mismo escudo. Un campo del tamaño de una ciudad a plena fuerza necesita una central de cientos de millones de FE por tick."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Colapso$(): solo la integridad perdida derriba un campo. Cuando se agota, el campo cae durante el bloqueo de su clase y luego vuelve con un breve arranque en frío en el que ya está en pie y recupera su integridad. Un campo también arranca así. Sin energía o sin señal de redstone, simplemente está apagado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)tamaño y la fuerza$() se ajustan en la $(item)Mesa del arquitecto de campo$(): el radio en bloques dentro del rango de la clase, y la fuerza (la integridad se multiplica por la fuerza y el coste sube más deprisa). Los módulos en un Bus de campo siguen sumando: matrices dan integridad, bobinas regeneración, etc."
+    }
+  ]
+}

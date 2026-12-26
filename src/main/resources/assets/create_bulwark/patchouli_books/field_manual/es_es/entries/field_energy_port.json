@@ -1,0 +1,17 @@
+{
+  "name": "Puerto de energía del campo",
+  "icon": "create_bulwark:field_energy_port",
+  "category": "create_bulwark:modules",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_energy_port",
+      "text": "Uso: coloca el puerto tocando el Generador de escudo o un Bus de campo conectado a él. Conecta un cable o una batería de FE a cualquier lado. El puerto solo recibe FE: no puede extraerla ni enviarla. El selector fija la entrada máxima de este puerto por tick; 0 desactiva la entrada. Cada puerto tiene un límite independiente del cupo compartido de 100.000 FE/t del Generador/Bus; varios puertos pueden aceptar energía de fuentes distintas en paralelo. El límite configurado por el servidor llega a 1.000.000 FE/t por defecto, pero el caudal real nunca supera lo que entrega la fuente conectada ni el espacio libre de la reserva. Las fuentes disponibles actualmente quizá no alcancen ese máximo: el puerto limita la entrada, no genera energía. Úsalo para conectar una fuente FE por separado, combinar varias o conectar una fuente compatible de mayor salida. No añade almacén; la reserva compartida equivale a hasta 30 segundos de mantenimiento calculado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con las gafas, «Límite de entrada» es el máximo configurado; «Recibido» es la media de FE aceptada por tick durante el último segundo; «Reserva del campo» muestra la FE almacenada y la capacidad. La FE se acumula con el campo apagado, pero la reserva llena no acepta más. Al activarse, la FE paga el mantenimiento del campo y la quema del generador; los disparos salientes y las demás acciones no gastan FE."
+    }
+  ]
+}

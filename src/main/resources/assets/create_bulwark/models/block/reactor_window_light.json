@@ -1,0 +1,106 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/reactor_fuel_channel.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/reactor_fuel_channel",
+    "particle": "create_bulwark:block/machine/reactor_fuel_channel"
+  },
+  "elements": [
+    {
+      "name": "window__left",
+      "from": [
+        3.98,
+        3,
+        -15
+      ],
+      "to": [
+        4.02,
+        13,
+        0
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            10,
+            3.75,
+            15
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "window__right",
+      "from": [
+        11.98,
+        3,
+        -15
+      ],
+      "to": [
+        12.02,
+        13,
+        0
+      ],
+      "faces": {
+        "west": {
+          "uv": [
+            3.75,
+            10,
+            0,
+            15
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "window__sill",
+      "from": [
+        4,
+        2.98,
+        -15
+      ],
+      "to": [
+        12,
+        3.02,
+        0
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            10,
+            7,
+            12,
+            14.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "window__lintel",
+      "from": [
+        4,
+        12.98,
+        -15
+      ],
+      "to": [
+        12,
+        13.02,
+        0
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            10,
+            14.5,
+            12,
+            7
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

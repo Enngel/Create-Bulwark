@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "KKK",
+    "RBR",
+    "ICI"
+  ],
+  "key": {
+    "K": {
+      "item": "create_bulwark:field_coil"
+    },
+    "R": {
+      "item": "create_bulwark:resonant_brass_ingot"
+    },
+    "B": {
+      "item": "create_bulwark:field_bus"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:reactor_field_coupling",
+    "count": 1
+  }
+}

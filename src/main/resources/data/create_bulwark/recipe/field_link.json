@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "PCP",
+    " R "
+  ],
+  "key": {
+    "L": {
+      "item": "create:redstone_link"
+    },
+    "P": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:field_link",
+    "count": 1
+  }
+}

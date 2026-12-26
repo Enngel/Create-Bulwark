@@ -1,0 +1,21 @@
+{
+  "name": "Hull Shield Generator",
+  "icon": "create_bulwark:hull_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:hull_shield_generator",
+      "text": "The vehicle branch gives you $(thing)3,000 integrity$(), 4% regeneration per second and 16 module slots. Hull Skin follows the exterior. For a fitted Dome or Bubble the Hull generator offers a base margin from 0 to 8 blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Strength$() goes up to $(thing)x20$(), but only with $(thing)hull hardware$(): each healthy $(item)Integrity Matrix$() on its Field Bus carries 400 m² of shield one step above x1, and on the Hull they take no module slot. Bigger ships need more of them: goggles show the vehicle's size, its shield surface and how many matrices the set strength needs."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Craft: top: $(item)Resonant Brass$() between $(item)Sturdy Sheets$(); middle: $(item)Brass Casing$() between $(item)Electron Tubes$(); bottom: a $(item)Precision Mechanism$() between $(item)Sturdy Sheets$(). A redstone signal switches it on. Its body takes up to 2,000 FE per tick of FE or furnace fuel; every $(item)Field Energy Port$() on its bus adds its own rate. After a collapse it is back in 5 seconds (3 s down, then 2 s of cold start in which it is already up)."
+    }
+  ]
+}

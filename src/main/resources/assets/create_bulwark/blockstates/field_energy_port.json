@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "create_bulwark:block/field_energy_port"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Service Meter",
+  "icon": "create_bulwark:service_meter",
+  "category": "create_bulwark:modules",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:service_meter",
+      "text": "Sells the protection of your field, or anything else that runs on redstone. Every redstone pulse on its $(thing)top$() is one payment and buys time. While paid time is left, the meter gives a signal to its other sides."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stand something on it that gives a pulse when it is paid. The Brass Depositor of $(thing)Create: Numismatics$() does. A button, a Redstone Link or a computer works as well. When no more time fits, the meter locks what stands on it, so nobody pays for nothing.$(br2)Set what one payment buys on its two sides."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Next to a Shield Generator it switches the field on for as long as it is paid. Through a $(item)Signal Interface$() it can open a side or change the protocol instead.$(br2)On the $(item)Field Bus$() the time stands still while the field is down. The goggles show payments, time sold and the FE the field used."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Right-click it with an empty hand to read it without goggles. Sneak and right-click to give away one payment; that needs the right to edit the field.$(br2)Keep its top out of reach. Whoever can put a button there pays nothing."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:service_meter",
+      "text": ""
+    }
+  ]
+}

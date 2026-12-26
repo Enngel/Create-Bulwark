@@ -1,0 +1,61 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+cmd fill -12 -61 -9 12 -61 9 minecraft:polished_andesite
+cmd fill -12 -61 -9 12 -61 -9 minecraft:cut_copper
+cmd fill -12 -61 9 12 -61 9 minecraft:cut_copper
+cmd setblock -11 -58 -5 create:creative_motor[facing=east]
+cmd fill -10 -58 -5 9 -58 -5 create:shaft[axis=x]
+cmd setblock -8 -58 -5 create:cogwheel[axis=x]
+cmd fill -8 -60 -7 -8 -58 -7 create:andesite_casing
+cmd setblock -8 -60 -3 create:basin
+cmd setblock -8 -58 -3 create:mechanical_press
+cmd setblock -4 -58 -5 create:cogwheel[axis=x]
+cmd fill -4 -60 -7 -4 -58 -7 create:andesite_casing
+cmd setblock -4 -60 -3 create:basin
+cmd setblock -4 -58 -3 create:mechanical_press
+cmd setblock 0 -58 -5 create:cogwheel[axis=x]
+cmd fill 0 -60 -7 0 -58 -7 create:andesite_casing
+cmd setblock 0 -60 -3 create:basin
+cmd setblock 0 -58 -3 create:mechanical_press
+cmd setblock 4 -58 -5 create:cogwheel[axis=x]
+cmd fill 4 -60 -7 4 -58 -7 create:andesite_casing
+cmd setblock 4 -60 -3 create:basin
+cmd setblock 4 -58 -3 create:mechanical_press
+cmd setblock 8 -58 -5 create:cogwheel[axis=x]
+cmd fill 8 -60 -7 8 -58 -7 create:andesite_casing
+cmd setblock 8 -60 -3 create:basin
+cmd setblock 8 -58 -3 create:mechanical_press
+cmd fill -11 -60 3 -9 -56 5 create:fluid_tank
+cmd fill 9 -60 3 11 -58 5 create:item_vault[axis=x]
+cmd fill -3 -60 7 5 -60 7 create:brass_casing
+cmd setblock -2 -59 7 create:cuckoo_clock[facing=north]
+cmd setblock 0 -60 2 create_bulwark:medium_shield_generator
+cmd setblock 0 -61 2 minecraft:redstone_block
+cmd fill 1 -60 2 7 -60 2 create_bulwark:field_bus
+cmd fill -6 -60 2 -1 -60 2 create_bulwark:field_bus
+cmd setblock 2 -59 2 create_bulwark:regenerator_coil
+cmd setblock 4 -59 2 create_bulwark:flywheel_capacitor
+cmd setblock 6 -59 2 create_bulwark:integrity_matrix
+cmd setblock -2 -60 3 create_bulwark:field_architect_table[facing=south]
+cmd setblock -4 -60 3 create_bulwark:field_analyzer[facing=south]
+cmd setblock -5 -60 1 create_bulwark:sector_distributor
+cmd setblock 4 -60 3 create_bulwark:emergency_rack[facing=south]
+cmd setblock -3 -60 1 create_bulwark:field_impact_sensor
+fe 0 -60 2 5000000
+wait 320
+cmd bulwark setintegrity 100
+cam 9 -55 11 0 -60 1
+wait 40
+snap a_plant
+cam 26 -51 24 0 -56 0
+wait 40
+snap a_outside
+cmd summon minecraft:tnt 12 -51 6 {fuse:1}
+wait 5
+snap a_hit

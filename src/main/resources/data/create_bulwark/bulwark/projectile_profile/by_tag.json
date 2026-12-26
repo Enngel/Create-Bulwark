@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "profiles": [
+    {"match": {"entity_tag": "#create_bulwark:projectile/kinetic"}, "damage_type": "create_bulwark:kinetic", "damage": 6},
+    {"match": {"entity_tag": "#create_bulwark:projectile/piercing"}, "damage_type": "create_bulwark:piercing", "damage": 20},
+    {"match": {"entity_tag": "#create_bulwark:projectile/explosive"}, "damage_type": "create_bulwark:explosive", "damage": 30},
+    {"match": {"entity_tag": "#create_bulwark:projectile/shrapnel"}, "damage_type": "create_bulwark:shrapnel", "damage": 10},
+    {"match": {"entity_tag": "#create_bulwark:projectile/impact"}, "damage_type": "create_bulwark:impact", "damage": 8},
+    {"match": {"entity_tag": "#create_bulwark:projectile/thermal"}, "damage_type": "create_bulwark:thermal", "damage": 8},
+    {"match": {"entity_tag": "#create_bulwark:projectile/energy"}, "damage_type": "create_bulwark:energy", "damage": 12},
+    {"match": {"entity_tag": "#create_bulwark:projectile/arcane"}, "damage_type": "create_bulwark:arcane", "damage": 12},
+    {"match": {"entity_tag": "#create_bulwark:projectile/fluid"}, "damage_type": "create_bulwark:fluid", "damage": 2}
+  ]
+}

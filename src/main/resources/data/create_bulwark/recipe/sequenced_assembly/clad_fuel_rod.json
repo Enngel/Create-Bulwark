@@ -1,0 +1,46 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "c:plates/copper"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "create_bulwark:clad_fuel_rod"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_clad_fuel_rod"
+        },
+        {
+          "item": "create_bulwark:ember_briquette"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_clad_fuel_rod"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_clad_fuel_rod"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_clad_fuel_rod"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_bulwark:incomplete_clad_fuel_rod"
+  }
+}

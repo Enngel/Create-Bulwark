@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IRI",
+    "BCB",
+    "IRI"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "R": {
+      "tag": "c:plates/brass"
+    },
+    "B": {
+      "item": "minecraft:iron_bars"
+    },
+    "C": {
+      "item": "create_bulwark:field_coil"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:reactor_fuel_channel",
+    "count": 1
+  }
+}

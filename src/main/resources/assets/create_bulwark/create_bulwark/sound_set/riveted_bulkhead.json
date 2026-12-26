@@ -1,0 +1,10 @@
+{
+  "$schema": "../../../../../../../docs/schema/sound_set.schema.json",
+  "schema": 1,
+  "sounds": {
+    "impact_light": "create_bulwark:field.impact_light_metal",
+    "impact_kinetic": "create_bulwark:field.impact_kinetic_metal",
+    "impact_shrapnel": "create_bulwark:field.impact_shrapnel_metal",
+    "impact_explosive": "create_bulwark:field.impact_explosive_metal"
+  }
+}

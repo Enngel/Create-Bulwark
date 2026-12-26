@@ -1,0 +1,80 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:sturdy_sheet"
+  },
+  "loops": 2,
+  "results": [
+    {
+      "id": "create_bulwark:resonant_fuel_rod"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_resonant_fuel_rod"
+        },
+        {
+          "item": "create_bulwark:clad_fuel_rod"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_resonant_fuel_rod"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_resonant_fuel_rod"
+        },
+        {
+          "item": "create_bulwark:resonant_brass_ingot"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_resonant_fuel_rod"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_resonant_fuel_rod"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 250,
+          "fluid": "minecraft:lava"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_resonant_fuel_rod"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_bulwark:incomplete_resonant_fuel_rod"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_bulwark:incomplete_resonant_fuel_rod"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_bulwark:incomplete_resonant_fuel_rod"
+  }
+}

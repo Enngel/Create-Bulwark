@@ -1,0 +1,21 @@
+{
+  "source": "art/blockbench/Create_Bulwark_Block_Models.bbmodel",
+  "tool": "tools/bb_export.py",
+  "note": "tools/gen_assets.py skips these files; re-export from the .bbmodel instead of editing them.",
+  "files": [
+    "assets/create_bulwark/models/block/integrity_matrix.json",
+    "assets/create_bulwark/models/block/integrity_matrix_bars_0.json",
+    "assets/create_bulwark/models/block/integrity_matrix_bars_1.json",
+    "assets/create_bulwark/models/block/integrity_matrix_bars_2.json",
+    "assets/create_bulwark/models/block/integrity_matrix_bars_3.json",
+    "assets/create_bulwark/models/block/integrity_matrix_bars_4.json",
+    "assets/create_bulwark/models/block/integrity_matrix_bars_5.json",
+    "assets/create_bulwark/models/block/status_lamp_active.json",
+    "assets/create_bulwark/models/block/status_lamp_critical.json",
+    "assets/create_bulwark/models/block/status_lamp_lockout.json",
+    "assets/create_bulwark/models/block/status_lamp_off.json",
+    "assets/create_bulwark/models/block/status_lamp_standby.json",
+    "assets/create_bulwark/models/block/status_lamp_strained.json",
+    "assets/create_bulwark/models/item/integrity_matrix.json"
+  ]
+}

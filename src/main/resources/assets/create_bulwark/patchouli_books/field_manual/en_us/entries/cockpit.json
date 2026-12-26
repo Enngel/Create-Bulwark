@@ -1,0 +1,16 @@
+{
+  "name": "Cockpit control",
+  "icon": "create_bulwark:signal_interface",
+  "category": "create_bulwark:control",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Cockpit control$() (no code needed):$(br)- On/off: a Redstone Link receiver next to the generator.$(br)- Standby: a receiver next to a Signal Interface.$(br)Bind them to Aeroworks keypads, Tweaked Controllers, Linked Controllers or Create Connected levers."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Drive By Wire$(): run a cable from your cockpit hub to the generator or the Signal Interface.$(br2)$(thing)Feedback$(): a Display Link on the generator or the Signal Interface shows integrity, state, Pulse, temperature, the sector map or the passage rules on nixie tubes or display boards."
+    }
+  ]
+}

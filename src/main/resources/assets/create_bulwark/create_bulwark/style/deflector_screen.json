@@ -1,0 +1,10 @@
+{
+  "$schema": "../../../../../../../docs/schema/style.schema.json",
+  "schema": 1,
+  "name": "style.create_bulwark.deflector_screen",
+  "pattern": "create_bulwark:deflector_screen",
+  "animation": "create_bulwark:deflector_screen",
+  "reactions": "create_bulwark:deflector_screen",
+  "card_color": "#86BCFF",
+  "exposure": 1.2
+}

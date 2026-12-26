@@ -1,0 +1,426 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.rocketpod.munitions.AbstractRocket"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 80
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.rocketpod.munitions.ap_rocket.AP_Rocket"
+      },
+      "damage_type": "create_bulwark:piercing",
+      "damage": 120,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.rocketpod.munitions.flak_rocket.Flak_Rocket"
+      },
+      "damage_type": "create_bulwark:shrapnel",
+      "damage": 60,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.rocketpod.munitions.he_rocket.HE_Rocket"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 90,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.rocketpod.munitions.hei_rocket.HEI_Rocket"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 100,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.medium_rocketpod.munitions.AbstractMediumRocket"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 160
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.medium_rocketpod.munitions.medium_ap_rocket.MediumAPRocket"
+      },
+      "damage_type": "create_bulwark:piercing",
+      "damage": 240,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.medium_rocketpod.munitions.medium_he_rocket.MediumHERocket"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 180,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.medium_rocketpod.munitions.medium_heat_rocket.MediumHEATRocket"
+      },
+      "damage_type": "create_bulwark:piercing",
+      "damage": 260,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.dsvv.cbcat.cannon.medium_rocketpod.munitions.medium_hef_rocket.MediumHEFRocket"
+      },
+      "damage_type": "create_bulwark:shrapnel",
+      "damage": 140,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "rbasamoyai.createbigcannons.munitions.big_cannon.grapeshot.GrapeshotBurst"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 60,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "rbasamoyai.createbigcannons.munitions.big_cannon.shrapnel.ShrapnelBurst"
+      },
+      "damage_type": "create_bulwark:shrapnel",
+      "damage": 60,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createstuffadditions.entity.FlamethrowerPrEntity"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 3
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createstuffadditions.entity.FlamethrowerPr2Entity"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 3
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createatam.entity.BlazeBallonFireProjectileEntity"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 8
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createatam.entity.NeonTubeProjectileEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 3
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createatam.entity.SpoutGunChocolateProjectileEntity"
+      },
+      "damage_type": "create_bulwark:fluid",
+      "damage": 1
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createatam.entity.SpoutGunHoneyProjectileEntity"
+      },
+      "damage_type": "create_bulwark:fluid",
+      "damage": 1
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createatam.entity.SpoutGunLavaProjectileEntity"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 8
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createatam.entity.SpoutGunSlimeProjectileEntity"
+      },
+      "damage_type": "create_bulwark:fluid",
+      "damage": 1
+    },
+    {
+      "match": {
+        "class": "net.mcreator.createatam.entity.StoupGunWaterProjectileEntity"
+      },
+      "damage_type": "create_bulwark:fluid",
+      "damage": 1
+    },
+    {
+      "match": {
+        "class": "create_blaze_burner_fuels.entity.DungBrickProjectileEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 2
+    },
+    {
+      "match": {
+        "class": "net.sprocketgames.create_aeronautics_throwable_rope_connector.entity.ThrowableRopeConnectorProjectile"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 0.5
+    },
+    {
+      "match": {
+        "class": "com.nukateam.ntgl.common.foundation.entity.throwable.ThrowableGrenadeEntity"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 50,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.nukateam.ntgl.common.foundation.entity.StunGrenadeEntity"
+      },
+      "damage_type": "create_bulwark:impact",
+      "damage": 10,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.drmangotea.tfmg.content.items.weapons.explosives.thermite_grenades.ThermiteGrenade"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 40
+    },
+    {
+      "match": {
+        "class": "net.sweenus.simplyswords.entity.ThrownSpearEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 10
+    },
+    {
+      "match": {
+        "class": "net.sweenus.simplyswords.entity.ThrownSwordEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 10
+    },
+    {
+      "match": {
+        "class": "net.sweenus.simplyswords.entity.ThrownRunicEntity"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 10
+    },
+    {
+      "match": {
+        "class": "com.bobmowzie.mowziesmobs.server.entity.EntityDart"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 3
+    },
+    {
+      "match": {
+        "class": "com.bobmowzie.mowziesmobs.server.entity.effects.EntityIceBall"
+      },
+      "damage_type": "create_bulwark:impact",
+      "damage": 20,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.bobmowzie.mowziesmobs.server.entity.effects.EntityPoisonBall"
+      },
+      "damage_type": "create_bulwark:fluid",
+      "damage": 8,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.bobmowzie.mowziesmobs.server.entity.effects.geomancy.EntityBoulderProjectile"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 40,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "net.sweenus.simplyswords.entity.DawnquiverArrowEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 8,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "net.sweenus.simplyswords.entity.GloampiercerSpearEntity"
+      },
+      "damage_type": "create_bulwark:piercing",
+      "damage": 12,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "net.sweenus.simplyswords.entity.RunicSlashProjectileEntity"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 10,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "com.drmangotea.tfmg.content.items.weapons.explosives.napalm.NapalmBombEntity"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 60,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "org.violetmoon.quark.content.tools.entity.rang.Flamerang"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 6,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "org.violetmoon.quark.content.tools.entity.TorchArrow"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 4
+    },
+    {
+      "match": {
+        "class": "com.teammetallurgy.aquaculture.entity.WaterArrowEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 4
+    },
+    {
+      "match": {
+        "class": "com.teammetallurgy.aquaculture.entity.SpectralWaterArrowEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 4,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "net.mehvahdjukaar.amendments.common.entity.MediumFireball"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 40
+    },
+    {
+      "match": {
+        "class": "net.mehvahdjukaar.amendments.common.entity.MediumDragonFireball"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 50,
+      "priority": 10
+    },
+    {
+      "match": {
+        "class": "it.hurts.sskirillss.relics.entities.SolidSnowballEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 2
+    },
+    {
+      "match": {
+        "class": "netherskeletons.entity.BasaltSkeletonEntityProjectile"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 5
+    },
+    {
+      "match": {
+        "class": "netherskeletons.entity.CryingObbySkeletonEntityProjectile"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 6
+    },
+    {
+      "match": {
+        "class": "netherskeletons.entity.SkellyGhastDupeEntityProjectile"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 40
+    },
+    {
+      "match": {
+        "class": "netherskeletons.entity.SoulSkeletonEntityProjectile"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 6
+    },
+    {
+      "match": {
+        "class": "netherskeletons.entity.WarpedSkeletonEntityProjectile"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 5
+    },
+    {
+      "match": {
+        "class": "net.sweety.unusualend.entity.LeechingChargeProjectileEntity"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 10
+    },
+    {
+      "match": {
+        "class": "net.sweety.unusualend.entity.BenevolentLeechingChargeProjectileEntity"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 6
+    },
+    {
+      "match": {
+        "class": "net.sweety.unusualend.entity.BondLeechingChargeProjectileEntity"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 10
+    },
+    {
+      "match": {
+        "class": "net.sweety.unusualend.entity.PhantomArrowProjectileEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 6
+    },
+    {
+      "match": {
+        "class": "net.sweety.unusualend.entity.VoidArrowProjectileEntity"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 8
+    },
+    {
+      "match": {
+        "class": "net.sweety.unusualend.entity.ShinyGrenadeProjectileEntity"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 30
+    },
+    {
+      "match": {
+        "class": "net.sweety.unusualend.entity.WanderingPearlProjectileEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 1
+    },
+    {
+      "match": {
+        "class": "net.sweety.unusualend.entity.WarpedBalloonProjEntity"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 1
+    }
+  ]
+}

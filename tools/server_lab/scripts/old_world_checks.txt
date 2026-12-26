@@ -1,0 +1,47 @@
+await 120 6 core <- bulwark list
+keep owner.* <- execute positioned 8 -60 8 run bulwark trust list
+keep owner.* <- execute positioned 30 -60 8 run bulwark trust list
+keep owner.* <- execute positioned 52 -60 8 run bulwark trust list
+keep (passive|walk).* <- execute positioned 8 -60 8 run bulwark passage
+keep \{.*\} <- data get block 8 -60 8 create_bulwark.Field
+keep -?\d+(\.\d+)?d <- data get block 8 -60 8 create_bulwark.Power
+keep data: \d+ <- data get block 8 -60 8 create_bulwark.Gates
+keep data: .* <- data get block 8 -60 8 create_bulwark.Tuning
+keep data: .* <- data get block 8 -60 8 create_bulwark.PulsePriority
+keep data: .* <- data get block 8 -60 8 create_bulwark.Brownout
+keep data: .* <- data get block 8 -60 8 create_bulwark.MultiCore
+keep data: .* <- data get block 7 -60 8 Card
+keep data: .* <- data get block 7 -60 8 PerkCard
+keep data: .* <- data get block 7 -60 8 Size
+keep data: .* <- data get block 12 -60 8 Card
+keep data: .* <- data get block 12 -60 8 Style
+keep data: .* <- data get block 12 -60 8 Color
+keep data: .* <- data get block 12 -60 8 Opacity
+keep data: .* <- data get block 10 -60 9 Shares
+keep data: .* <- data get block 10 -60 9 Styles
+keep data: .* <- data get block 11 -60 9 FreqA
+keep data: .* <- data get block 11 -60 9 FreqB
+keep data: .* <- data get block 55 -60 8 ScrollValue
+keep count: \d+ <- data get block 30 -60 8 Fuel.Items[0]
+await 90 state=(ONLINE|STRAINED|CRITICAL) <- execute positioned 8 -60 8 run bulwark inspect
+await 90 state=(ONLINE|STRAINED|CRITICAL) <- execute positioned 52 -60 8 run bulwark inspect
+await 90 state=(ONLINE|STRAINED|CRITICAL) <- execute positioned 40 -59 40 run bulwark inspect
+keep hull_skin|state=\w+ <- execute positioned 26 -59 32 run bulwark inspect
+data get block 8 -60 8
+data get block 30 -60 8
+data get block 52 -60 8
+data get block 8 -59 40
+data get block 40 -59 40
+data get block 26 -59 32
+data get block 7 -60 8
+data get block 12 -60 8
+data get block 9 -60 9
+data get block 9 -60 7
+data get block 10 -60 9
+data get block 10 -60 7
+data get block 10 -59 8
+data get block 11 -60 9
+data get block 11 -60 7
+data get block 32 -60 8
+data get block 55 -60 8
+data get block 11 -60 40

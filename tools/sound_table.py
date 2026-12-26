@@ -1,0 +1,117 @@
+NS = "create_bulwark"
+
+
+def files(stem, count):
+    return [stem] if count == 1 else ["%s%d" % (stem, i) for i in range(1, count + 1)]
+
+
+EVENTS = {
+    "field.activate": {"files": files("field/activate", 1)},
+    "field.deactivate": {"files": files("field/deactivate", 1)},
+    "field.hit_heavy": {"files": files("field/hit_heavy", 3)},
+    "field.overflow": {"files": files("field/overflow", 1)},
+    "field.collapse": {"files": files("field/collapse", 1)},
+    "field.online": {"files": files("field/online", 1)},
+    "field.layer_lost": {"files": files("field/layer_lost", 1)},
+    "field.reflect": {"files": files("field/reflect", 1)},
+    "field.hum": {"files": files("field/hum", 1), "attenuation": 24},
+    "field.hum_bubble": {"files": files("field/hum_bubble", 1), "attenuation": 24, "subtitle": "field.hum"},
+    "field.hum_hull": {"files": files("field/hum_hull", 1), "attenuation": 24, "subtitle": "field.hum"},
+    "field.hum_strained": {"files": files("field/hum_strained", 1), "attenuation": 24},
+    "field.hum_critical": {"files": files("field/hum_critical", 1), "attenuation": 24},
+    "module.lens_click": {"files": files("module/lens_click", 1)},
+    "field.low_energy": {"files": files("field/low_energy", 1)},
+    "field.redistribute": {"files": files("field/redistribute", 1)},
+    "field.repel": {"files": files("field/repel", 2)},
+    "field.body_dome": {"files": files("field/body_dome", 2), "subtitle": None, "attenuation": 24},
+    "field.body_bubble": {"files": files("field/body_bubble", 2), "subtitle": None},
+    "field.body_hull": {"files": files("field/body_hull", 2), "subtitle": None},
+    "perk.hit_cap": {"files": files("perk/hit_cap", 2)},
+    "perk.deep_skirt": {"files": files("perk/deep_skirt", 1)},
+    "perk.sentry": {"files": files("perk/sentry", 1)},
+    "perk.hearth": {"files": files("perk/hearth", 1)},
+    "perk.second_dawn": {"files": files("perk/second_dawn", 1)},
+    "perk.cool_hits": {"files": files("perk/cool_hits", 2)},
+    "perk.elastic": {"files": files("perk/elastic", 2)},
+    "perk.memory": {"files": files("perk/memory", 1)},
+    "perk.feather": {"files": files("perk/feather", 2)},
+    "perk.chain_blast": {"files": files("perk/chain_blast", 2)},
+    "perk.ram_energy": {"files": files("perk/ram_energy", 1)},
+    "perk.slipstream": {"files": files("perk/slipstream", 1)},
+    "perk.dock": {"files": files("perk/dock", 1)},
+    "perk.silent": {"files": files("perk/silent", 1)},
+    "perk.silent_end": {"files": files("perk/silent_end", 1)},
+    "emergency.cell_in": {"files": files("emergency/cell_in", 1)},
+    "emergency.cell_out": {"files": files("emergency/cell_out", 1)},
+    "emergency.cell_charged": {"files": files("emergency/cell_charged", 1)},
+    "emergency.discharge": {"files": files("emergency/discharge", 1)},
+    "emergency.link_receive": {"files": files("emergency/link_receive", 1)},
+    "mooring.join": {"files": files("mooring/join", 1)},
+    "mooring.release": {"files": files("mooring/release", 1)},
+    "machine.startup": {"files": files("machine/startup", 1)},
+    "machine.shutdown": {"files": files("machine/shutdown", 1)},
+    "machine.loop": {"files": files("machine/loop", 1)},
+    "machine.loop_heavy": {"files": files("machine/loop_heavy", 1), "subtitle": "machine.loop"},
+    "machine.vent": {"files": files("machine/vent", 2)},
+    "machine.scram": {"files": files("machine/scram", 1), "attenuation": 40},
+    "machine.link_lost": {"files": files("machine/link_lost", 1)},
+    "machine.link_found": {"files": files("machine/link_found", 1)},
+    "machine.strain": {"files": files("machine/strain", 3)},
+    "machine.latch": {"files": files("machine/latch", 2)},
+    "field.impact_light": {"files": files("field/impact_light", 3)},
+    "field.impact_kinetic": {"files": files("field/impact_kinetic", 3)},
+    "field.impact_piercing": {"files": files("field/impact_piercing", 3)},
+    "field.impact_thermal": {"files": files("field/impact_thermal", 2)},
+    "field.impact_energy": {"files": files("field/impact_energy", 3)},
+    "field.impact_shrapnel": {"files": files("field/impact_shrapnel", 2)},
+    "field.impact_explosive": {"files": files("field/impact_explosive", 2)},
+    "field.impact_heavy": {"files": files("field/hit_heavy", 3), "subtitle": "field.hit_heavy"},
+    "field.boom_far": {"files": files("field/boom_far", 2), "attenuation": 96},
+    "field.crackle_near": {"files": files("field/crackle_near", 2)},
+    "field.recharge_start": {"files": files("field/recharge_start", 1)},
+    "field.recharge_full": {"files": files("field/recharge_full", 1)},
+    "field.overheat": {"files": files("field/overheat", 2)},
+    "field.critical": {"files": files("field/critical", 1)},
+    "field.type_change": {"files": files("field/type_change", 1)},
+    "field.leak": {"files": files("field/leak", 2)},
+    "field.rain": {"files": files("field/rain", 3)},
+    "field.impact_light_glass": {"files": files("field/glass/impact_light", 3), "subtitle": "field.impact_light"},
+    "field.impact_kinetic_glass": {"files": files("field/glass/impact_kinetic", 2), "subtitle": "field.impact_kinetic"},
+    "field.impact_shrapnel_glass": {"files": files("field/glass/impact_shrapnel", 2), "subtitle": "field.impact_shrapnel"},
+    "field.rain_glass": {"files": files("field/glass/rain", 3), "subtitle": "field.rain"},
+    "field.impact_light_metal": {"files": files("field/metal/impact_light", 3), "subtitle": "field.impact_light"},
+    "field.impact_kinetic_metal": {"files": files("field/metal/impact_kinetic", 3), "subtitle": "field.impact_kinetic"},
+    "field.impact_shrapnel_metal": {"files": files("field/metal/impact_shrapnel", 2), "subtitle": "field.impact_shrapnel"},
+    "field.impact_explosive_metal": {"files": files("field/metal/impact_explosive", 2), "subtitle": "field.impact_explosive"},
+    "field.impact_light_storm": {"files": files("field/storm/impact_light", 3), "subtitle": "field.impact_light"},
+    "field.impact_kinetic_storm": {"files": files("field/storm/impact_kinetic", 2), "subtitle": "field.impact_kinetic"},
+    "field.impact_energy_storm": {"files": files("field/storm/impact_energy", 2), "subtitle": "field.impact_energy"},
+    "field.rain_storm": {"files": files("field/storm/rain", 3), "subtitle": "field.rain"},
+    "field.impact_light_soft": {"files": files("field/soft/impact_light", 2), "subtitle": "field.impact_light"},
+    "field.impact_kinetic_soft": {"files": files("field/soft/impact_kinetic", 2), "subtitle": "field.impact_kinetic"},
+    "field.impact_light_hex": {"files": files("field/hex/impact_light", 3), "subtitle": "field.impact_light"},
+    "field.impact_kinetic_hex": {"files": files("field/hex/impact_kinetic", 2), "subtitle": "field.impact_kinetic"},
+    "field.impact_light_ghost": {"files": files("field/ghost/impact_light", 2), "subtitle": "field.impact_light"},
+}
+
+KEYS = ["impact_light", "impact_kinetic", "impact_piercing", "impact_thermal", "impact_energy", "impact_shrapnel",
+        "impact_explosive", "impact_heavy", "boom_far", "crackle_near", "overflow", "layer_lost", "reflect", "leak",
+        "recharge_start", "recharge_full", "overheat", "critical", "type_change", "online", "rain"]
+
+
+def ev(name):
+    return "%s:%s" % (NS, name)
+
+
+DEFAULT_SET = {k: ev("field." + k) for k in KEYS}
+DEFAULT_SET["impact_heavy"] = ev("field.hit_heavy")
+
+STYLE_SETS = {
+    "riveted_bulkhead": {"impact_light": ev("field.impact_light_metal"), "impact_kinetic": ev("field.impact_kinetic_metal"),
+                         "impact_shrapnel": ev("field.impact_shrapnel_metal"),
+                         "impact_explosive": ev("field.impact_explosive_metal")},
+    "glass_bubble": {"impact_light": ev("field.impact_light_glass"), "impact_kinetic": ev("field.impact_kinetic_glass"),
+                     "impact_shrapnel": ev("field.impact_shrapnel_glass"), "rain": ev("field.rain_glass")},
+    "deflector_screen": {"impact_light": ev("field.impact_light_hex"), "impact_energy": ev("field.impact_energy_storm")},
+    "kinetic_barrier": {"impact_light": ev("field.impact_light_soft"), "impact_kinetic": ev("field.impact_kinetic_soft")},
+}

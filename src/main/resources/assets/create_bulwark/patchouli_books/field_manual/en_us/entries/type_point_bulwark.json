@@ -1,0 +1,13 @@
+{
+  "name": "Point Bulwark",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): a few blocks around the generator.$(br2)$(2)+ A small bubble (radius 3 or less) around one turret or cockpit: regenerates x2, almost free$()$(br2)$(4)- Protects only what is right next to the generator; half the integrity$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

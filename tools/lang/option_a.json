@@ -1,0 +1,22 @@
+{
+  "en_us": {
+    "create_bulwark.architect.type_by_card": "Set by the Shape Card in this field's Shape Lens. To change the type, put another card in the lens.",
+    "create_bulwark.architect.style_by_card": "Set by the Style Card in this field's Pattern Projector. To change the style, put another card in the projector; colour, intensity, speed and size are set here.",
+    "create_bulwark.architect.code_copy_tip": "Copy this look as a share code to the clipboard.",
+    "create_bulwark.architect.code_paste_tip": "Paste a share code from the clipboard, then press Apply. With a Pattern Projector the style stays its card's.",
+    "create_bulwark.shape.lens_info": "Shape Lens: %s. Use a Shape Card to set the type or a Perk Card to equip a compatible perk. Set size at the Field Architect's Table.",
+    "create_bulwark.shape.lens_no_card": "no card (automatic shape)",
+    "create_bulwark.projector.info": "Pattern Projector: %s. Put a Style Card in to change the style; colour, intensity and the rest are set at the Field Architect's Table. Sneak + right-click takes the card out.",
+    "create_bulwark.projector.no_card": "no Style Card"
+  },
+  "es_es": {
+    "create_bulwark.architect.type_by_card": "Lo fija la Tarjeta de forma de la Lente de forma de este campo. Para cambiar el tipo, pon otra tarjeta en la lente.",
+    "create_bulwark.architect.style_by_card": "Lo fija la Tarjeta de estilo del Proyector de patrones de este campo. Para cambiar el estilo, pon otra tarjeta en el proyector; el color, la intensidad, la velocidad y el tamaño se ajustan aquí.",
+    "create_bulwark.architect.code_copy_tip": "Copia este aspecto como código para compartir.",
+    "create_bulwark.architect.code_paste_tip": "Pega un código del portapapeles y pulsa Aplicar. Con un Proyector de patrones, el estilo sigue siendo el de su tarjeta.",
+    "create_bulwark.shape.lens_info": "Lente de forma: %s. Usa una tarjeta de forma para elegir el tipo o una tarjeta de ventaja para equipar una ventaja compatible. Ajusta el tamaño en la Mesa del arquitecto de campo.",
+    "create_bulwark.shape.lens_no_card": "sin tarjeta (forma automática)",
+    "create_bulwark.projector.info": "Proyector de patrones: %s. Pon una Tarjeta de estilo para cambiar el estilo; el color, la intensidad y lo demás se ajustan en la Mesa del arquitecto de campo. Agachado + clic derecho saca la tarjeta.",
+    "create_bulwark.projector.no_card": "sin tarjeta de estilo"
+  }
+}

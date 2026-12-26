@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_central_kitchen"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_bulwark:style_card"
+    },
+    {
+      "item": "farmersdelight:cooking_pot"
+    }
+  ],
+  "result": {
+    "id": "create_bulwark:style_card",
+    "count": 1,
+    "components": {
+      "create_bulwark:style": "create_bulwark:riveted_bulkhead"
+    }
+  }
+}

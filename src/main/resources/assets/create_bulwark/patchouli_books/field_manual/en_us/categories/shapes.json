@@ -1,0 +1,6 @@
+{
+  "name": "Shield types",
+  "description": "Change the shape of the field: every type has strengths and weaknesses.",
+  "icon": "create_bulwark:shape_lens",
+  "sortnum": 4
+}

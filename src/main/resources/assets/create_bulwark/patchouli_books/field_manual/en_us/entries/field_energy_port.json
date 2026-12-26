@@ -1,0 +1,17 @@
+{
+  "name": "Field Energy Port",
+  "icon": "create_bulwark:field_energy_port",
+  "category": "create_bulwark:modules",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_energy_port",
+      "text": "Use: place the port touching the Shield Generator or a Field Bus connected to it. Connect an FE cable or battery to any side. The port only receives FE; it cannot output or extract energy. Set the value box to choose this port's maximum intake per tick; 0 disables intake. Each port has an independent limit, separate from the generator/Field Bus shared 100,000 FE/t allowance; several ports can accept from separate sources in parallel. The server-configured cap is up to 1,000,000 FE/t by default, but actual transfer never exceeds the connected source's output or the reserve's free capacity. Current available sources may not reach that maximum: the port sets an input limit, it does not create power. Use it for a separate FE connection, multiple sources, or a compatible higher-output source. It adds no storage; the shared reserve holds up to 30 seconds of calculated maintenance."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "With Goggles, Input limit is the configured maximum; Received is the average FE accepted per tick during the last second; Field reserve is the shield's stored FE and capacity. FE fills while the field is off, but a full reserve accepts no more. When active, FE pays field maintenance and the generator's own burn; neither outbound shots nor other actions consume FE."
+    }
+  ]
+}

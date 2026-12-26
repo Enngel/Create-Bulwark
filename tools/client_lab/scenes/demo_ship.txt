@@ -1,0 +1,228 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+cmd fill -26 -63 -34 26 -63 34 minecraft:sand
+cmd fill -26 -62 -34 26 -61 34 minecraft:air
+cmd fill 0 -62 -15 0 -62 -15 minecraft:dark_oak_planks
+cmd fill 0 -61 -15 0 -61 -15 minecraft:spruce_planks
+cmd fill 0 -60 -15 0 -60 -15 minecraft:spruce_planks
+cmd fill 0 -59 -15 0 -59 -15 minecraft:stripped_dark_oak_wood
+cmd fill 0 -62 -14 0 -62 -14 minecraft:dark_oak_planks
+cmd fill 0 -61 -14 0 -61 -14 minecraft:spruce_planks
+cmd fill -1 -60 -14 1 -60 -14 minecraft:spruce_planks
+cmd fill -1 -59 -14 1 -59 -14 minecraft:stripped_dark_oak_wood
+cmd fill 0 -62 -13 0 -62 -13 minecraft:dark_oak_planks
+cmd fill -1 -61 -13 1 -61 -13 minecraft:spruce_planks
+cmd fill -2 -60 -13 2 -60 -13 minecraft:spruce_planks
+cmd fill -2 -59 -13 2 -59 -13 minecraft:stripped_dark_oak_wood
+cmd fill -1 -60 -13 1 -59 -13 minecraft:air
+cmd fill -1 -61 -13 1 -61 -13 minecraft:oak_planks
+cmd fill 0 -62 -12 0 -62 -12 minecraft:dark_oak_planks
+cmd fill -1 -61 -12 1 -61 -12 minecraft:spruce_planks
+cmd fill -2 -60 -12 2 -60 -12 minecraft:spruce_planks
+cmd fill -2 -59 -12 2 -59 -12 minecraft:stripped_dark_oak_wood
+cmd fill -1 -60 -12 1 -59 -12 minecraft:air
+cmd fill -1 -61 -12 1 -61 -12 minecraft:oak_planks
+cmd fill -1 -62 -11 1 -62 -11 minecraft:dark_oak_planks
+cmd fill -2 -61 -11 2 -61 -11 minecraft:spruce_planks
+cmd fill -3 -60 -11 3 -60 -11 minecraft:spruce_planks
+cmd fill -3 -59 -11 3 -59 -11 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 -11 2 -59 -11 minecraft:air
+cmd fill -2 -61 -11 2 -61 -11 minecraft:oak_planks
+cmd fill -1 -62 -10 1 -62 -10 minecraft:dark_oak_planks
+cmd fill -2 -61 -10 2 -61 -10 minecraft:spruce_planks
+cmd fill -3 -60 -10 3 -60 -10 minecraft:spruce_planks
+cmd fill -3 -59 -10 3 -59 -10 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 -10 2 -59 -10 minecraft:air
+cmd fill -2 -61 -10 2 -61 -10 minecraft:oak_planks
+cmd fill -1 -62 -9 1 -62 -9 minecraft:dark_oak_planks
+cmd fill -2 -61 -9 2 -61 -9 minecraft:spruce_planks
+cmd fill -3 -60 -9 3 -60 -9 minecraft:spruce_planks
+cmd fill -3 -59 -9 3 -59 -9 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 -9 2 -59 -9 minecraft:air
+cmd fill -2 -61 -9 2 -61 -9 minecraft:oak_planks
+cmd fill -1 -62 -8 1 -62 -8 minecraft:dark_oak_planks
+cmd fill -2 -61 -8 2 -61 -8 minecraft:spruce_planks
+cmd fill -3 -60 -8 3 -60 -8 minecraft:spruce_planks
+cmd fill -3 -59 -8 3 -59 -8 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 -8 2 -59 -8 minecraft:air
+cmd fill -2 -61 -8 2 -61 -8 minecraft:oak_planks
+cmd fill -2 -62 -7 2 -62 -7 minecraft:dark_oak_planks
+cmd fill -3 -61 -7 3 -61 -7 minecraft:spruce_planks
+cmd fill -4 -60 -7 4 -60 -7 minecraft:spruce_planks
+cmd fill -4 -59 -7 4 -59 -7 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 -7 3 -59 -7 minecraft:air
+cmd fill -3 -61 -7 3 -61 -7 minecraft:oak_planks
+cmd fill -2 -62 -6 2 -62 -6 minecraft:dark_oak_planks
+cmd fill -3 -61 -6 3 -61 -6 minecraft:spruce_planks
+cmd fill -4 -60 -6 4 -60 -6 minecraft:spruce_planks
+cmd fill -4 -59 -6 4 -59 -6 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 -6 3 -59 -6 minecraft:air
+cmd fill -3 -61 -6 3 -61 -6 minecraft:oak_planks
+cmd fill -2 -62 -5 2 -62 -5 minecraft:dark_oak_planks
+cmd fill -3 -61 -5 3 -61 -5 minecraft:spruce_planks
+cmd fill -4 -60 -5 4 -60 -5 minecraft:spruce_planks
+cmd fill -4 -59 -5 4 -59 -5 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 -5 3 -59 -5 minecraft:air
+cmd fill -3 -61 -5 3 -61 -5 minecraft:oak_planks
+cmd fill -2 -62 -4 2 -62 -4 minecraft:dark_oak_planks
+cmd fill -3 -61 -4 3 -61 -4 minecraft:spruce_planks
+cmd fill -4 -60 -4 4 -60 -4 minecraft:spruce_planks
+cmd fill -4 -59 -4 4 -59 -4 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 -4 3 -59 -4 minecraft:air
+cmd fill -3 -61 -4 3 -61 -4 minecraft:oak_planks
+cmd fill -2 -62 -3 2 -62 -3 minecraft:dark_oak_planks
+cmd fill -3 -61 -3 3 -61 -3 minecraft:spruce_planks
+cmd fill -4 -60 -3 4 -60 -3 minecraft:spruce_planks
+cmd fill -4 -59 -3 4 -59 -3 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 -3 3 -59 -3 minecraft:air
+cmd fill -3 -61 -3 3 -61 -3 minecraft:oak_planks
+cmd fill -2 -62 -2 2 -62 -2 minecraft:dark_oak_planks
+cmd fill -3 -61 -2 3 -61 -2 minecraft:spruce_planks
+cmd fill -4 -60 -2 4 -60 -2 minecraft:spruce_planks
+cmd fill -4 -59 -2 4 -59 -2 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 -2 3 -59 -2 minecraft:air
+cmd fill -3 -61 -2 3 -61 -2 minecraft:oak_planks
+cmd fill -2 -62 -1 2 -62 -1 minecraft:dark_oak_planks
+cmd fill -3 -61 -1 3 -61 -1 minecraft:spruce_planks
+cmd fill -4 -60 -1 4 -60 -1 minecraft:spruce_planks
+cmd fill -4 -59 -1 4 -59 -1 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 -1 3 -59 -1 minecraft:air
+cmd fill -3 -61 -1 3 -61 -1 minecraft:oak_planks
+cmd fill -2 -62 0 2 -62 0 minecraft:dark_oak_planks
+cmd fill -3 -61 0 3 -61 0 minecraft:spruce_planks
+cmd fill -4 -60 0 4 -60 0 minecraft:spruce_planks
+cmd fill -4 -59 0 4 -59 0 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 0 3 -59 0 minecraft:air
+cmd fill -3 -61 0 3 -61 0 minecraft:oak_planks
+cmd fill -2 -62 1 2 -62 1 minecraft:dark_oak_planks
+cmd fill -3 -61 1 3 -61 1 minecraft:spruce_planks
+cmd fill -4 -60 1 4 -60 1 minecraft:spruce_planks
+cmd fill -4 -59 1 4 -59 1 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 1 3 -59 1 minecraft:air
+cmd fill -3 -61 1 3 -61 1 minecraft:oak_planks
+cmd fill -2 -62 2 2 -62 2 minecraft:dark_oak_planks
+cmd fill -3 -61 2 3 -61 2 minecraft:spruce_planks
+cmd fill -4 -60 2 4 -60 2 minecraft:spruce_planks
+cmd fill -4 -59 2 4 -59 2 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 2 3 -59 2 minecraft:air
+cmd fill -3 -61 2 3 -61 2 minecraft:oak_planks
+cmd fill -2 -62 3 2 -62 3 minecraft:dark_oak_planks
+cmd fill -3 -61 3 3 -61 3 minecraft:spruce_planks
+cmd fill -4 -60 3 4 -60 3 minecraft:spruce_planks
+cmd fill -4 -59 3 4 -59 3 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 3 3 -59 3 minecraft:air
+cmd fill -3 -61 3 3 -61 3 minecraft:oak_planks
+cmd fill -2 -62 4 2 -62 4 minecraft:dark_oak_planks
+cmd fill -3 -61 4 3 -61 4 minecraft:spruce_planks
+cmd fill -4 -60 4 4 -60 4 minecraft:spruce_planks
+cmd fill -4 -59 4 4 -59 4 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 4 3 -59 4 minecraft:air
+cmd fill -3 -61 4 3 -61 4 minecraft:oak_planks
+cmd fill -2 -62 5 2 -62 5 minecraft:dark_oak_planks
+cmd fill -3 -61 5 3 -61 5 minecraft:spruce_planks
+cmd fill -4 -60 5 4 -60 5 minecraft:spruce_planks
+cmd fill -4 -59 5 4 -59 5 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 5 3 -59 5 minecraft:air
+cmd fill -3 -61 5 3 -61 5 minecraft:oak_planks
+cmd fill -2 -62 6 2 -62 6 minecraft:dark_oak_planks
+cmd fill -3 -61 6 3 -61 6 minecraft:spruce_planks
+cmd fill -4 -60 6 4 -60 6 minecraft:spruce_planks
+cmd fill -4 -59 6 4 -59 6 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 6 3 -59 6 minecraft:air
+cmd fill -3 -61 6 3 -61 6 minecraft:oak_planks
+cmd fill -2 -62 7 2 -62 7 minecraft:dark_oak_planks
+cmd fill -3 -61 7 3 -61 7 minecraft:spruce_planks
+cmd fill -4 -60 7 4 -60 7 minecraft:spruce_planks
+cmd fill -4 -59 7 4 -59 7 minecraft:stripped_dark_oak_wood
+cmd fill -3 -60 7 3 -59 7 minecraft:air
+cmd fill -3 -61 7 3 -61 7 minecraft:oak_planks
+cmd fill -1 -62 8 1 -62 8 minecraft:dark_oak_planks
+cmd fill -2 -61 8 2 -61 8 minecraft:spruce_planks
+cmd fill -3 -60 8 3 -60 8 minecraft:spruce_planks
+cmd fill -3 -59 8 3 -59 8 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 8 2 -59 8 minecraft:air
+cmd fill -2 -61 8 2 -61 8 minecraft:oak_planks
+cmd fill -1 -62 9 1 -62 9 minecraft:dark_oak_planks
+cmd fill -2 -61 9 2 -61 9 minecraft:spruce_planks
+cmd fill -3 -60 9 3 -60 9 minecraft:spruce_planks
+cmd fill -3 -59 9 3 -59 9 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 9 2 -59 9 minecraft:air
+cmd fill -2 -61 9 2 -61 9 minecraft:oak_planks
+cmd fill -1 -62 10 1 -62 10 minecraft:dark_oak_planks
+cmd fill -2 -61 10 2 -61 10 minecraft:spruce_planks
+cmd fill -3 -60 10 3 -60 10 minecraft:spruce_planks
+cmd fill -3 -59 10 3 -59 10 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 10 2 -59 10 minecraft:air
+cmd fill -2 -61 10 2 -61 10 minecraft:oak_planks
+cmd fill -1 -62 11 1 -62 11 minecraft:dark_oak_planks
+cmd fill -2 -61 11 2 -61 11 minecraft:spruce_planks
+cmd fill -3 -60 11 3 -60 11 minecraft:spruce_planks
+cmd fill -3 -59 11 3 -59 11 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 11 2 -59 11 minecraft:air
+cmd fill -2 -61 11 2 -61 11 minecraft:oak_planks
+cmd fill 0 -62 12 0 -62 12 minecraft:dark_oak_planks
+cmd fill -1 -61 12 1 -61 12 minecraft:spruce_planks
+cmd fill -2 -60 12 2 -60 12 minecraft:spruce_planks
+cmd fill -2 -59 12 2 -59 12 minecraft:stripped_dark_oak_wood
+cmd fill -1 -60 12 1 -59 12 minecraft:air
+cmd fill -1 -61 12 1 -61 12 minecraft:oak_planks
+cmd fill 0 -62 13 0 -62 13 minecraft:dark_oak_planks
+cmd fill -1 -61 13 1 -61 13 minecraft:spruce_planks
+cmd fill -2 -60 13 2 -60 13 minecraft:spruce_planks
+cmd fill -2 -59 13 2 -59 13 minecraft:stripped_dark_oak_wood
+cmd fill -1 -60 13 1 -59 13 minecraft:air
+cmd fill -1 -61 13 1 -61 13 minecraft:oak_planks
+cmd fill 0 -62 14 0 -62 14 minecraft:dark_oak_planks
+cmd fill 0 -61 14 0 -61 14 minecraft:spruce_planks
+cmd fill -1 -60 14 1 -60 14 minecraft:spruce_planks
+cmd fill -1 -59 14 1 -59 14 minecraft:stripped_dark_oak_wood
+cmd fill 0 -62 15 0 -62 15 minecraft:dark_oak_planks
+cmd fill 0 -61 15 0 -61 15 minecraft:spruce_planks
+cmd fill 0 -60 15 0 -60 15 minecraft:spruce_planks
+cmd fill 0 -59 15 0 -59 15 minecraft:stripped_dark_oak_wood
+cmd fill -2 -60 7 2 -57 11 minecraft:spruce_planks hollow
+cmd fill -1 -58 7 1 -58 7 minecraft:glass
+cmd setblock 0 -60 7 minecraft:air
+cmd setblock 0 -59 7 minecraft:air
+cmd fill 0 -60 -3 0 -49 -3 minecraft:stripped_spruce_log
+cmd fill -4 -50 -3 4 -50 -3 minecraft:stripped_spruce_log[axis=x]
+cmd fill -4 -56 -4 4 -51 -4 minecraft:white_wool
+cmd fill -4 -54 -4 4 -54 -4 minecraft:light_blue_wool
+cmd setblock 2 -56 9 minecraft:lantern
+cmd setblock -2 -56 9 minecraft:lantern
+cmd setblock 0 -60 2 create_bulwark:hull_shield_generator[facing=south]
+cmd setblock 0 -60 3 minecraft:redstone_block
+cmd setblock 1 -60 2 create_bulwark:field_bus
+cmd setblock 2 -60 2 create_bulwark:shape_lens
+cmd setblock 1 -60 1 create_bulwark:integrity_matrix
+cmd setblock 0 -59 2 create_bulwark:creative_field_cell
+cmd data merge block 2 -60 2 {PerkCard:{id:"create_bulwark:perk_card",count:1,components:{"create_bulwark:shield_perk":"create_bulwark:ram_plating"}}}
+fuel 0 -60 2 minecraft:coal_block 64
+wait 40
+cam 14 -48 -20 0 -56 0
+cmd sable assemble area -5 -62 -15 5 -49 15
+wait 10
+cmd fill -26 -62 -34 26 -61 34 minecraft:water keep
+wait 240
+cmd bulwark setintegrity 100
+cam 17 -53 -23 0 -57 0
+wait 50
+snap d_ship
+cam 5 -54 12 0 -59 0
+wait 30
+snap d_deck
+cam -17 -55 -19 0 -57 0
+wait 30
+snap d_side
+cmd summon minecraft:tnt -5 -57 -4 {fuse:1}
+wait 9
+snap d_hit
+wait 40
+cmd bulwark setintegrity 100
+wait 5

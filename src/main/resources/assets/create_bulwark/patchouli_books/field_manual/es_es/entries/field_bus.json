@@ -1,0 +1,13 @@
+{
+  "name": "Bus de campo",
+  "icon": "create_bulwark:field_bus",
+  "category": "create_bulwark:modules",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_bus",
+      "text": "Conducto que une módulos a un núcleo. Los módulos que tocan el bus o el núcleo se unen. Cada módulo pertenece a un solo núcleo."
+    }
+  ]
+}

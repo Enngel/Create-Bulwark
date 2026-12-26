@@ -1,0 +1,16 @@
+{
+  "name": "Integrity and collapse",
+  "icon": "create_bulwark:integrity_matrix",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)States$(): Online above 50 %, Strained 25-50 %, Critical below 25 % (the field flickers red).$(br2)A hit bigger than what is left goes partly through and the field $(thing)collapses$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Collapse$(): 10 s lockout, +5 s per collapse in the last 2 minutes (max 60 s). Then a 6 s $(thing)cold start$() to 10 %: visible but leaky."
+    }
+  ]
+}

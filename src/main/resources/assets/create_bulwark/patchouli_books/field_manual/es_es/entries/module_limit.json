@@ -1,0 +1,12 @@
+{
+  "name": "Límite de módulos",
+  "icon": "create_bulwark:integrity_matrix",
+  "category": "create_bulwark:modules",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Límite de módulos$(): cada núcleo acepta 24 módulos por defecto. Los módulos por encima del límite se ignoran. Retira módulos de sobra o aumenta el límite del servidor; la configuración de forma y aspecto se conserva en el núcleo."
+    }
+  ]
+}

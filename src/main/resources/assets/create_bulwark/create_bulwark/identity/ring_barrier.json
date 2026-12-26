@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "description": "Ground-level band: a palisade of vertical strands that fade toward the open top, a bright ground line, a pulse running round.",
+  "reveal": {
+    "coord": "axial",
+    "duration": 20,
+    "ease": "ease_out_cubic"
+  },
+  "layers": [
+    {
+      "type": "create_bulwark:ribs",
+      "id": "strands",
+      "color": "style",
+      "mapping": "axial",
+      "count": 20,
+      "line_width": 0.073,
+      "cell_size": 1.0,
+      "opacity": 0.34,
+      "mask": "axial",
+      "mask_min": 0.55,
+      "mask_max": 1.0,
+      "mask_invert": 1,
+      "emissive": 0.9
+    },
+    {
+      "type": "create_bulwark:scanline",
+      "id": "patrol",
+      "color": "#C5ADB0",
+      "coord": "azimuth",
+      "speed": 0.11,
+      "width": 0.063,
+      "opacity": 0.22
+    },
+    {
+      "type": "create_bulwark:fill",
+      "id": "weak_zone",
+      "color": "#FFC46B",
+      "blend": "additive",
+      "mask": "zone",
+      "mask_min": 0.15,
+      "mask_max": 0.9,
+      "opacity": "0.05 + 0.28 * (1 - integrity_pct)",
+      "emissive": 0.9,
+      "pulse": {
+        "speed": 0.35,
+        "amplitude": 0.15
+      }
+    }
+  ],
+  "edge": {
+    "color": "style",
+    "opacity": 0.7,
+    "ground": 0.68,
+    "emissive": 0.94
+  },
+  "weak_zone": {
+    "flare": 1.7
+  },
+  "reactions": [
+    {
+      "on": "weak_zone_hit",
+      "effects": [
+        {
+          "type": "hex_flash",
+          "radius": 2.2,
+          "color": "#FFC46B",
+          "duration": 8,
+          "intensity": 1.6
+        },
+        {
+          "type": "ripple",
+          "radius": 3.5200000000000005,
+          "speed": 9,
+          "thickness": 0.5,
+          "color": "#FFC46B",
+          "duration": 12,
+          "intensity": 1.1
+        }
+      ]
+    },
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "axial",
+          "duration": 26,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "azimuth",
+          "duration": 18,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

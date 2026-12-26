@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " L ",
+    "BCB",
+    "IRI"
+  ],
+  "key": {
+    "L": {
+      "item": "create:redstone_link"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "item": "create_bulwark:field_coil"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "R": {
+      "item": "create_bulwark:resonant_brass_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "create_bulwark:field_anchor"
+  }
+}

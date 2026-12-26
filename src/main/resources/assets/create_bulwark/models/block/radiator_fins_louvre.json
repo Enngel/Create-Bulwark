@@ -1,0 +1,79 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/radiator_fins.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/radiator_fins",
+    "particle": "create_bulwark:block/machine/radiator_fins"
+  },
+  "elements": [
+    {
+      "name": "slat",
+      "from": [
+        1.2,
+        -1,
+        3.9
+      ],
+      "to": [
+        2,
+        1,
+        12.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.5,
+            8.75,
+            1.75,
+            9.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            11.75,
+            7.5,
+            14,
+            8
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            1.5,
+            8.75,
+            1.75,
+            9.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            11.75,
+            7.5,
+            14,
+            8
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            4.5,
+            3.75,
+            6.75
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4.25,
+            4.5,
+            4.5,
+            6.75
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

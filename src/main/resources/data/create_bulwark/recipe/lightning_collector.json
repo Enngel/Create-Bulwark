@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " L ",
+    "CBC",
+    " K "
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lightning_rod"
+    },
+    "C": {
+      "item": "create_bulwark:field_coil"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "K": {
+      "tag": "c:storage_blocks/copper"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:lightning_collector",
+    "count": 1
+  }
+}

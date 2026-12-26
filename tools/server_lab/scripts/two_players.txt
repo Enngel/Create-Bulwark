@@ -1,0 +1,52 @@
+forceload add 0 0 15 15
+gamerule doMobSpawning false
+gamerule doDaylightCycle false
+time set 6000
+setblock 8 -61 8 minecraft:redstone_block
+client Alpha players/alpha.txt
+until 240 <Alpha> READY
+op Alpha
+gamemode creative Alpha
+item replace entity Alpha hotbar.0 with create_bulwark:small_shield_generator
+tp Alpha 8.5 -60 5.5 0 45
+wait 2
+say PLACE
+until 30 <Alpha> PLACED
+expect field_owner <- data get block 8 -60 8
+setblock 9 -60 8 create_bulwark:field_bus
+setblock 9 -59 8 create_bulwark:creative_field_cell
+setblock 9 -60 9 create_bulwark:field_architect_table
+wait 1
+data merge block 8 -60 8 {create_bulwark:{FeStored:1.0e9d}}
+wait 6
+expect state=(ONLINE|STRAINED|CRITICAL) integrity=[1-9] <- execute positioned 8 -60 8 run bulwark inspect
+client Beta players/beta.txt
+until 240 <Beta> READY
+gamemode spectator Alpha
+gamemode spectator Beta
+tp Alpha 20 -53 20 facing 8.5 -58 8.5
+tp Beta -4 -53 20 facing 8.5 -58 8.5
+wait 5
+say LOOK
+until 60 <Alpha> SEEN
+until 60 <Beta> SEEN
+execute in minecraft:the_nether run tp Alpha 0 200 0
+wait 6
+execute in minecraft:overworld run tp Alpha 20 -53 20 facing 8.5 -58 8.5
+wait 6
+say BACK
+until 60 <Alpha> SEEN
+gamemode creative Beta
+tp Beta 9.5 -60 11.5 facing 9.5 -59.5 9.5
+wait 2
+say TABLE
+until 60 <Beta> TRIED
+gamemode spectator Beta
+tp Beta -4 -53 20 facing 8.5 -58 8.5
+execute positioned 8 -60 8 run bulwark collapse
+expect state=LOCKOUT <- execute positioned 8 -60 8 run bulwark inspect
+wait 2
+say DOWN
+until 60 <Alpha> SEEN
+until 60 <Beta> SEEN
+clients

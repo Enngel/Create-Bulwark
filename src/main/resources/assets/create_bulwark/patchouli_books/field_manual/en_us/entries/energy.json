@@ -1,0 +1,44 @@
+{
+  "name": "Field energy",
+  "icon": "minecraft:redstone",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)FE$() pays only continuous field maintenance and the generator's own fuel burn. At the default scale, a radius-8 dome at x1 needs about 199 FE/t (~3,990 FE/s or ~239,000 FE/min) for Bulwark upkeep, plus about 126 FE/t for the base generator at maximum heat. Goggles show the live total using the last measured base burn."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Goggles show one $(thing)draw$() (holding the field + the generator's burn) against one $(thing)intake$() (every source: generator, Field Bus, Energy Ports), the balance, and how long the FE store lasts. The store holds 30 seconds of the field's full draw; lowering a setting never deletes stored FE."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)When FE runs short$() (Field Architect's Table, Shape tab): $(thing)weaken$() lowers the running strength until the draw fits the intake (default), $(thing)shrink$() makes a ground shield smaller, $(thing)drop sides$() opens one side after another, $(thing)hold$() keeps full strength until the store is empty and then the field falls. You are warned on screen before it happens."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Standby costs 5 % of normal maintenance; reactivating costs 10 seconds of maintenance. $(thing)Pulse priority$(): balanced, regeneration first (shots, reflections and pushes leave the last 30 % of Pulse to healing) or defense first (healing leaves it to them)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Pulse$() (FC) pays actions: your own shots leaving the field (priced by their damage: 5 % of capacity for an HE shell, less for lighter shots), Bubble's Rebound (about 15 % for reference HE and 34 % for reference AP), pushes and regeneration. Capacity is 2,000 FC in the core plus 20,000 per Flywheel Capacitor. All compete for the same store."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Every outbound shot and paid reflection also adds heat. Radiator Fins and open faces are essential for sustained firing. Resonance boosts integrity by up to 75 % while Pulse stays at or above 25 % of capacity; it turns off below 20 % to prevent rapid toggling."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Opacity$() is visual only: it does not add integrity, damage resistance or FE upkeep. Use Shield Strength for power and the shield type for field roles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Shields are $(thing)late-game$() kit: mid-game power holds a small shield, or a normal one only for a fight from an accumulator. Keeping a strong or large field up all the time needs a big power plant."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A Shield Generator $(thing)without$() Bulwark modules is weaker and needs FE too: it switches off when its FE runs short, and it can't hold very large fields. Connect modules to get the full strength."
+    }
+  ]
+}

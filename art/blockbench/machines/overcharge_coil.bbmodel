@@ -1,0 +1,6008 @@
+{
+ "meta": {
+  "format_version": "5.0",
+  "model_format": "java_block",
+  "box_uv": false
+ },
+ "name": "overcharge_coil",
+ "visible_box": [
+  1,
+  1,
+  0
+ ],
+ "resolution": {
+  "width": 64,
+  "height": 64
+ },
+ "java_block_version": "1.21.6",
+ "ambientocclusion": true,
+ "front_gui_light": false,
+ "elements": [
+  {
+   "uuid": "b80afb5a-1cd6-521f-86c8-870d0647e527",
+   "name": "overcharge_coil__plinth_mid",
+   "origin": [
+    8.0,
+    1.0,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    2,
+    0,
+    0
+   ],
+   "to": [
+    14,
+    2,
+    16
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      1.0,
+      39.0,
+      13.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "north"
+    },
+    "east": {
+     "uv": [
+      46.0,
+      33.0,
+      62.0,
+      35.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      1.0,
+      39.0,
+      13.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "south"
+    },
+    "west": {
+     "uv": [
+      46.0,
+      33.0,
+      62.0,
+      35.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      1.0,
+      1.0,
+      13.0,
+      17.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      15.0,
+      1.0,
+      27.0,
+      17.0
+     ],
+     "texture": 0,
+     "cullface": "down"
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "95a8361d-1e13-5931-ab07-00c1e1709c34",
+   "name": "overcharge_coil__plinth_w",
+   "origin": [
+    1.0,
+    1.0,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0,
+    0,
+    2
+   ],
+   "to": [
+    2,
+    2,
+    14
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      1.0,
+      39.0,
+      13.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "west"
+    },
+    "up": {
+     "uv": [
+      59.0,
+      1.0,
+      61.0,
+      13.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      1.0,
+      19.0,
+      3.0,
+      31.0
+     ],
+     "texture": 0,
+     "cullface": "down"
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "7adbf061-be8c-548e-8b97-64f4ce063119",
+   "name": "overcharge_coil__plinth_e",
+   "origin": [
+    15.0,
+    1.0,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    14,
+    0,
+    2
+   ],
+   "to": [
+    16,
+    2,
+    14
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      1.0,
+      39.0,
+      13.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "east"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      59.0,
+      1.0,
+      61.0,
+      13.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      1.0,
+      19.0,
+      3.0,
+      31.0
+     ],
+     "texture": 0,
+     "cullface": "down"
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "05b7477b-e5fc-52c8-a14a-28a0c42a3f6f",
+   "name": "overcharge_coil__cap_nw",
+   "origin": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    2,
+    2,
+    2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      29.0,
+      39.0,
+      31.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "north"
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      29.0,
+      39.0,
+      31.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "west"
+    },
+    "up": {
+     "uv": [
+      33.0,
+      39.0,
+      35.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      37.0,
+      39.0,
+      39.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "down"
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "45438ae2-7482-55e6-8093-65bd90cc4b6a",
+   "name": "overcharge_coil__cap_ne",
+   "origin": [
+    15.0,
+    1.0,
+    1.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    14,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      29.0,
+      39.0,
+      31.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "north"
+    },
+    "east": {
+     "uv": [
+      29.0,
+      39.0,
+      31.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "east"
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      33.0,
+      39.0,
+      35.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      37.0,
+      39.0,
+      39.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "down"
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "104451e7-46fb-5db0-8239-ee544900d435",
+   "name": "overcharge_coil__cap_sw",
+   "origin": [
+    1.0,
+    1.0,
+    15.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0,
+    0,
+    14
+   ],
+   "to": [
+    2,
+    2,
+    16
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      29.0,
+      39.0,
+      31.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "south"
+    },
+    "west": {
+     "uv": [
+      29.0,
+      39.0,
+      31.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "west"
+    },
+    "up": {
+     "uv": [
+      33.0,
+      39.0,
+      35.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      37.0,
+      39.0,
+      39.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "down"
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "8b8cc72c-5141-5edf-ab40-0856bcea0234",
+   "name": "overcharge_coil__cap_se",
+   "origin": [
+    15.0,
+    1.0,
+    15.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    14,
+    0,
+    14
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      29.0,
+      39.0,
+      31.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "east"
+    },
+    "south": {
+     "uv": [
+      29.0,
+      39.0,
+      31.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "south"
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      33.0,
+      39.0,
+      35.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      37.0,
+      39.0,
+      39.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "down"
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "2374b005-1416-5cb1-b0a1-4930962e16a6",
+   "name": "overcharge_coil__deck",
+   "origin": [
+    8.0,
+    2.5,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    1.5,
+    2,
+    1.5
+   ],
+   "to": [
+    14.5,
+    3,
+    14.5
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      1.0,
+      43.0,
+      14.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      1.0,
+      43.0,
+      14.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      1.0,
+      43.0,
+      14.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      1.0,
+      43.0,
+      14.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      29.0,
+      1.0,
+      42.0,
+      14.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      44.0,
+      1.0,
+      57.0,
+      14.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "f7fd0619-2d1d-5db8-b603-c9e93bdbdd2c",
+   "name": "overcharge_coil__glass_a",
+   "origin": [
+    8.0,
+    8.25,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    3.8,
+    3,
+    6.260303038033001
+   ],
+   "to": [
+    12.2,
+    13.5,
+    9.739696961966999
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      5.0,
+      19.0,
+      9.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      5.0,
+      19.0,
+      9.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "be2a38a4-279a-53b4-9994-b82b3835418e",
+   "name": "overcharge_coil__glass_b1",
+   "origin": [
+    8.0,
+    8.25,
+    5.030151519016501
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    6.260303038033001,
+    3,
+    3.8
+   ],
+   "to": [
+    9.739696961966999,
+    13.5,
+    6.260303038033001
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      5.0,
+      19.0,
+      9.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "60478fb6-0dc5-505a-8510-41c3130c70c9",
+   "name": "overcharge_coil__glass_b2",
+   "origin": [
+    8.0,
+    8.25,
+    10.969848480983499
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    6.260303038033001,
+    3,
+    9.739696961966999
+   ],
+   "to": [
+    9.739696961966999,
+    13.5,
+    12.2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      5.0,
+      19.0,
+      9.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "a46dd051-6e67-58cd-969e-408bf445abe5",
+   "name": "overcharge_coil__glass_c",
+   "origin": [
+    8,
+    8.25,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    3.8,
+    3.03,
+    6.260303038033001
+   ],
+   "to": [
+    12.2,
+    13.47,
+    9.739696961966999
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      5.0,
+      19.0,
+      9.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      5.0,
+      19.0,
+      9.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      46.0,
+      19.0,
+      55.0,
+      23.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      1.0,
+      33.0,
+      10.0,
+      37.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "ca568ef5-c744-571f-88a1-605f8d8daca6",
+   "name": "overcharge_coil__glass_d",
+   "origin": [
+    8,
+    8.25,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    6.260303038033001,
+    3.06,
+    3.8
+   ],
+   "to": [
+    9.739696961966999,
+    13.44,
+    12.2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      5.0,
+      19.0,
+      9.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      5.0,
+      19.0,
+      9.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      14.0,
+      19.0,
+      18.0,
+      28.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      20.0,
+      19.0,
+      24.0,
+      28.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "81bd55c6-9cdc-5d2c-8923-f538d4fe5b92",
+   "name": "overcharge_coil__ring0_00",
+   "origin": [
+    8.0,
+    4.75,
+    1.9999999999999998
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    4.0,
+    0.7999999999999998
+   ],
+   "to": [
+    11.101631155049736,
+    5.5,
+    3.1999999999999997
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "20d29bd3-a5b1-5f29-9460-d5dd588ebec2",
+   "name": "overcharge_coil__ring0_01",
+   "origin": [
+    14.0,
+    4.75,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    12.8,
+    4.0,
+    4.898368844950264
+   ],
+   "to": [
+    15.2,
+    5.5,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "2692bc29-d051-50f3-a41c-ea9b07c1838b",
+   "name": "overcharge_coil__ring0_02",
+   "origin": [
+    8.0,
+    4.75,
+    14.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    4.0,
+    12.8
+   ],
+   "to": [
+    11.101631155049736,
+    5.5,
+    15.2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "76797b7e-cdf9-5a7f-a45e-3e7b7793cb0e",
+   "name": "overcharge_coil__ring0_03",
+   "origin": [
+    2.0,
+    4.75,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0.8000000000000007,
+    4.0,
+    4.898368844950264
+   ],
+   "to": [
+    3.1999999999999993,
+    5.5,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "cca0f248-37ca-5157-af00-e972ec1bce52",
+   "name": "overcharge_coil__ring0_450",
+   "origin": [
+    8,
+    4.75,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    4.03,
+    0.7999999999999998
+   ],
+   "to": [
+    11.101631155049736,
+    5.47,
+    3.1999999999999997
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "52b5a92e-01ec-5d66-98c5-53bb1ab0fa19",
+   "name": "overcharge_coil__ring0_451",
+   "origin": [
+    8,
+    4.75,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    12.8,
+    4.03,
+    4.898368844950264
+   ],
+   "to": [
+    15.2,
+    5.47,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "aafe37f8-d393-5684-ba5f-f02fd8821265",
+   "name": "overcharge_coil__ring0_452",
+   "origin": [
+    8,
+    4.75,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    4.03,
+    12.8
+   ],
+   "to": [
+    11.101631155049736,
+    5.47,
+    15.2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "089f494b-77c9-5b02-8942-0f4d5d01f1ec",
+   "name": "overcharge_coil__ring0_453",
+   "origin": [
+    8,
+    4.75,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0.8000000000000007,
+    4.03,
+    4.898368844950264
+   ],
+   "to": [
+    3.1999999999999993,
+    5.47,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "05eb037e-64c9-5ef2-97b2-9ffac2ff9a45",
+   "name": "overcharge_coil__strut0_0",
+   "origin": [
+    8.0,
+    4.75,
+    4.05
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    7.25,
+    4.25,
+    3.3
+   ],
+   "to": [
+    8.75,
+    5.25,
+    4.8
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "46bc0aaa-98e4-5049-b769-04e0124ebdc2",
+   "name": "overcharge_coil__strut0_1",
+   "origin": [
+    11.95,
+    4.75,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    11.2,
+    4.25,
+    7.25
+   ],
+   "to": [
+    12.7,
+    5.25,
+    8.75
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "f60fcfa6-bd81-59c5-999e-914a3c1e92ca",
+   "name": "overcharge_coil__strut0_2",
+   "origin": [
+    8.0,
+    4.75,
+    11.95
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    7.25,
+    4.25,
+    11.2
+   ],
+   "to": [
+    8.75,
+    5.25,
+    12.7
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "5c47d5d5-be37-5214-b1ef-862c61eba7d4",
+   "name": "overcharge_coil__strut0_3",
+   "origin": [
+    4.050000000000001,
+    4.75,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    3.3000000000000007,
+    4.25,
+    7.25
+   ],
+   "to": [
+    4.800000000000001,
+    5.25,
+    8.75
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "79a5467f-4808-53cb-838a-b8c86dbeea1f",
+   "name": "overcharge_coil__ring1_00",
+   "origin": [
+    8.0,
+    8.25,
+    1.9999999999999998
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    7.5,
+    0.7999999999999998
+   ],
+   "to": [
+    11.101631155049736,
+    9.0,
+    3.1999999999999997
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "608e73d0-3a2b-5c8a-93d0-5a05d736965c",
+   "name": "overcharge_coil__ring1_01",
+   "origin": [
+    14.0,
+    8.25,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    12.8,
+    7.5,
+    4.898368844950264
+   ],
+   "to": [
+    15.2,
+    9.0,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "0ca40545-0911-52ec-a4ba-f7686ba66b0d",
+   "name": "overcharge_coil__ring1_02",
+   "origin": [
+    8.0,
+    8.25,
+    14.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    7.5,
+    12.8
+   ],
+   "to": [
+    11.101631155049736,
+    9.0,
+    15.2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "e6fe27dd-bee1-528d-a692-e3691d4e30b0",
+   "name": "overcharge_coil__ring1_03",
+   "origin": [
+    2.0,
+    8.25,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0.8000000000000007,
+    7.5,
+    4.898368844950264
+   ],
+   "to": [
+    3.1999999999999993,
+    9.0,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "758d39d8-7437-58dd-9cc6-c6c2378191e9",
+   "name": "overcharge_coil__ring1_450",
+   "origin": [
+    8,
+    8.25,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    7.53,
+    0.7999999999999998
+   ],
+   "to": [
+    11.101631155049736,
+    8.97,
+    3.1999999999999997
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "4ce5eaf4-e7ae-5c23-918c-d608c43de754",
+   "name": "overcharge_coil__ring1_451",
+   "origin": [
+    8,
+    8.25,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    12.8,
+    7.53,
+    4.898368844950264
+   ],
+   "to": [
+    15.2,
+    8.97,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "4be58c7f-46fc-5d92-be8a-c13b10ca1c78",
+   "name": "overcharge_coil__ring1_452",
+   "origin": [
+    8,
+    8.25,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    7.53,
+    12.8
+   ],
+   "to": [
+    11.101631155049736,
+    8.97,
+    15.2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "6e4d87ed-3b06-56da-8704-8e655b25f298",
+   "name": "overcharge_coil__ring1_453",
+   "origin": [
+    8,
+    8.25,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0.8000000000000007,
+    7.53,
+    4.898368844950264
+   ],
+   "to": [
+    3.1999999999999993,
+    8.97,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "55abc277-b5f6-59f5-bde9-39bb24f2d449",
+   "name": "overcharge_coil__strut1_0",
+   "origin": [
+    8.0,
+    8.25,
+    4.05
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    7.25,
+    7.75,
+    3.3
+   ],
+   "to": [
+    8.75,
+    8.75,
+    4.8
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "2af04069-36f9-5116-9d85-83ecd9c33dd8",
+   "name": "overcharge_coil__strut1_1",
+   "origin": [
+    11.95,
+    8.25,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    11.2,
+    7.75,
+    7.25
+   ],
+   "to": [
+    12.7,
+    8.75,
+    8.75
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "1b149917-70dc-5c4a-8f3d-5ada322fbb17",
+   "name": "overcharge_coil__strut1_2",
+   "origin": [
+    8.0,
+    8.25,
+    11.95
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    7.25,
+    7.75,
+    11.2
+   ],
+   "to": [
+    8.75,
+    8.75,
+    12.7
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "be2060be-9bca-56c8-987e-9673d3bfb100",
+   "name": "overcharge_coil__strut1_3",
+   "origin": [
+    4.050000000000001,
+    8.25,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    3.3000000000000007,
+    7.75,
+    7.25
+   ],
+   "to": [
+    4.800000000000001,
+    8.75,
+    8.75
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "1e7009fe-e8ce-531f-b945-be9a94b1a1d5",
+   "name": "overcharge_coil__ring2_00",
+   "origin": [
+    8.0,
+    11.75,
+    1.9999999999999998
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    11.0,
+    0.7999999999999998
+   ],
+   "to": [
+    11.101631155049736,
+    12.5,
+    3.1999999999999997
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "2e5ba867-0c35-5c40-85a2-e5d6c2cc508e",
+   "name": "overcharge_coil__ring2_01",
+   "origin": [
+    14.0,
+    11.75,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    12.8,
+    11.0,
+    4.898368844950264
+   ],
+   "to": [
+    15.2,
+    12.5,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "e03cdc26-8544-5316-a190-2763ce76d269",
+   "name": "overcharge_coil__ring2_02",
+   "origin": [
+    8.0,
+    11.75,
+    14.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    11.0,
+    12.8
+   ],
+   "to": [
+    11.101631155049736,
+    12.5,
+    15.2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "e30b545a-d9b7-569d-bfbd-e1f61fbcbf0a",
+   "name": "overcharge_coil__ring2_03",
+   "origin": [
+    2.0,
+    11.75,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0.8000000000000007,
+    11.0,
+    4.898368844950264
+   ],
+   "to": [
+    3.1999999999999993,
+    12.5,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "b005f557-e0ea-54cb-ab8e-5016621fb8f4",
+   "name": "overcharge_coil__ring2_450",
+   "origin": [
+    8,
+    11.75,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    11.03,
+    0.7999999999999998
+   ],
+   "to": [
+    11.101631155049736,
+    12.47,
+    3.1999999999999997
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "8a694d3a-cdd0-53ee-83e0-c6ac38cbd81c",
+   "name": "overcharge_coil__ring2_451",
+   "origin": [
+    8,
+    11.75,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    12.8,
+    11.03,
+    4.898368844950264
+   ],
+   "to": [
+    15.2,
+    12.47,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "b9daea16-6e30-5c9b-8ba8-b83b8d5cd5e3",
+   "name": "overcharge_coil__ring2_452",
+   "origin": [
+    8,
+    11.75,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    4.898368844950264,
+    11.03,
+    12.8
+   ],
+   "to": [
+    11.101631155049736,
+    12.47,
+    15.2
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      12.0,
+      33.0,
+      19.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      21.0,
+      33.0,
+      28.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "f4c39eac-9a5c-5170-a847-beb8b0ff19a8",
+   "name": "overcharge_coil__ring2_453",
+   "origin": [
+    8,
+    11.75,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    0.8000000000000007,
+    11.03,
+    4.898368844950264
+   ],
+   "to": [
+    3.1999999999999993,
+    12.47,
+    11.101631155049736
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      15.0,
+      39.0,
+      22.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      26.0,
+      19.0,
+      29.0,
+      26.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      31.0,
+      19.0,
+      34.0,
+      26.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "552de705-f68b-50e7-9789-4765478bea93",
+   "name": "overcharge_coil__strut2_0",
+   "origin": [
+    8.0,
+    11.75,
+    4.05
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    7.25,
+    11.25,
+    3.3
+   ],
+   "to": [
+    8.75,
+    12.25,
+    4.8
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "423c9357-9b2c-5385-bd9c-1a9e1fa82df0",
+   "name": "overcharge_coil__strut2_1",
+   "origin": [
+    11.95,
+    11.75,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    11.2,
+    11.25,
+    7.25
+   ],
+   "to": [
+    12.7,
+    12.25,
+    8.75
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "cd15d774-2393-5da1-816c-b16670fe0907",
+   "name": "overcharge_coil__strut2_2",
+   "origin": [
+    8.0,
+    11.75,
+    11.95
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    7.25,
+    11.25,
+    11.2
+   ],
+   "to": [
+    8.75,
+    12.25,
+    12.7
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "e7999902-0d0a-579f-90df-c0f2eccd6538",
+   "name": "overcharge_coil__strut2_3",
+   "origin": [
+    4.050000000000001,
+    11.75,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    3.3000000000000007,
+    11.25,
+    7.25
+   ],
+   "to": [
+    4.800000000000001,
+    12.25,
+    8.75
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      21.0,
+      43.0,
+      23.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      41.0,
+      39.0,
+      43.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      45.0,
+      39.0,
+      47.0,
+      41.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "d2f1c9f7-19fd-5ac5-b75f-563250b85234",
+   "name": "overcharge_coil__tie_nw",
+   "origin": [
+    1.75,
+    8.25,
+    1.75
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    1.25,
+    3,
+    1.25
+   ],
+   "to": [
+    2.25,
+    13.5,
+    2.25
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      29.0,
+      43.0,
+      30.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      32.0,
+      43.0,
+      33.0,
+      44.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "e025a55f-9b96-5819-a08f-f386d2572718",
+   "name": "overcharge_coil__tie_ne",
+   "origin": [
+    14.25,
+    8.25,
+    1.75
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    13.75,
+    3,
+    1.25
+   ],
+   "to": [
+    14.75,
+    13.5,
+    2.25
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      29.0,
+      43.0,
+      30.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      32.0,
+      43.0,
+      33.0,
+      44.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "e55ad15b-bbf0-5c55-b9f6-cb7dac6a21a4",
+   "name": "overcharge_coil__tie_sw",
+   "origin": [
+    1.75,
+    8.25,
+    14.25
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    1.25,
+    3,
+    13.75
+   ],
+   "to": [
+    2.25,
+    13.5,
+    14.75
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      29.0,
+      43.0,
+      30.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      32.0,
+      43.0,
+      33.0,
+      44.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "014bed5c-946b-506b-84e6-7f6d5b0c54f9",
+   "name": "overcharge_coil__tie_se",
+   "origin": [
+    14.25,
+    8.25,
+    14.25
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    13.75,
+    3,
+    13.75
+   ],
+   "to": [
+    14.75,
+    13.5,
+    14.75
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      11.0,
+      19.0,
+      12.0,
+      30.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      29.0,
+      43.0,
+      30.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      32.0,
+      43.0,
+      33.0,
+      44.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "780e8775-d3f5-5516-aaa7-32adf4dd3ceb",
+   "name": "overcharge_coil__top",
+   "origin": [
+    8.0,
+    14.0,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    1.5,
+    13.5,
+    1.5
+   ],
+   "to": [
+    14.5,
+    14.5,
+    14.5
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      1.0,
+      43.0,
+      14.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      1.0,
+      43.0,
+      14.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      1.0,
+      43.0,
+      14.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      1.0,
+      43.0,
+      14.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      29.0,
+      1.0,
+      42.0,
+      14.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      44.0,
+      1.0,
+      57.0,
+      14.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "c2a2cce3-c90d-5dbf-bd6b-28cb57d66da8",
+   "name": "overcharge_coil__term_base_a",
+   "origin": [
+    8.0,
+    14.875,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    5.4,
+    14.5,
+    6.923044737829953
+   ],
+   "to": [
+    10.6,
+    15.25,
+    9.076955262170047
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      16.0,
+      43.0,
+      19.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      16.0,
+      43.0,
+      19.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      30.0,
+      33.0,
+      36.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "f093bfd0-a014-55d6-98e4-8dfb41415229",
+   "name": "overcharge_coil__term_base_b1",
+   "origin": [
+    8.0,
+    14.875,
+    6.1615223689149765
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    6.923044737829953,
+    14.5,
+    5.4
+   ],
+   "to": [
+    9.076955262170047,
+    15.25,
+    6.923044737829953
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      16.0,
+      43.0,
+      19.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      24.0,
+      39.0,
+      27.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "643c06b3-d285-5bd1-a69c-fb06fe20f39b",
+   "name": "overcharge_coil__term_base_b2",
+   "origin": [
+    8.0,
+    14.875,
+    9.838477631085023
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    6.923044737829953,
+    14.5,
+    9.076955262170047
+   ],
+   "to": [
+    9.076955262170047,
+    15.25,
+    10.6
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      16.0,
+      43.0,
+      19.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      24.0,
+      39.0,
+      27.0,
+      41.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "25810ded-db23-5586-b97d-c9d0ca5d1c1c",
+   "name": "overcharge_coil__term_base_c",
+   "origin": [
+    8,
+    14.875,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    5.4,
+    14.53,
+    6.923044737829953
+   ],
+   "to": [
+    10.6,
+    15.22,
+    9.076955262170047
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      16.0,
+      43.0,
+      19.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      16.0,
+      43.0,
+      19.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      30.0,
+      33.0,
+      36.0,
+      36.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      38.0,
+      33.0,
+      44.0,
+      36.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "8b397351-92d6-59b9-a3c5-972839ef7296",
+   "name": "overcharge_coil__term_base_d",
+   "origin": [
+    8,
+    14.875,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    6.923044737829953,
+    14.56,
+    5.4
+   ],
+   "to": [
+    9.076955262170047,
+    15.19,
+    10.6
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      16.0,
+      43.0,
+      19.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      16.0,
+      43.0,
+      19.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      36.0,
+      19.0,
+      39.0,
+      25.0
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      41.0,
+      19.0,
+      44.0,
+      25.0
+     ],
+     "texture": 0
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "d0fa8b6b-b9e2-5851-adf7-8874a14f58c9",
+   "name": "overcharge_coil__term",
+   "origin": [
+    8.0,
+    15.625,
+    8.0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 0,
+   "type": "cube",
+   "from": [
+    7,
+    15.25,
+    7
+   ],
+   "to": [
+    9,
+    16,
+    9
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      25.0,
+      43.0,
+      27.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      25.0,
+      43.0,
+      27.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      25.0,
+      43.0,
+      27.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      25.0,
+      43.0,
+      27.0,
+      44.0
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      49.0,
+      39.0,
+      51.0,
+      41.0
+     ],
+     "texture": 0,
+     "cullface": "up"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0
+  },
+  {
+   "uuid": "6115b4fa-56b7-5140-acd6-927ea5ecda25",
+   "name": "overcharge_coil_charge__0",
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 2,
+   "type": "cube",
+   "from": [
+    3.75,
+    3.06,
+    6.239592359914346
+   ],
+   "to": [
+    12.25,
+    13.44,
+    9.760407640085655
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      58,
+      14,
+      62,
+      25
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      58,
+      14,
+      62,
+      25
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0,
+   "light_emission": 15
+  },
+  {
+   "uuid": "805bbc47-8325-5d65-98da-9602786cd7a6",
+   "name": "overcharge_coil_charge__1",
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 2,
+   "type": "cube",
+   "from": [
+    6.239592359914346,
+    3.06,
+    3.75
+   ],
+   "to": [
+    9.760407640085655,
+    13.44,
+    12.25
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      58,
+      14,
+      62,
+      25
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      58,
+      14,
+      62,
+      25
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0,
+   "light_emission": 15
+  },
+  {
+   "uuid": "428c3c3a-4449-5ffe-8a32-054821e604a2",
+   "name": "overcharge_coil_charge__2",
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 2,
+   "type": "cube",
+   "from": [
+    3.75,
+    3.07,
+    6.239592359914346
+   ],
+   "to": [
+    12.25,
+    13.43,
+    9.760407640085655
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "east": {
+     "uv": [
+      58,
+      14,
+      62,
+      25
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "west": {
+     "uv": [
+      58,
+      14,
+      62,
+      25
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0,
+   "light_emission": 15
+  },
+  {
+   "uuid": "1f2710aa-dae3-5ae2-a5a1-24d395957b13",
+   "name": "overcharge_coil_charge__3",
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 2,
+   "type": "cube",
+   "from": [
+    6.239592359914346,
+    3.07,
+    3.75
+   ],
+   "to": [
+    9.760407640085655,
+    13.43,
+    12.25
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      58,
+      14,
+      62,
+      25
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "south": {
+     "uv": [
+      58,
+      14,
+      62,
+      25
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0,
+   "light_emission": 15
+  },
+  {
+   "uuid": "968c07bf-d1c4-524f-9ff2-5fefc5bd396b",
+   "name": "overcharge_coil_tip__0",
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "visibility": true,
+   "color": 2,
+   "type": "cube",
+   "from": [
+    6.96,
+    15.21,
+    6.96
+   ],
+   "to": [
+    9.04,
+    16.04,
+    9.04
+   ],
+   "box_uv": false,
+   "faces": {
+    "north": {
+     "uv": [
+      28,
+      15,
+      30,
+      16
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      28,
+      15,
+      30,
+      16
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      28,
+      15,
+      30,
+      16
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      28,
+      15,
+      30,
+      16
+     ],
+     "texture": 0
+    },
+    "up": {
+     "uv": [
+      31,
+      15,
+      33,
+      17
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "texture": null
+    }
+   },
+   "render_order": "default",
+   "rescale": false,
+   "locked": false,
+   "autouv": 0,
+   "light_emission": 15
+  }
+ ],
+ "groups": [
+  {
+   "uuid": "0afebfee-8c7b-5308-adb6-5e7a915fac83",
+   "name": "overcharge_coil",
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "export": true,
+   "isOpen": false,
+   "visibility": true
+  },
+  {
+   "uuid": "a25585c7-5315-5723-988a-6a78b74fd63e",
+   "name": "overcharge_coil_charge",
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "export": true,
+   "isOpen": false,
+   "visibility": true
+  },
+  {
+   "uuid": "6e267a48-1799-5b18-b5e1-368306dd3263",
+   "name": "overcharge_coil_tip",
+   "origin": [
+    8,
+    8,
+    8
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "color": 0,
+   "export": true,
+   "isOpen": false,
+   "visibility": true
+  }
+ ],
+ "outliner": [
+  {
+   "uuid": "0afebfee-8c7b-5308-adb6-5e7a915fac83",
+   "isOpen": false,
+   "children": [
+    "b80afb5a-1cd6-521f-86c8-870d0647e527",
+    "95a8361d-1e13-5931-ab07-00c1e1709c34",
+    "7adbf061-be8c-548e-8b97-64f4ce063119",
+    "05b7477b-e5fc-52c8-a14a-28a0c42a3f6f",
+    "45438ae2-7482-55e6-8093-65bd90cc4b6a",
+    "104451e7-46fb-5db0-8239-ee544900d435",
+    "8b8cc72c-5141-5edf-ab40-0856bcea0234",
+    "2374b005-1416-5cb1-b0a1-4930962e16a6",
+    "f7fd0619-2d1d-5db8-b603-c9e93bdbdd2c",
+    "be2a38a4-279a-53b4-9994-b82b3835418e",
+    "60478fb6-0dc5-505a-8510-41c3130c70c9",
+    "a46dd051-6e67-58cd-969e-408bf445abe5",
+    "ca568ef5-c744-571f-88a1-605f8d8daca6",
+    "81bd55c6-9cdc-5d2c-8923-f538d4fe5b92",
+    "20d29bd3-a5b1-5f29-9460-d5dd588ebec2",
+    "2692bc29-d051-50f3-a41c-ea9b07c1838b",
+    "76797b7e-cdf9-5a7f-a45e-3e7b7793cb0e",
+    "cca0f248-37ca-5157-af00-e972ec1bce52",
+    "52b5a92e-01ec-5d66-98c5-53bb1ab0fa19",
+    "aafe37f8-d393-5684-ba5f-f02fd8821265",
+    "089f494b-77c9-5b02-8942-0f4d5d01f1ec",
+    "05eb037e-64c9-5ef2-97b2-9ffac2ff9a45",
+    "46bc0aaa-98e4-5049-b769-04e0124ebdc2",
+    "f60fcfa6-bd81-59c5-999e-914a3c1e92ca",
+    "5c47d5d5-be37-5214-b1ef-862c61eba7d4",
+    "79a5467f-4808-53cb-838a-b8c86dbeea1f",
+    "608e73d0-3a2b-5c8a-93d0-5a05d736965c",
+    "0ca40545-0911-52ec-a4ba-f7686ba66b0d",
+    "e6fe27dd-bee1-528d-a692-e3691d4e30b0",
+    "758d39d8-7437-58dd-9cc6-c6c2378191e9",
+    "4ce5eaf4-e7ae-5c23-918c-d608c43de754",
+    "4be58c7f-46fc-5d92-be8a-c13b10ca1c78",
+    "6e4d87ed-3b06-56da-8704-8e655b25f298",
+    "55abc277-b5f6-59f5-bde9-39bb24f2d449",
+    "2af04069-36f9-5116-9d85-83ecd9c33dd8",
+    "1b149917-70dc-5c4a-8f3d-5ada322fbb17",
+    "be2060be-9bca-56c8-987e-9673d3bfb100",
+    "1e7009fe-e8ce-531f-b945-be9a94b1a1d5",
+    "2e5ba867-0c35-5c40-85a2-e5d6c2cc508e",
+    "e03cdc26-8544-5316-a190-2763ce76d269",
+    "e30b545a-d9b7-569d-bfbd-e1f61fbcbf0a",
+    "b005f557-e0ea-54cb-ab8e-5016621fb8f4",
+    "8a694d3a-cdd0-53ee-83e0-c6ac38cbd81c",
+    "b9daea16-6e30-5c9b-8ba8-b83b8d5cd5e3",
+    "f4c39eac-9a5c-5170-a847-beb8b0ff19a8",
+    "552de705-f68b-50e7-9789-4765478bea93",
+    "423c9357-9b2c-5385-bd9c-1a9e1fa82df0",
+    "cd15d774-2393-5da1-816c-b16670fe0907",
+    "e7999902-0d0a-579f-90df-c0f2eccd6538",
+    "d2f1c9f7-19fd-5ac5-b75f-563250b85234",
+    "e025a55f-9b96-5819-a08f-f386d2572718",
+    "e55ad15b-bbf0-5c55-b9f6-cb7dac6a21a4",
+    "014bed5c-946b-506b-84e6-7f6d5b0c54f9",
+    "780e8775-d3f5-5516-aaa7-32adf4dd3ceb",
+    "c2a2cce3-c90d-5dbf-bd6b-28cb57d66da8",
+    "f093bfd0-a014-55d6-98e4-8dfb41415229",
+    "643c06b3-d285-5bd1-a69c-fb06fe20f39b",
+    "25810ded-db23-5586-b97d-c9d0ca5d1c1c",
+    "8b397351-92d6-59b9-a3c5-972839ef7296",
+    "d0fa8b6b-b9e2-5851-adf7-8874a14f58c9"
+   ]
+  },
+  {
+   "uuid": "a25585c7-5315-5723-988a-6a78b74fd63e",
+   "isOpen": false,
+   "children": [
+    "6115b4fa-56b7-5140-acd6-927ea5ecda25",
+    "805bbc47-8325-5d65-98da-9602786cd7a6",
+    "428c3c3a-4449-5ffe-8a32-054821e604a2",
+    "1f2710aa-dae3-5ae2-a5a1-24d395957b13"
+   ]
+  },
+  {
+   "uuid": "6e267a48-1799-5b18-b5e1-368306dd3263",
+   "isOpen": false,
+   "children": [
+    "968c07bf-d1c4-524f-9ff2-5fefc5bd396b"
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "uuid": "865914f9-cf65-5811-b7cb-4119c6c797b7",
+   "name": "create_bulwark:block/machine/overcharge_coil",
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAD20lEQVR4nO2ZzWsUMRTAM0su3epiaesuba0UbLEIRbRQsQf3oEIXPQiiB/8A7/agoJf2UL/Qs6AevXjxIH4r9OBXQT0UZIVVrLUVq7tUat31IIxkupnNZDMzSTaTbrv5wTLJTF5e8vLy5mXWyhw5boMyvxYXQRjLv5eca1f3VqBDTpXsho0J5/pz4btzzWWnLXSNgQYHYktiSwWBrFgqFp0ySw4/a0+mqmRpuU0tLaE6kT7UDq8aSzZIJymLPYAGsgbZFI8zG7MGjGRwe3ylB8fqb272C5c+PAGS3IesKxekkyVLEyMrZIc64NHn95xnnDxtIOtm2MrQSmj3wqvBa0wRfap0VhmgVB4EuZ944gKrHT0hsm8V+mR1BhqgPZkSGgALelXIQdEDUqEvTCdZDzXAMjEYv4GFdUbLBbmjCn2iOrljAG1dcn/RgyJXIMwtw2DpI/uJQifkGQhvp3S2JTtxkUnI6gw0wLKkK/O0r1WfKp1VeUCJM2qKgFbHLwNDeT2PTlabIFlSJ0//EBfIVFI2OtOuzOoH38MuK2J4HlnRhYR056zOdGaHUXHg2h0wum1lHlc+FsHY9manHPgWkN3LQYZ7PvUKD8Ba+mfb2SIAQwnLOZpGSaYj7h77Mx1xMFYuQ3rQvPDIsZ4lYGWyaPL3v6mPPSyQnv6yB5A6IVhFdKw85nVuDmQ7+twyxtqbPmiTgaXYu4fZwYmdla8xt+49EVI+9/CQW55/s3KU7Rzsr7rHy9C5T9xt599OOkaeWrLt/vKOJLcdZAn9effUU2/etb+6zcKst02yO/C+amg9LEjdwlsgMzoBpl9MrlR2DANghyv04+/MjHMt5Evgx0LJKbcy7m1ONgHdWyDmJ+BOPmLw5KNmfF8fQFsA/VAZEwMNAun2dfMWwG4v4wWiscVvC0CgEVXujiO7zBbA5Uc6DVDIl3zv6YoBfjkHDBIaGE5rC4aIrpGb2hKjUAMMKJz8akysZgNMh0zeLwhFlfhEBdQVhNaUAZpR6ouyvwbAog9D+G/jRsHq3J12PxSInOpwfk+/1shTnl+bWjl28auSfl5OPragzMlqPQFlT3U0rFMe/QxT66mP52/vSAxQ4MjedGd4tQLBGkRloIYi+7ueM7qaX4OiPLtc+ajgh0zUb23zxoej5wvU8zZPvefUBU8dfW4X0RcD64Dcg7vOTwYoG1Gz770rwUIm2od5TSGf99R7QAMGQZrekcNAewxA3D69BdCcvO79p2dw4oan/vnqGbecSlX+kL00fnZVAmys3vdo1MB6d1GDwWAwGAwGg8FgMBgMBoPBAFTyH/ijRk9JUtPyAAAAAElFTkSuQmCC",
+   "width": 64,
+   "height": 64,
+   "uv_width": 64,
+   "uv_height": 64,
+   "group": "",
+   "pbr_channel": "color",
+   "wrap_mode": "limited",
+   "relative_path": "",
+   "folder": "",
+   "namespace": "",
+   "id": "0",
+   "scope": 0,
+   "particle": false,
+   "use_as_default": false,
+   "layers_enabled": false,
+   "sync_to_project": "",
+   "file_format": "png",
+   "render_mode": "default",
+   "render_sides": "auto",
+   "fps": 7,
+   "force_translucent": false,
+   "frame_time": 1,
+   "frame_order_type": "loop",
+   "frame_order": "",
+   "frame_interpolate": false,
+   "visible": true,
+   "internal": true,
+   "saved": true
+  }
+ ]
+}

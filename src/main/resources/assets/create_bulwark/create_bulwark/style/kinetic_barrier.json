@@ -1,0 +1,10 @@
+{
+  "$schema": "../../../../../../../docs/schema/style.schema.json",
+  "schema": 1,
+  "name": "style.create_bulwark.kinetic_barrier",
+  "pattern": "create_bulwark:kinetic_barrier",
+  "animation": "create_bulwark:kinetic_barrier",
+  "reactions": "create_bulwark:kinetic_barrier",
+  "card_color": "#2F7CFF",
+  "exposure": 1.0
+}

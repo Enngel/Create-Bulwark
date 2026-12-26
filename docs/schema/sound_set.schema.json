@@ -1,0 +1,132 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Create: Bulwark sound_set",
+  "type": "object",
+  "required": [
+    "sounds"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "_comment": {
+      "type": "string"
+    },
+    "replace": {
+      "type": "boolean",
+      "description": "Ignore what lower resource packs said for this set"
+    },
+    "sounds": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Key -> sound event. Missing keys use create_bulwark:default, then create_bulwark:field.<key>",
+      "properties": {
+        "impact_light": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "impact_kinetic": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "impact_piercing": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "impact_thermal": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "impact_energy": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "impact_shrapnel": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "impact_explosive": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "impact_heavy": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "boom_far": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "crackle_near": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "overflow": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "layer_lost": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "reflect": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "leak": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "recharge_start": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "recharge_full": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "overheat": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "critical": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "type_change": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "online": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        },
+        "rain": {
+          "type": "string",
+          "pattern": "^[a-z0-9_.-]+:[a-z0-9_./-]+$",
+          "description": "Sound event id, e.g. create_bulwark:field.impact_light (minecraft:intentionally_empty = silence)"
+        }
+      }
+    }
+  }
+}

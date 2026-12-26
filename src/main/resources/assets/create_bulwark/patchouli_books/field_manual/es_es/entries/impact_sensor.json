@@ -1,0 +1,25 @@
+{
+  "name": "Sensor de impactos del campo",
+  "icon": "create_bulwark:field_impact_sensor",
+  "category": "create_bulwark:control",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_impact_sensor",
+      "text": "El $(item)sensor de impactos$() se une al bus de campo y da una $(thing)señal de redstone$() cuando su campo recibe un impacto: alarmas, puertas blindadas, luces. Los comparadores también lo leen. Es además lo que vigila el protocolo $(thing)Automático$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mano vacía: cambia el modo.$(br2)$(thing)Pulso$(): una señal corta por impacto, 15 si quita una décima parte del campo o más.$(br)$(thing)Alarma$(): sigue 5 s tras el último impacto, con la fuerza del mayor.$(br)$(thing)Direccional$(): cada cara responde por el lado del campo al que apunta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)dial$() de sus lados elige qué escucha: cualquier impacto, disparos, explosiones, embestidas, armas de energía, calor, o solo un campo que se rompe o cae. El número es la fuerza mínima que cuenta, de 1 a 15.$(br2)Una $(item)llave$() en una cara hace que escuche solo ese lado del campo. Otra vez la misma cara: todos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con fuego rápido la señal sube en el acto si llega un impacto mayor y, si no, cambia como mucho dos veces por segundo, así no satura tu redstone.$(br2)Las gafas muestran el último impacto, de dónde vino y cuántos hubo en el último minuto. Un enlace de pantalla en él muestra el último que oyó."
+    }
+  ]
+}

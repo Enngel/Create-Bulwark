@@ -1,0 +1,13 @@
+{
+  "name": "Flywheel Capacitor",
+  "icon": "create_bulwark:flywheel_capacitor",
+  "category": "create_bulwark:modules",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:flywheel_capacitor",
+      "text": "Stores 20,000 Pulse (FC) per capacitor for bursts and when the shafts stop. Capacity is 2,000 FC in the core plus 20,000 FC per capacitor."
+    }
+  ]
+}

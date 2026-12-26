@@ -1,0 +1,225 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+cmd fill -17 -61 -23 17 -61 23 minecraft:sand
+cmd fill -17 -60 -23 17 -46 23 minecraft:glass hollow
+cmd fill -16 -46 -22 16 -46 22 minecraft:air
+cmd fill -16 -60 -22 16 -60 22 minecraft:sand
+cmd fill 0 -54 -11 0 -54 -11 minecraft:waxed_cut_copper
+cmd fill -1 -53 -11 1 -53 -11 minecraft:waxed_cut_copper
+cmd fill 0 -52 -11 0 -52 -11 minecraft:waxed_cut_copper
+cmd fill -1 -54 -10 1 -54 -10 minecraft:waxed_cut_copper
+cmd fill -2 -53 -10 2 -53 -10 minecraft:waxed_cut_copper
+cmd fill -1 -52 -10 1 -52 -10 minecraft:waxed_cut_copper
+cmd fill -1 -55 -9 1 -55 -9 minecraft:waxed_exposed_cut_copper
+cmd fill -2 -54 -9 2 -54 -9 minecraft:waxed_cut_copper
+cmd fill -2 -53 -9 2 -53 -9 minecraft:waxed_cut_copper
+cmd fill -2 -52 -9 2 -52 -9 minecraft:waxed_cut_copper
+cmd fill -1 -51 -9 1 -51 -9 minecraft:waxed_cut_copper
+cmd fill -1 -55 -8 1 -55 -8 minecraft:waxed_exposed_cut_copper
+cmd fill -2 -54 -8 2 -54 -8 minecraft:waxed_cut_copper
+cmd fill -2 -53 -8 2 -53 -8 minecraft:waxed_cut_copper
+cmd fill -2 -52 -8 2 -52 -8 minecraft:waxed_cut_copper
+cmd fill -1 -51 -8 1 -51 -8 minecraft:waxed_cut_copper
+cmd fill -1 -54 -8 1 -52 -8 minecraft:air
+cmd fill -2 -53 -8 2 -53 -8 minecraft:air
+cmd fill -2 -55 -7 2 -55 -7 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 -7 3 -54 -7 minecraft:waxed_cut_copper
+cmd fill -3 -53 -7 3 -53 -7 minecraft:waxed_cut_copper
+cmd fill -3 -52 -7 3 -52 -7 minecraft:waxed_cut_copper
+cmd fill -2 -51 -7 2 -51 -7 minecraft:waxed_cut_copper
+cmd fill -1 -54 -7 1 -52 -7 minecraft:air
+cmd fill -2 -53 -7 2 -53 -7 minecraft:air
+cmd fill -2 -55 -6 2 -55 -6 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 -6 3 -54 -6 minecraft:waxed_cut_copper
+cmd fill -3 -53 -6 3 -53 -6 minecraft:waxed_cut_copper
+cmd fill -3 -52 -6 3 -52 -6 minecraft:waxed_cut_copper
+cmd fill -2 -51 -6 2 -51 -6 minecraft:waxed_cut_copper
+cmd fill -1 -54 -6 1 -52 -6 minecraft:air
+cmd fill -2 -53 -6 2 -53 -6 minecraft:air
+cmd fill -1 -56 -5 1 -56 -5 minecraft:waxed_exposed_cut_copper
+cmd fill -2 -55 -5 2 -55 -5 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 -5 3 -54 -5 minecraft:waxed_cut_copper
+cmd fill -3 -53 -5 3 -53 -5 minecraft:waxed_cut_copper
+cmd fill -3 -52 -5 3 -52 -5 minecraft:waxed_cut_copper
+cmd fill -2 -51 -5 2 -51 -5 minecraft:waxed_cut_copper
+cmd fill -1 -50 -5 1 -50 -5 minecraft:waxed_cut_copper
+cmd fill -1 -54 -5 1 -52 -5 minecraft:air
+cmd fill -2 -53 -5 2 -53 -5 minecraft:air
+cmd fill -1 -56 -4 1 -56 -4 minecraft:waxed_exposed_cut_copper
+cmd fill -2 -55 -4 2 -55 -4 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 -4 3 -54 -4 minecraft:waxed_cut_copper
+cmd fill -3 -53 -4 3 -53 -4 minecraft:waxed_cut_copper
+cmd fill -3 -52 -4 3 -52 -4 minecraft:waxed_cut_copper
+cmd fill -2 -51 -4 2 -51 -4 minecraft:waxed_cut_copper
+cmd fill -1 -50 -4 1 -50 -4 minecraft:waxed_cut_copper
+cmd fill -1 -54 -4 1 -52 -4 minecraft:air
+cmd fill -2 -53 -4 2 -53 -4 minecraft:air
+cmd fill -1 -56 -3 1 -56 -3 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -55 -3 3 -55 -3 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 -3 3 -54 -3 minecraft:waxed_cut_copper
+cmd fill -3 -53 -3 3 -53 -3 minecraft:waxed_cut_copper
+cmd fill -3 -52 -3 3 -52 -3 minecraft:waxed_cut_copper
+cmd fill -3 -51 -3 3 -51 -3 minecraft:waxed_cut_copper
+cmd fill -1 -50 -3 1 -50 -3 minecraft:waxed_cut_copper
+cmd fill -1 -54 -3 1 -52 -3 minecraft:air
+cmd fill -2 -53 -3 2 -53 -3 minecraft:air
+cmd fill -1 -56 -2 1 -56 -2 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -55 -2 3 -55 -2 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 -2 3 -54 -2 minecraft:waxed_cut_copper
+cmd fill -3 -53 -2 3 -53 -2 minecraft:waxed_cut_copper
+cmd fill -3 -52 -2 3 -52 -2 minecraft:waxed_cut_copper
+cmd fill -3 -51 -2 3 -51 -2 minecraft:waxed_cut_copper
+cmd fill -1 -50 -2 1 -50 -2 minecraft:waxed_cut_copper
+cmd fill -1 -54 -2 1 -52 -2 minecraft:air
+cmd fill -2 -53 -2 2 -53 -2 minecraft:air
+cmd fill -2 -56 -1 2 -56 -1 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -55 -1 3 -55 -1 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 -1 3 -54 -1 minecraft:waxed_cut_copper
+cmd fill -3 -53 -1 3 -53 -1 minecraft:waxed_cut_copper
+cmd fill -3 -52 -1 3 -52 -1 minecraft:waxed_cut_copper
+cmd fill -3 -51 -1 3 -51 -1 minecraft:waxed_cut_copper
+cmd fill -2 -50 -1 2 -50 -1 minecraft:waxed_cut_copper
+cmd fill -1 -54 -1 1 -52 -1 minecraft:air
+cmd fill -2 -53 -1 2 -53 -1 minecraft:air
+cmd fill -2 -56 0 2 -56 0 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -55 0 3 -55 0 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 0 3 -54 0 minecraft:waxed_cut_copper
+cmd fill -3 -53 0 3 -53 0 minecraft:waxed_cut_copper
+cmd fill -3 -52 0 3 -52 0 minecraft:waxed_cut_copper
+cmd fill -3 -51 0 3 -51 0 minecraft:waxed_cut_copper
+cmd fill -2 -50 0 2 -50 0 minecraft:waxed_cut_copper
+cmd fill -1 -54 0 1 -52 0 minecraft:air
+cmd fill -2 -53 0 2 -53 0 minecraft:air
+cmd fill -2 -56 1 2 -56 1 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -55 1 3 -55 1 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 1 3 -54 1 minecraft:waxed_cut_copper
+cmd fill -3 -53 1 3 -53 1 minecraft:waxed_cut_copper
+cmd fill -3 -52 1 3 -52 1 minecraft:waxed_cut_copper
+cmd fill -3 -51 1 3 -51 1 minecraft:waxed_cut_copper
+cmd fill -2 -50 1 2 -50 1 minecraft:waxed_cut_copper
+cmd fill -1 -54 1 1 -52 1 minecraft:air
+cmd fill -2 -53 1 2 -53 1 minecraft:air
+cmd fill -1 -56 2 1 -56 2 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -55 2 3 -55 2 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 2 3 -54 2 minecraft:waxed_cut_copper
+cmd fill -3 -53 2 3 -53 2 minecraft:waxed_cut_copper
+cmd fill -3 -52 2 3 -52 2 minecraft:waxed_cut_copper
+cmd fill -3 -51 2 3 -51 2 minecraft:waxed_cut_copper
+cmd fill -1 -50 2 1 -50 2 minecraft:waxed_cut_copper
+cmd fill -1 -54 2 1 -52 2 minecraft:air
+cmd fill -2 -53 2 2 -53 2 minecraft:air
+cmd fill -1 -56 3 1 -56 3 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -55 3 3 -55 3 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 3 3 -54 3 minecraft:waxed_cut_copper
+cmd fill -3 -53 3 3 -53 3 minecraft:waxed_cut_copper
+cmd fill -3 -52 3 3 -52 3 minecraft:waxed_cut_copper
+cmd fill -3 -51 3 3 -51 3 minecraft:waxed_cut_copper
+cmd fill -1 -50 3 1 -50 3 minecraft:waxed_cut_copper
+cmd fill -1 -54 3 1 -52 3 minecraft:air
+cmd fill -2 -53 3 2 -53 3 minecraft:air
+cmd fill -1 -56 4 1 -56 4 minecraft:waxed_exposed_cut_copper
+cmd fill -2 -55 4 2 -55 4 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 4 3 -54 4 minecraft:waxed_cut_copper
+cmd fill -3 -53 4 3 -53 4 minecraft:waxed_cut_copper
+cmd fill -3 -52 4 3 -52 4 minecraft:waxed_cut_copper
+cmd fill -2 -51 4 2 -51 4 minecraft:waxed_cut_copper
+cmd fill -1 -50 4 1 -50 4 minecraft:waxed_cut_copper
+cmd fill -1 -54 4 1 -52 4 minecraft:air
+cmd fill -2 -53 4 2 -53 4 minecraft:air
+cmd fill -1 -56 5 1 -56 5 minecraft:waxed_exposed_cut_copper
+cmd fill -2 -55 5 2 -55 5 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 5 3 -54 5 minecraft:waxed_cut_copper
+cmd fill -3 -53 5 3 -53 5 minecraft:waxed_cut_copper
+cmd fill -3 -52 5 3 -52 5 minecraft:waxed_cut_copper
+cmd fill -2 -51 5 2 -51 5 minecraft:waxed_cut_copper
+cmd fill -1 -50 5 1 -50 5 minecraft:waxed_cut_copper
+cmd fill -1 -54 5 1 -52 5 minecraft:air
+cmd fill -2 -53 5 2 -53 5 minecraft:air
+cmd fill -2 -55 6 2 -55 6 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 6 3 -54 6 minecraft:waxed_cut_copper
+cmd fill -3 -53 6 3 -53 6 minecraft:waxed_cut_copper
+cmd fill -3 -52 6 3 -52 6 minecraft:waxed_cut_copper
+cmd fill -2 -51 6 2 -51 6 minecraft:waxed_cut_copper
+cmd fill -1 -54 6 1 -52 6 minecraft:air
+cmd fill -2 -53 6 2 -53 6 minecraft:air
+cmd fill -2 -55 7 2 -55 7 minecraft:waxed_exposed_cut_copper
+cmd fill -3 -54 7 3 -54 7 minecraft:waxed_cut_copper
+cmd fill -3 -53 7 3 -53 7 minecraft:waxed_cut_copper
+cmd fill -3 -52 7 3 -52 7 minecraft:waxed_cut_copper
+cmd fill -2 -51 7 2 -51 7 minecraft:waxed_cut_copper
+cmd fill -1 -54 7 1 -52 7 minecraft:air
+cmd fill -2 -53 7 2 -53 7 minecraft:air
+cmd fill -1 -55 8 1 -55 8 minecraft:waxed_exposed_cut_copper
+cmd fill -2 -54 8 2 -54 8 minecraft:waxed_cut_copper
+cmd fill -2 -53 8 2 -53 8 minecraft:waxed_cut_copper
+cmd fill -2 -52 8 2 -52 8 minecraft:waxed_cut_copper
+cmd fill -1 -51 8 1 -51 8 minecraft:waxed_cut_copper
+cmd fill -1 -54 8 1 -52 8 minecraft:air
+cmd fill -2 -53 8 2 -53 8 minecraft:air
+cmd fill -1 -55 9 1 -55 9 minecraft:waxed_exposed_cut_copper
+cmd fill -2 -54 9 2 -54 9 minecraft:waxed_cut_copper
+cmd fill -2 -53 9 2 -53 9 minecraft:waxed_cut_copper
+cmd fill -2 -52 9 2 -52 9 minecraft:waxed_cut_copper
+cmd fill -1 -51 9 1 -51 9 minecraft:waxed_cut_copper
+cmd fill -1 -54 10 1 -54 10 minecraft:waxed_cut_copper
+cmd fill -2 -53 10 2 -53 10 minecraft:waxed_cut_copper
+cmd fill -1 -52 10 1 -52 10 minecraft:waxed_cut_copper
+cmd fill 0 -54 11 0 -54 11 minecraft:waxed_cut_copper
+cmd fill -1 -53 11 1 -53 11 minecraft:waxed_cut_copper
+cmd fill 0 -52 11 0 -52 11 minecraft:waxed_cut_copper
+cmd fill -1 -55 -7 1 -55 7 minecraft:spruce_planks
+cmd fill -1 -53 -10 1 -52 -9 minecraft:glass
+cmd fill 0 -53 12 0 -53 12 create:shaft[axis=z]
+cmd setblock 0 -53 13 create:mechanical_crafter
+cmd setblock 0 -53 13 create:encased_fan[facing=south]
+cmd fill -1 -50 -2 1 -48 2 minecraft:waxed_cut_copper hollow
+cmd fill 0 -47 0 0 -45 0 create:brass_bars
+cmd setblock 3 -53 4 minecraft:glass
+cmd setblock 3 -53 0 minecraft:glass
+cmd setblock 3 -53 -4 minecraft:glass
+cmd setblock -3 -53 4 minecraft:glass
+cmd setblock -3 -53 0 minecraft:glass
+cmd setblock -3 -53 -4 minecraft:glass
+cmd setblock 0 -54 6 minecraft:lantern
+cmd setblock 0 -54 -6 minecraft:lantern
+cmd setblock 0 -54 3 create_bulwark:hull_shield_generator[facing=south]
+cmd setblock 0 -55 3 minecraft:redstone_block
+cmd setblock 1 -54 3 create_bulwark:field_bus
+cmd setblock 1 -54 2 create_bulwark:shape_lens
+cmd setblock -1 -54 3 create_bulwark:field_bus
+cmd setblock -1 -54 2 create_bulwark:emergency_rack[facing=north]
+cmd setblock 0 -53 3 create_bulwark:creative_field_cell
+fuel 0 -54 3 minecraft:coal_block 64
+wait 20
+cam 15 -51 -20 0 -53 0
+cmd sable assemble area -4 -56 -12 4 -45 13
+wait 10
+cmd fill -16 -59 -22 16 -47 22 minecraft:water keep
+wait 240
+cmd bulwark setintegrity 100
+cam 34 -48 -34 0 -53 0
+wait 60
+snap e_tank
+cam 12 -51 -14 0 -53 0
+wait 40
+snap e_near
+cam 0.5 -55.6 -4 0 -56.6 4
+wait 40
+snap e_inside
+cam 13 -51 -14 0 -53 0
+wait 20
+cmd summon minecraft:tnt -6 -53 -5 {fuse:1}
+cmd summon minecraft:tnt 7 -53 -6 {fuse:1}
+wait 4
+snap e_hit
+wait 30
+cmd sable physics translation @e add 0 0 -4 global
+wait 14
+snap e_moving
+cmd sable info @e

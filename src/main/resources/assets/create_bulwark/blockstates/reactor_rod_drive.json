@@ -1,0 +1,87 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "create_bulwark:block/reactor_rod_drive"
+      }
+    },
+    {
+      "when": {
+        "formed": "false"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_rod_yoke"
+      }
+    },
+    {
+      "when": {
+        "formed": "false"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_vent"
+      }
+    },
+    {
+      "when": {
+        "formed": "false"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_vent",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "formed": "false"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_vent",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "formed": "false"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_vent",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "formed": "true"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_head_pipe"
+      }
+    },
+    {
+      "when": {
+        "formed": "true"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_head_pipe",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "formed": "true"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_head_pipe",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "formed": "true"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_head_pipe",
+        "y": 270
+      }
+    }
+  ]
+}

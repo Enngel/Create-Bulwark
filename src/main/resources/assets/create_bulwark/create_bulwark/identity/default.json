@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "description": "Any shield type without its own identity: finished edges and ground contact, reveal from the ground up.",
+  "reveal": {
+    "coord": "height",
+    "duration": 20
+  },
+  "layers": [],
+  "edge": {
+    "color": "style",
+    "opacity": 0.85,
+    "ground": 0.9,
+    "emissive": 1.0
+  },
+  "reactions": [
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "height",
+          "duration": 26,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "height",
+          "duration": 12,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

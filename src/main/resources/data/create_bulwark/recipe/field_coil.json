@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "PIP",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/copper"
+    },
+    "I": {
+      "item": "create_bulwark:resonant_brass_ingot"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:field_coil",
+    "count": 2
+  }
+}

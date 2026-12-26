@@ -1,0 +1,17 @@
+{
+  "name": "Modulador de frecuencia",
+  "icon": "create_bulwark:frequency_modulator",
+  "category": "create_bulwark:modules",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:frequency_modulator",
+      "text": "Haz clic derecho en su mitad de arriba con un objeto y en la de abajo con otro: ese par es la $(thing)frecuencia$() del campo. Los disparos hechos desde dentro de otro campo con la misma frecuencia pasan sin hacer daño si este campo acepta a su dueño y, cuando se conoce, a quien dispara: tú, tus aliados y la gente en la que confía este campo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los cristales conocidos tienen un uso sin consumirse: una $(item)Esquirla de amatista$() sube un 10 % la integridad máxima, y el Cuarzo rosa sube un 10 % la regeneración. Quedan en el modulador y mantienen su frecuencia."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/ward_plate.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/ward_plate",
+    "particle": "create_bulwark:block/machine/ward_plate"
+  },
+  "elements": [
+    {
+      "name": "chevron_e_glow",
+      "from": [
+        11.7,
+        2.3,
+        13
+      ],
+      "to": [
+        13.7,
+        12.4,
+        14.5
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4.75,
+            0.25,
+            5.25,
+            3
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            4.75,
+            0.25,
+            5.25,
+            3
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4.75,
+            0.25,
+            5.25,
+            3
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            9.5,
+            14,
+            10
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            14.5,
+            9.5,
+            15,
+            10
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "chevron_w_glow",
+      "from": [
+        2.3,
+        4.3,
+        13
+      ],
+      "to": [
+        4.3,
+        12.4,
+        14.5
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.75,
+            0.25,
+            7.25,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            6.75,
+            0.25,
+            7.25,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            6.75,
+            0.25,
+            7.25,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            9.5,
+            14,
+            10
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            14.5,
+            9.5,
+            15,
+            10
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

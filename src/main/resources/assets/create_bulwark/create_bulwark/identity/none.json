@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "description": "A field without a Bulwark shield type (the base mod's dome): only the finished ground contact and a reveal from the emitter.",
+  "reveal": {
+    "coord": "height",
+    "duration": 22
+  },
+  "layers": [],
+  "edge": {
+    "color": "style",
+    "opacity": 0.7,
+    "ground": 0.8,
+    "emissive": 1.0
+  },
+  "reactions": [
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "height",
+          "duration": 26,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "height",
+          "duration": 12,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

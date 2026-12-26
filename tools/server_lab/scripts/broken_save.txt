@@ -1,0 +1,22 @@
+include field.txt
+data merge block 8 -60 8 {create_bulwark:{Integrity:1e400d,Fc:-1e400d,Temp:1e400d,Lockout:2147483647,ColdStart:-2147483648,Transit:-1,Resonance:1e300d,Power:-1e400d,FeStored:1e400d,Overcharge:1e400d,PerkOwed:1e400d,PerkDawnAt:9223372036854775807L,ClassRadius:1e400d,SectorFill:[I;-5,2147483647],SectorDown:-1,Gates:-1,Collapses:[L;1L,-1L,9223372036854775807L],TotalCollapses:-7,MultiCore:"x",Tuning:"",Brownout:"?",Field:{Schema:-9,Type:"no such: type",Size:1e400d,Style:"§k",Opacity:1e40f,Offset:[I;999999,-999999,1],Sectors:77b,Flags:-1}}}
+wait 2
+expect integrity=[0-9.]+/[0-9.]+ fc=[0-9]+/[0-9]+ .*fe=[0-9]+/[0-9]+ <- execute positioned 8 -60 8 run bulwark inspect
+restart
+data merge block 8 -60 8 {create_bulwark:{FeStored:1.0e9d,Lockout:0,Transit:0,Gates:0,Power:1.0d,ClassRadius:8.0d,Field:{Schema:2,Offset:[I;0,0,0],Size:1.0d}}}
+wait 8
+expect state=(ONLINE|STRAINED|CRITICAL) integrity=[1-9] <- execute positioned 8 -60 8 run bulwark inspect
+data merge block 8 -60 8 {create_bulwark:{Integrity:"many",SectorFill:"none",Field:"none",Collapses:3,Lockout:{a:1}}}
+data merge block 7 -60 8 {ShieldType:"create_bulwark:bubble",Card:{id:"no:such_item",count:1},PerkCard:{id:"minecraft:dirt",count:64}}
+data merge block 9 -60 9 {Core:[I;1,2]}
+wait 3
+expect integrity=[0-9.]+/[0-9.]+ <- execute positioned 8 -60 8 run bulwark inspect
+setblock 10 -60 8 create_bulwark:emergency_rack
+data merge block 10 -60 8 {Cell0:1e400d,Cell1:-1e400d,Cell2:"full",ScrollValue:99,FeedSlot:77,Core:-1L}
+setblock 10 -59 8 create_bulwark:field_link
+data merge block 10 -59 8 {ScrollValue:-3}
+wait 3
+expect Cell0: [0-9.]+(E[0-9]+)?d <- data get block 10 -60 8
+restart
+wait 3
+expect 1 core <- bulwark list

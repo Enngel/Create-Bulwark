@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "order": 12,
+  "coverage": "full",
+  "shape": {
+    "ground": "dome",
+    "ship": "sphere"
+  },
+  "modifiers": {
+    "integrity": 0.75,
+    "sustain": 0.7,
+    "heat": 0.6
+  },
+  "resist": {
+    "create_bulwark:explosive": 0.8
+  },
+  "style": "create_bulwark:kinetic_barrier",
+  "porous": {
+    "max_damage": 12
+  },
+  "enabled": false,
+  "fallback": "create_bulwark:dome"
+}

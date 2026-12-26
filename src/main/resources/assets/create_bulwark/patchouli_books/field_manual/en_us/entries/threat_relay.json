@@ -1,0 +1,13 @@
+{
+  "name": "Threat Relay",
+  "icon": "create_bulwark:threat_relay",
+  "category": "create_bulwark:modules",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:threat_relay",
+      "text": "Place it touching a $(item)Create Radar$() Network Controller (or a radar or monitor of that network) and on the Field Bus. Hostiles in 128 blocks raise the field; with only friendlies, or nobody for 30 s, the field goes to standby."
+    }
+  ]
+}

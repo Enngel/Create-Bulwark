@@ -1,0 +1,16 @@
+{
+  "name": "Integridad y colapso",
+  "icon": "create_bulwark:integrity_matrix",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Estados$(): Activo por encima del 50 %, Forzado 25-50 %, Crítico por debajo del 25 % (el campo parpadea en rojo).$(br2)Un impacto mayor que lo que queda pasa en parte y el campo $(thing)colapsa$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Colapso$(): 10 s de bloqueo, +5 s por cada colapso en los últimos 2 minutos (máx. 60 s). Después 6 s de $(thing)arranque en frío$() hasta el 10 %: visible pero con fugas."
+    }
+  ]
+}

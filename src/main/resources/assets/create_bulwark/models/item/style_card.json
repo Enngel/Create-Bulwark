@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "create_bulwark:item/style_card",
+    "layer1": "create_bulwark:item/style_card_stripe"
+  }
+}

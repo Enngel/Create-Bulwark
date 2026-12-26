@@ -1,0 +1,13 @@
+{
+  "name": "Baluarte puntual",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): unos bloques alrededor del generador.$(br2)$(2)+ Una burbuja pequeña (radio 3 como mucho) alrededor de una torreta o cabina: se regenera x2, casi gratis$()$(br2)$(4)- Solo protege lo que está junto al generador; la mitad de integridad$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

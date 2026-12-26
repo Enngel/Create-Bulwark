@@ -1,0 +1,25 @@
+{
+  "name": "Field Link",
+  "icon": "create_bulwark:field_link",
+  "category": "create_bulwark:control",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_link",
+      "text": "The $(item)Field Link$() joins the Field Bus like any module and has Create's two $(thing)frequency slots$() on its front: put two items in them, exactly like a Redstone Link. The dial under the slots chooses what the link $(thing)carries$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The first row of the dial $(thing)listens$(): standby, enable (the field only runs while it is on), size, style, shield type and strength (0 = the field's own), landing mode, open a side, strengthen a side for 3 s (1-6), and operating protocol (0 = the field's own, 1-5)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The second row $(thing)sends$(): integrity, online, strained, critical, collapsed, a pulse per hit, coil temperature, overheating, Pulse, stored energy, short of energy, hostiles, open and weakest side, the perk at work, full emergency cells, and the time to the fall (15 = within 10 s). Goggles show the range."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cockpit: a Linked Controller button on Enable raises the shield; an analog lever on Size grows it; a link sending $(thing)Time to the fall$() lights an alarm anywhere on the ship.$(br2)A link that is broken, cut off or in an unloaded chunk stops commanding: standby ends, and a lost Enable link leaves the field $(thing)on$()."
+    }
+  ]
+}

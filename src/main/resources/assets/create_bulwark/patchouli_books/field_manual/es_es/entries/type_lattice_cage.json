@@ -1,0 +1,13 @@
+{
+  "name": "Jaula reticular",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): todo lo que queda dentro.$(br2)$(2)+ Una caja ajustada para construcciones cuadradas: menos capa que una cúpula o burbuja$()$(br2)$(4)- Las caras planas no desvían (x1,15 cinético) y las esquinas reciben x1,4$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

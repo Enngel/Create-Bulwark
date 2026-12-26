@@ -1,0 +1,38 @@
+{
+  "en_us": {
+    "create_bulwark.architect.tuning": "Tuning: %s",
+    "create_bulwark.architect.tuning_tip": "Click to change. A tuned field takes 35% less damage from its kind and 20% more from the other two kinds. Kinetic: bullets, AP shells, autocannons, arrows. Explosive: HE shells, TNT, rockets, bombs. Energy: lasers, beams, fire, magic.",
+    "create_bulwark.tuning.balanced": "Nothing (balanced)",
+    "create_bulwark.tuning.kinetic": "Kinetic",
+    "create_bulwark.tuning.explosive": "Explosive",
+    "create_bulwark.tuning.energy": "Energy",
+    "create_bulwark.tuning.balanced_tip": "Every kind of damage hits the same.",
+    "create_bulwark.tuning.kinetic_tip": "Strong against bullets, AP shells, autocannons and arrows; weaker against explosives and energy.",
+    "create_bulwark.tuning.explosive_tip": "Strong against HE shells, TNT, rockets and bombs; weaker against kinetic and energy.",
+    "create_bulwark.tuning.energy_tip": "Strong against lasers, beams, fire and magic; weaker against kinetic and explosives.",
+    "create_bulwark.tuning.goggles": "Tuned against: %s (35% less), the rest 20% more",
+    "create_bulwark.architect.locked": "Locked: a Field Link (redstone signal) or a computer controls this right now. Turn its signal off to change it here.",
+    "create_bulwark.tuning_short.balanced": "none",
+    "create_bulwark.tuning_short.kinetic": "kinetic",
+    "create_bulwark.tuning_short.explosive": "explosive",
+    "create_bulwark.tuning_short.energy": "energy"
+  },
+  "es_es": {
+    "create_bulwark.architect.tuning": "Refuerzo: %s",
+    "create_bulwark.architect.tuning_tip": "Pulsa para cambiar. Un campo reforzado recibe un 35 % menos de daño de su tipo y un 20 % más de los otros dos. Cinético: balas, proyectiles perforantes, autocañones, flechas. Explosivo: proyectiles HE, TNT, cohetes, bombas. Energía: láseres, rayos, fuego, magia.",
+    "create_bulwark.tuning.balanced": "Nada (equilibrado)",
+    "create_bulwark.tuning.kinetic": "Cinético",
+    "create_bulwark.tuning.explosive": "Explosivo",
+    "create_bulwark.tuning.energy": "Energía",
+    "create_bulwark.tuning.balanced_tip": "Todo daño entra igual.",
+    "create_bulwark.tuning.kinetic_tip": "Fuerte contra balas, proyectiles perforantes, autocañones y flechas; más débil contra explosivos y energía.",
+    "create_bulwark.tuning.explosive_tip": "Fuerte contra proyectiles HE, TNT, cohetes y bombas; más débil contra cinético y energía.",
+    "create_bulwark.tuning.energy_tip": "Fuerte contra láseres, rayos, fuego y magia; más débil contra cinético y explosivos.",
+    "create_bulwark.tuning.goggles": "Reforzado contra: %s (35 % menos); el resto, un 20 % más",
+    "create_bulwark.architect.locked": "Bloqueado: ahora lo controla un Enlace de campo (señal de redstone) o un ordenador. Apaga su señal para cambiarlo aquí.",
+    "create_bulwark.tuning_short.balanced": "ninguno",
+    "create_bulwark.tuning_short.kinetic": "cinético",
+    "create_bulwark.tuning_short.explosive": "explosivo",
+    "create_bulwark.tuning_short.energy": "energía"
+  }
+}

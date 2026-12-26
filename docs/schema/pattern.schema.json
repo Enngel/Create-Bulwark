@@ -1,0 +1,179 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Create: Bulwark pattern",
+  "type": "object",
+  "required": [
+    "layers"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "base_opacity": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "ramps": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2
+        }
+      }
+    },
+    "lod": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "distance": {
+            "type": "number"
+          },
+          "drop": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "fill",
+              "fresnel_rim",
+              "edge_glow",
+              "hex_lattice",
+              "tri_lattice",
+              "voronoi_cells",
+              "brick_plates",
+              "grid",
+              "dots",
+              "noise_flow",
+              "caustics",
+              "scanline",
+              "ripple_field",
+              "heat_shimmer",
+              "panel_outline",
+              "sector_tint",
+              "texture",
+              "create_bulwark:fill",
+              "create_bulwark:fresnel_rim",
+              "create_bulwark:edge_glow",
+              "create_bulwark:hex_lattice",
+              "create_bulwark:tri_lattice",
+              "create_bulwark:voronoi_cells",
+              "create_bulwark:brick_plates",
+              "create_bulwark:grid",
+              "create_bulwark:dots",
+              "create_bulwark:noise_flow",
+              "create_bulwark:caustics",
+              "create_bulwark:scanline",
+              "create_bulwark:ripple_field",
+              "create_bulwark:heat_shimmer",
+              "create_bulwark:panel_outline",
+              "create_bulwark:sector_tint",
+              "create_bulwark:texture"
+            ]
+          },
+          "id": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string",
+            "description": "#RRGGBB, or a ramp: integrity | temperature | style | <pattern ramp name>"
+          },
+          "opacity": {
+            "oneOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string",
+                "description": "Safe expression, e.g. clamp(strength * 0.08, 2, 12)"
+              }
+            ]
+          },
+          "emissive": {
+            "type": "number"
+          },
+          "blend": {
+            "enum": [
+              "alpha",
+              "additive"
+            ]
+          },
+          "scroll": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "pulse": {
+            "type": "object",
+            "properties": {
+              "speed": {
+                "type": "number"
+              },
+              "amplitude": {
+                "type": "number"
+              }
+            }
+          },
+          "scale": {
+            "type": "number"
+          },
+          "cell_size": {
+            "type": "number"
+          },
+          "line_width": {
+            "type": "number"
+          },
+          "cells": {
+            "type": "integer"
+          },
+          "octaves": {
+            "type": "integer"
+          },
+          "power": {
+            "type": "number"
+          },
+          "speed": {
+            "type": "number"
+          },
+          "width": {
+            "type": "number"
+          },
+          "direction": {
+            "enum": [
+              "up",
+              "down"
+            ]
+          },
+          "visible_when": {
+            "type": "string",
+            "description": "Expression, e.g. integrity_pct > 0.25"
+          },
+          "texture": {
+            "type": "string",
+            "description": "namespace:path under textures/, for type texture"
+          }
+        }
+      }
+    }
+  }
+}

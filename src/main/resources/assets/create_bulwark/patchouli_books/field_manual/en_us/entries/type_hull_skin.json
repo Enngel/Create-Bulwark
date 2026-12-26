@@ -1,0 +1,64 @@
+{
+  "name": "Hull Skin",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): everything inside. Ships only.$(br2)$(2)+ Hugs the ship's hull: cheap and quick to raise$()$(br2)$(4)- Weaker (x0.85); close explosions splash through (x1.25 explosive). Ships only$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perks",
+      "text": "$(thing)Perk cards$(): one at a time. Right-click the $(item)Shape Lens$() with the card, or use its screen.$(br2)What a card saves or does costs $(thing)Pulse$(). Without Pulse the shield still holds, but the card stops helping. Its weaknesses always count.$(br2)The goggles name the card and show how strongly it works."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_blast_baffles",
+      "title": "Blast Baffles",
+      "text": "A blast within 2 seconds of the last one costs half, and every blast costs x0.7. Each softened hit costs Pulse. Solid and piercing shots hit x1.1."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_ram_plating",
+      "title": "Ram Plating",
+      "text": "A collision gives back half of its repair cost as FE. Collisions and solid shots cost x0.7, paid in Pulse. Lasers hit x1.2."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_slipstream",
+      "title": "Slipstream",
+      "text": "Solid and piercing shots cost less the faster the ship flies: from 4 blocks a second, down to 40% less at 20. Costs Pulse. Below that speed they hit x1.1."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_dock_crew",
+      "title": "Dock Crew",
+      "text": "After 5 seconds at rest the shield regenerates twice as fast and starts sooner after a hit. The extra costs Pulse. Under way it regenerates at x0.75."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_silent_running",
+      "title": "Silent Running",
+      "text": "The skin can't be seen until something hits it, then it shows for 10 seconds. While hidden, mobs notice the crew from half as far. Uses Pulse. Explosions hit x1.15."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_0",
+      "recipe": "create_bulwark:perk_card_blast_baffles",
+      "recipe2": "create_bulwark:perk_card_ram_plating"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_1",
+      "recipe": "create_bulwark:perk_card_slipstream",
+      "recipe2": "create_bulwark:perk_card_dock_crew"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_2",
+      "recipe": "create_bulwark:perk_card_silent_running"
+    }
+  ]
+}

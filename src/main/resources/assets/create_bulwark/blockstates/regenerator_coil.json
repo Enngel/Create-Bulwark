@@ -1,0 +1,49 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "create_bulwark:block/regenerator_coil"
+      }
+    },
+    {
+      "when": {
+        "heat": "0"
+      },
+      "apply": {
+        "model": "create_bulwark:block/regenerator_coil_windings_0"
+      }
+    },
+    {
+      "when": {
+        "heat": "1"
+      },
+      "apply": {
+        "model": "create_bulwark:block/regenerator_coil_windings_1"
+      }
+    },
+    {
+      "when": {
+        "heat": "2"
+      },
+      "apply": {
+        "model": "create_bulwark:block/regenerator_coil_windings_2"
+      }
+    },
+    {
+      "when": {
+        "heat": "3"
+      },
+      "apply": {
+        "model": "create_bulwark:block/regenerator_coil_windings_3"
+      }
+    },
+    {
+      "when": {
+        "heat": "4"
+      },
+      "apply": {
+        "model": "create_bulwark:block/regenerator_coil_windings_4"
+      }
+    }
+  ]
+}

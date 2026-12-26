@@ -1,0 +1,28 @@
+wait 5
+bwprobe measure 400 0
+until 120 PROBE load 0 fields
+bwprobe fields 50 8 32
+wait 20
+bwprobe measure 400 0
+until 120 PROBE load 50 fields
+bwprobe measure 400 50
+until 120 PROBE load 50 fields .*50 arrows
+bwprobe guests 40
+wait 15
+bwprobe measure 400 0
+until 180 PROBE load 40 players
+bwprobe measure 400 50
+until 180 PROBE load 40 players
+bwprobe clear
+bwprobe fields 200 8 32
+wait 30
+bwprobe measure 400 0
+until 180 PROBE load 200 fields
+bwprobe clear
+bwprobe fields 4 128 200
+wait 40
+bwprobe measure 400 0
+until 180 PROBE load 4 fields
+bwprobe measure 400 50
+until 180 PROBE load 4 fields .*50 arrows
+bwprobe clear

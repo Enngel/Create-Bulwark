@@ -1,0 +1,70 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+cmd fill -14 -61 -60 14 -61 60 minecraft:gravel
+cmd fill -5 -61 -60 5 -61 60 minecraft:gray_concrete
+cmd fill 0 -61 -60 0 -61 60 minecraft:white_concrete
+cmd fill -2 -59 -8 2 -59 8 create:industrial_iron_block
+cmd fill -2 -58 -8 2 -58 -8 minecraft:orange_concrete
+cmd fill -2 -58 -7 2 -55 -4 minecraft:orange_concrete hollow
+cmd fill -1 -57 -7 1 -56 -7 minecraft:glass
+cmd fill -2 -56 -6 -2 -56 -5 minecraft:glass
+cmd fill 2 -56 -6 2 -56 -5 minecraft:glass
+cmd setblock -1 -58 -8 minecraft:pearlescent_froglight
+cmd setblock 1 -58 -8 minecraft:pearlescent_froglight
+cmd fill -2 -58 -2 2 -58 8 create:andesite_casing
+cmd fill -2 -57 -2 -2 -57 8 create:andesite_bars
+cmd fill 2 -57 -2 2 -57 8 create:andesite_bars
+cmd fill -1 -57 4 0 -56 6 create:item_vault[axis=z]
+cmd fill -1 -57 7 1 -57 7 minecraft:barrel
+cmd setblock 1 -57 5 minecraft:barrel
+cmd setblock 1 -56 7 minecraft:barrel
+cmd fill -2 -59 -6 2 -59 -6 create:shaft[axis=x]
+cmd setblock -3 -59 -6 create:crushing_wheel[axis=x]
+cmd setblock 3 -59 -6 create:crushing_wheel[axis=x]
+cmd fill -2 -59 3 2 -59 3 create:shaft[axis=x]
+cmd setblock -3 -59 3 create:crushing_wheel[axis=x]
+cmd setblock 3 -59 3 create:crushing_wheel[axis=x]
+cmd fill -2 -59 6 2 -59 6 create:shaft[axis=x]
+cmd setblock -3 -59 6 create:crushing_wheel[axis=x]
+cmd setblock 3 -59 6 create:crushing_wheel[axis=x]
+cmd setblock 0 -57 0 create_bulwark:hull_shield_generator[facing=south]
+cmd setblock 0 -58 0 minecraft:redstone_block
+cmd setblock 1 -57 0 create_bulwark:field_bus
+cmd setblock 1 -57 -1 create_bulwark:shape_lens
+cmd setblock -1 -57 0 create_bulwark:field_bus
+cmd setblock -1 -57 -1 create_bulwark:emergency_rack[facing=north]
+cmd setblock 0 -56 0 create_bulwark:creative_field_cell
+fuel 0 -57 0 minecraft:coal_block 64
+wait 40
+cam 12 -52 -20 0 -58 0
+cmd sable assemble area -4 -60 -9 4 -53 9
+wait 240
+cmd bulwark setintegrity 100
+cam 11 -54 -15 0 -58 0
+wait 50
+snap c_truck
+cam 5 -53 12 0 -57 0
+wait 30
+snap c_bed
+cmd summon minecraft:tnt -5 -57 -7 {fuse:1}
+wait 4
+cam -12 -55 -14 0 -58 0
+wait 3
+snap c_hit
+wait 40
+cam 14 -55 -26 0 -58 -16
+cmd sable physics translation @e add 0 0 -8 global
+wait 12
+snap c_moving
+wait 10
+cmd summon minecraft:tnt 4 -57 -20 {fuse:1}
+wait 4
+snap c_moving_hit
+wait 40
+cmd sable info @e

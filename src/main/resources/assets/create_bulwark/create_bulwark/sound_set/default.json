@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../../../../../docs/schema/sound_set.schema.json",
+  "schema": 1,
+  "sounds": {
+    "impact_light": "create_bulwark:field.impact_light",
+    "impact_kinetic": "create_bulwark:field.impact_kinetic",
+    "impact_piercing": "create_bulwark:field.impact_piercing",
+    "impact_thermal": "create_bulwark:field.impact_thermal",
+    "impact_energy": "create_bulwark:field.impact_energy",
+    "impact_shrapnel": "create_bulwark:field.impact_shrapnel",
+    "impact_explosive": "create_bulwark:field.impact_explosive",
+    "impact_heavy": "create_bulwark:field.hit_heavy",
+    "boom_far": "create_bulwark:field.boom_far",
+    "crackle_near": "create_bulwark:field.crackle_near",
+    "overflow": "create_bulwark:field.overflow",
+    "layer_lost": "create_bulwark:field.layer_lost",
+    "reflect": "create_bulwark:field.reflect",
+    "leak": "create_bulwark:field.leak",
+    "recharge_start": "create_bulwark:field.recharge_start",
+    "recharge_full": "create_bulwark:field.recharge_full",
+    "overheat": "create_bulwark:field.overheat",
+    "critical": "create_bulwark:field.critical",
+    "type_change": "create_bulwark:field.type_change",
+    "online": "create_bulwark:field.online",
+    "rain": "create_bulwark:field.rain"
+  }
+}

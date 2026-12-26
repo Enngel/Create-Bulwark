@@ -1,0 +1,30 @@
+{
+  "name": "Contador de servicio",
+  "icon": "create_bulwark:service_meter",
+  "category": "create_bulwark:modules",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:service_meter",
+      "text": "Vende la protección de tu campo, o cualquier otra cosa que funcione con redstone. Cada pulso de redstone por $(thing)arriba$() es un pago y compra tiempo. Mientras quede tiempo pagado, el contador da señal por los demás lados."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pon encima algo que dé un pulso al cobrar. El Depositador de latón de $(thing)Create: Numismatics$() lo hace. También sirven un botón, un Enlace de redstone o un ordenador. Cuando no cabe más tiempo, el contador bloquea lo que tiene encima, y nadie paga por nada.$(br2)Lo que compra un pago se ajusta en los dos costados."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Junto a un Generador de escudo, enciende el campo mientras esté pagado. Con una $(item)Interfaz de señales$() puede abrir un lado o cambiar el protocolo.$(br2)En el $(item)Bus de campo$(), el tiempo se detiene mientras el campo está caído. Las gafas muestran los pagos, el tiempo vendido y el FE que gastó el campo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Haz clic derecho con la mano vacía para leerlo sin gafas. Agáchate y haz clic derecho para regalar un pago; hace falta permiso para editar el campo.$(br2)Deja la parte de arriba fuera del alcance de los demás. Quien pueda poner ahí un botón no paga nada."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:service_meter",
+      "text": ""
+    }
+  ]
+}

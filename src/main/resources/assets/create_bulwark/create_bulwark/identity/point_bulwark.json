@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "description": "Small dense sphere close around the generator: brighter film and rim, snaps on fast and pulses back quickly after hits.",
+  "reveal": {
+    "coord": "emitter",
+    "duration": 7,
+    "scale_from": 0.3,
+    "ease": "ease_out_back"
+  },
+  "style_opacity": 1.25,
+  "base_opacity": 0.12,
+  "layers": [
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "id": "dense_rim",
+      "color": "style",
+      "power": 3.0,
+      "opacity": 0.4
+    },
+    {
+      "type": "create_bulwark:dots",
+      "id": "charge",
+      "color": "#C8E4E2",
+      "cell_size": 0.48,
+      "opacity": 0.16,
+      "scroll": [
+        0.032,
+        0.072
+      ],
+      "emissive": 0.92
+    }
+  ],
+  "edge": {
+    "color": "style",
+    "opacity": 0.85,
+    "ground": 0.9,
+    "emissive": 1.0
+  },
+  "reactions": [
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 8,
+          "width": 0.18,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": false
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 6,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    },
+    {
+      "on": "hit",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "polar",
+          "duration": 9,
+          "width": 0.2,
+          "color": "#FFFFFF",
+          "intensity": 0.5
+        }
+      ]
+    }
+  ]
+}

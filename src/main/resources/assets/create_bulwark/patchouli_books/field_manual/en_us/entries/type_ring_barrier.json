@@ -1,0 +1,13 @@
+{
+  "name": "Ring Barrier",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): the sides all round, open top and bottom. Ground only.$(br2)$(2)+ A tall ring around the base: cheap all-round cover against ground assault and direct fire$()$(br2)$(4)- Open on top and underneath: mortars, bombs and aircraft come straight in. Ground only$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

@@ -1,0 +1,45 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/reactor_casing.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/reactor_casing",
+    "particle": "create_bulwark:block/machine/reactor_casing"
+  },
+  "elements": [
+    {
+      "name": "bm__plate",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            11.375,
+            0.125,
+            13.375,
+            2.125
+          ],
+          "texture": "#0",
+          "cullface": "up"
+        },
+        "down": {
+          "uv": [
+            9.125,
+            0.125,
+            11.125,
+            2.125
+          ],
+          "texture": "#0",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

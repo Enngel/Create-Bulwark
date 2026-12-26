@@ -1,0 +1,65 @@
+hud off
+render 12
+fov 60
+cmd time set 5000
+cmd gamemode creative
+cmd gamerule doMobSpawning false
+cmd gamerule doDaylightCycle false
+cmd gamerule fallDamage false
+cmd fill -9 -61 -7 9 -61 7 minecraft:polished_andesite
+cmd fill -9 -61 7 9 -61 7 minecraft:waxed_cut_copper
+cmd fill -5 -60 -4 5 -56 -4 minecraft:deepslate_bricks
+cmd fill -5 -56 -4 5 -56 0 minecraft:waxed_cut_copper_slab
+cmd fill -5 -60 -4 -5 -57 -1 minecraft:deepslate_bricks
+cmd fill 5 -60 -4 5 -57 -1 minecraft:deepslate_bricks
+cmd setblock -3 -57 -1 minecraft:lantern[hanging=true]
+cmd setblock 3 -57 -1 minecraft:lantern[hanging=true]
+cmd setblock 0 -60 -2 create_bulwark:medium_shield_generator[facing=south]
+wait 4
+cmd setblock 1 -60 -2 create_bulwark:service_meter[facing=south]
+cmd fill 2 -60 -2 3 -60 -2 create_bulwark:field_bus
+cmd setblock 3 -60 -1 create_bulwark:emergency_rack[facing=south]
+cmd setblock -1 -60 -2 create_bulwark:field_bus
+cmd setblock -2 -60 -2 create_bulwark:field_bus
+cmd setblock -2 -60 -1 create_bulwark:field_analyzer[facing=south]
+cmd setblock -1 -60 -1 minecraft:waxed_copper_grate
+cmd setblock 2 -60 -1 minecraft:waxed_copper_grate
+cmd setblock 1 -59 -2 minecraft:stone_button[face=floor,facing=south]
+cmd fill -2 -57 -3 2 -57 -3 create:display_board[facing=south]
+cmd setblock 3 -57 -3 create:cogwheel[axis=z]
+cmd setblock 3 -57 -4 create:creative_motor[facing=south]{ScrollValue:64}
+cmd setblock 1 -61 -2 create:display_link[facing=down]{Source:{Id:"create_bulwark:paid_time"},TargetOffset:[I;-1,4,-1],TargetLine:0}
+cmd setblock 1 -61 -1 minecraft:polished_andesite
+fe 0 -60 -2 5000000
+cmd data merge block 3 -60 -1 {Cell0:40000.0d,Cell1:18000.0d}
+wait 120
+cam 1.5 -57.4 2.5 1 -60 -2
+wait 10
+snap h_closed
+cmd item replace entity @s weapon.mainhand with minecraft:air
+wait 3
+use 1 -59 -2 up
+wait 30
+use 1 -59 -2 up
+wait 200
+cmd bulwark setintegrity 100
+wait 60
+ask data get block 1 -60 -2 Left
+cam 1.5 -57.4 2.5 1 -60 -2
+wait 40
+snap h_paid
+cam 0.5 -57.8 2.2 0.5 -57 -3
+wait 20
+snap h_board
+cam 20 -52 20 0 -57 0
+wait 60
+snap h_field
+cmd summon minecraft:tnt 9 -54 6 {fuse:1}
+wait 5
+snap h_hit
+wait 40
+cmd data merge block 1 -60 -2 {Left:40L}
+wait 80
+cam 20 -52 20 0 -57 0
+wait 20
+snap h_over

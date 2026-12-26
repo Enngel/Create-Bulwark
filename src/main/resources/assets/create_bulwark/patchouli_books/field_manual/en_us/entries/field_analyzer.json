@@ -1,0 +1,17 @@
+{
+  "name": "Field Analyzer",
+  "icon": "create_bulwark:field_analyzer",
+  "category": "create_bulwark:control",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_analyzer",
+      "text": "The $(item)Field Analyzer$() joins the Field Bus like a module but takes $(thing)no slot$(). Its nixie glass shows the field's $(thing)integrity$() and $(thing)state$(), glowing red when the field is critical or locked out."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Right-click it for the data screen: the last $(thing)60 seconds$() of integrity, Pulse, FE and heat; the $(thing)breach map$() (32 panels, yellow to red as they are stressed, bright red when a breach is open); the $(thing)sector map$(); and the $(thing)damage log$(), newest first, with the side, the source and whether it held."
+    }
+  ]
+}

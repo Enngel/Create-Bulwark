@@ -1,0 +1,37 @@
+{
+  "name": "Emergency Rack",
+  "icon": "create_bulwark:emergency_rack",
+  "category": "create_bulwark:modules",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:emergency_rack",
+      "text": "A cradle for four $(item)Emergency Cells$(). Place it touching the generator or its $(item)Field Bus$(). It decides by itself when to use a cell. Right-click puts one in or takes one out; hoppers work too."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "When the field falls",
+      "text": "A full cell takes the rest of the hit and brings back up to 35% of the integrity. What is left goes into the $(thing)Pulse$() store. A field can be saved once every 30 seconds. A hit bigger than the whole cell still breaks the field, and the cell is kept."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "When the power fails",
+      "text": "If the FE store is almost empty, one cell after another turns into FE. That keeps the field up while you repair the supply. The value box on the back chooses what the cells are for."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Charging",
+      "text": "A field that is healthy and has been quiet for 10 seconds charges spent cells with spare $(thing)Pulse$(). It pays 1.25 for each Pulse stored. A cell taken out half charged loses its charge. A comparator reads the number of full cells."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Linked racks",
+      "text": "Use a wrench to link a rack with your other racks within 128 blocks. A field about to fall, with a linked rack but no full cell, gets one from the nearest. Up to half of the charge is lost on the way. Racks in unloaded places, or on fields that are down, send nothing."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:emergency_rack"
+    }
+  ]
+}

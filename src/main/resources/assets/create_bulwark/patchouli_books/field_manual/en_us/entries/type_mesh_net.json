@@ -1,0 +1,13 @@
+{
+  "name": "Mesh Net",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): everything inside.$(br2)$(2)+ Very cheap and cool-running; stops shells and explosions$()$(br2)$(4)- Light projectiles (12 damage or less: arrows, bullets) pass straight through$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

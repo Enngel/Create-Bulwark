@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "base_opacity": 0.08,
+  "layers": [
+    {
+      "type": "create_bulwark:grid",
+      "color": "#4FBF5F",
+      "cell_size": 0.75,
+      "line_width": 0.05,
+      "opacity": 0.6,
+      "scroll": [
+        0,
+        0.1
+      ]
+    },
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "color": "#9BF5A0",
+      "power": 2.5,
+      "opacity": 0.8
+    },
+    {
+      "type": "create_bulwark:fill",
+      "color": "#FF2D2D",
+      "opacity": "0.4 * (1 - integrity_pct / 0.3)",
+      "visible_when": "integrity_pct < 0.3",
+      "blend": "additive"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_bulwark:block/reactor_circulator"
+    },
+    "facing=east": {
+      "model": "create_bulwark:block/reactor_circulator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_bulwark:block/reactor_circulator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_bulwark:block/reactor_circulator",
+      "y": 270
+    }
+  }
+}

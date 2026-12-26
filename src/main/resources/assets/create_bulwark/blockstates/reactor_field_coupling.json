@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_bulwark:block/reactor_field_coupling"
+    },
+    "facing=east": {
+      "model": "create_bulwark:block/reactor_field_coupling",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_bulwark:block/reactor_field_coupling",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_bulwark:block/reactor_field_coupling",
+      "y": 270
+    }
+  }
+}

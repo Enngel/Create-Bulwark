@@ -1,0 +1,13 @@
+{
+  "name": "Mirror Shell",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): everything inside.$(br2)$(2)+ Throws blocked shots straight back at whoever fired them$()$(br2)$(4)- Each thrown-back shot costs x1.3 integrity; lasers and energy melt it (x1.5 / x1.3)$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

@@ -1,0 +1,112 @@
+{
+  "variants": {
+    "cell=none,layer=base": {
+      "model": "create_bulwark:block/reactor_casing"
+    },
+    "cell=north_west,layer=base": {
+      "model": "create_bulwark:block/reactor_base_corner"
+    },
+    "cell=north_east,layer=base": {
+      "model": "create_bulwark:block/reactor_base_corner",
+      "y": 90
+    },
+    "cell=south_east,layer=base": {
+      "model": "create_bulwark:block/reactor_base_corner",
+      "y": 180
+    },
+    "cell=south_west,layer=base": {
+      "model": "create_bulwark:block/reactor_base_corner",
+      "y": 270
+    },
+    "cell=north,layer=base": {
+      "model": "create_bulwark:block/reactor_base_side"
+    },
+    "cell=east,layer=base": {
+      "model": "create_bulwark:block/reactor_base_side",
+      "y": 90
+    },
+    "cell=south,layer=base": {
+      "model": "create_bulwark:block/reactor_base_side",
+      "y": 180
+    },
+    "cell=west,layer=base": {
+      "model": "create_bulwark:block/reactor_base_side",
+      "y": 270
+    },
+    "cell=center,layer=base": {
+      "model": "create_bulwark:block/reactor_base_center"
+    },
+    "cell=none,layer=core": {
+      "model": "create_bulwark:block/reactor_casing"
+    },
+    "cell=north_west,layer=core": {
+      "model": "create_bulwark:block/reactor_core_corner"
+    },
+    "cell=north_east,layer=core": {
+      "model": "create_bulwark:block/reactor_core_corner",
+      "y": 90
+    },
+    "cell=south_east,layer=core": {
+      "model": "create_bulwark:block/reactor_core_corner",
+      "y": 180
+    },
+    "cell=south_west,layer=core": {
+      "model": "create_bulwark:block/reactor_core_corner",
+      "y": 270
+    },
+    "cell=north,layer=core": {
+      "model": "create_bulwark:block/reactor_core_side"
+    },
+    "cell=east,layer=core": {
+      "model": "create_bulwark:block/reactor_core_side",
+      "y": 90
+    },
+    "cell=south,layer=core": {
+      "model": "create_bulwark:block/reactor_core_side",
+      "y": 180
+    },
+    "cell=west,layer=core": {
+      "model": "create_bulwark:block/reactor_core_side",
+      "y": 270
+    },
+    "cell=center,layer=core": {
+      "model": "create_bulwark:block/reactor_casing"
+    },
+    "cell=none,layer=head": {
+      "model": "create_bulwark:block/reactor_casing"
+    },
+    "cell=north_west,layer=head": {
+      "model": "create_bulwark:block/reactor_head_corner"
+    },
+    "cell=north_east,layer=head": {
+      "model": "create_bulwark:block/reactor_head_corner",
+      "y": 90
+    },
+    "cell=south_east,layer=head": {
+      "model": "create_bulwark:block/reactor_head_corner",
+      "y": 180
+    },
+    "cell=south_west,layer=head": {
+      "model": "create_bulwark:block/reactor_head_corner",
+      "y": 270
+    },
+    "cell=north,layer=head": {
+      "model": "create_bulwark:block/reactor_head_side"
+    },
+    "cell=east,layer=head": {
+      "model": "create_bulwark:block/reactor_head_side",
+      "y": 90
+    },
+    "cell=south,layer=head": {
+      "model": "create_bulwark:block/reactor_head_side",
+      "y": 180
+    },
+    "cell=west,layer=head": {
+      "model": "create_bulwark:block/reactor_head_side",
+      "y": 270
+    },
+    "cell=center,layer=head": {
+      "model": "create_bulwark:block/reactor_casing"
+    }
+  }
+}

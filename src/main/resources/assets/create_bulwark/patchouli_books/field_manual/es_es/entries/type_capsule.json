@@ -1,0 +1,13 @@
+{
+  "name": "Cápsula",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): todo lo que queda dentro.$(br2)$(2)+ Cobertura total para naves largas con mucha menos capa que una burbuja$()$(br2)$(4)- Los extremos redondos reciben x1,3: el fuego a lo largo de la nave hace daño$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "create_bulwark:block/ward_plate"
+    },
+    "facing=east": {
+      "model": "create_bulwark:block/ward_plate",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "create_bulwark:block/ward_plate",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_bulwark:block/ward_plate",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "create_bulwark:block/ward_plate",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "create_bulwark:block/ward_plate",
+      "x": 90
+    }
+  }
+}

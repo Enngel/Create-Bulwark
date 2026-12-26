@@ -1,0 +1,13 @@
+{
+  "name": "Capa doble",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): todo lo que queda dentro.$(br2)$(2)+ Dos capas: cuando cae la exterior, la interior sigue con el 30 % de la integridad$()$(br2)$(4)- Dos capas cuestan el doble de mantener; se calienta (x1,3); arranca despacio (x1,5)$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

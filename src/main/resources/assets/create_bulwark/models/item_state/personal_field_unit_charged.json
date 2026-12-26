@@ -1,0 +1,6 @@
+{
+  "parent": "create_bulwark:item/personal_field_unit",
+  "textures": {
+    "layer0": "create_bulwark:item/personal_field_unit"
+  }
+}

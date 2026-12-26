@@ -1,0 +1,25 @@
+{
+  "name": "Field Impact Sensor",
+  "icon": "create_bulwark:field_impact_sensor",
+  "category": "create_bulwark:control",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_impact_sensor",
+      "text": "The $(item)Field Impact Sensor$() joins the Field Bus and gives a $(thing)redstone signal$() when its field is hit: alarms, blast doors, lights. Comparators read it too. It is also what the $(thing)Automatic$() protocol watches."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Empty hand: change the mode.$(br2)$(thing)Pulse$(): a short signal per hit, 15 for a hit of a tenth of the field or more.$(br)$(thing)Alarm$(): stays on for 5 s after the last hit, at the strongest one.$(br)$(thing)Directional$(): each face answers for the side of the field it points to."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The $(thing)dial$() on its sides picks what it listens for: every hit, shots, explosions, rams, energy weapons, heat, or only a field that breaks or falls. The number is the least strength that counts, 1 to 15.$(br2)A $(item)Wrench$() on a face makes it listen only to that side of the field. The same face again: every side."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Under rapid fire the signal rises at once with a harder hit and otherwise changes twice a second at most, so it does not wear out your redstone.$(br2)Goggles show the last hit, where it came from and how many came in the last minute. A Display Link on it shows the last hit it heard."
+    }
+  ]
+}

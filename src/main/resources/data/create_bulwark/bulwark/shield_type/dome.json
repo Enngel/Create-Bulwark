@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "order": 1,
+  "coverage": "no_underside",
+  "shape": {
+    "ground": "dome",
+    "ship": "dome"
+  },
+  "modifiers": {},
+  "resist": {},
+  "style": "create_bulwark:deflector_screen",
+  "weak_zone": {
+    "zone": "rim",
+    "multiplier": 1.25
+  },
+  "deflect_angle": 82,
+  "perks": [
+    {
+      "id": "create_bulwark:rim_bracing",
+      "cost": 1.0,
+      "zone_multiplier": {
+        "rim": 0.8
+      },
+      "ability": "hit_cap",
+      "params": {
+        "cap": 0.08
+      }
+    },
+    {
+      "id": "create_bulwark:blast_skirt",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:explosive": 0.7,
+        "create_bulwark:shrapnel": 0.8,
+        "create_bulwark:kinetic": 1.1
+      },
+      "ability": "deep_skirt",
+      "params": {
+        "depth": 3
+      }
+    },
+    {
+      "id": "create_bulwark:sentry_light",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:energy": 1.15
+      },
+      "ability": "sentry",
+      "params": {
+        "range": 12,
+        "upkeep": 40
+      }
+    },
+    {
+      "id": "create_bulwark:hearth",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:piercing": 1.15
+      },
+      "ability": "hearth",
+      "params": {
+        "calm": 10,
+        "pulse": 60,
+        "heal": 1
+      }
+    },
+    {
+      "id": "create_bulwark:second_dawn",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:kinetic": 1.1
+      },
+      "ability": "second_dawn",
+      "params": {
+        "share": 0.5,
+        "cooldown": 600,
+        "reserve": 0.25
+      }
+    }
+  ]
+}

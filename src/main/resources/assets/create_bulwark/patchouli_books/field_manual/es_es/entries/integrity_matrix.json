@@ -1,0 +1,13 @@
+{
+  "name": "Matriz de integridad",
+  "icon": "create_bulwark:integrity_matrix",
+  "category": "create_bulwark:modules",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:integrity_matrix",
+      "text": "Da 1.000 de integridad al campo. Cada impacto gasta integridad; a 0 el campo colapsa. Sin matriz, el campo funciona como el mod base."
+    }
+  ]
+}

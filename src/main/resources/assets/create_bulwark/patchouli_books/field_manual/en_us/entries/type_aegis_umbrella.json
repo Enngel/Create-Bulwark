@@ -1,0 +1,13 @@
+{
+  "name": "Aegis Umbrella",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): from above only.$(br2)$(2)+ A roof that always faces the sky, against artillery and air raids: shrugs off explosions, regenerates fast$()$(br2)$(4)- Sides and underneath are open to direct fire$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

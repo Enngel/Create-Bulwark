@@ -1,0 +1,20 @@
+{
+  "name": "Reglas de paso",
+  "icon": "create_bulwark:field_architect_table",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(item)Mesa del arquitecto de campo$() tiene una pestaña $(thing)Paso$(): qué puede cruzar el campo y en qué sentido. Cada tipo de cosa (jugadores, mobs hostiles y pasivos, aldeanos, objetos, experiencia, disparos, vehículos, artefactos en vagoneta, bloques que caen, TNT) puede $(2)pasar$(), quedar $(4)bloqueado$(), solo $(6)entrar$() o solo $(6)salir$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Lo que no puede cruzar rebota hacia donde venía. Los $(thing)disparos$() siguen su regla sea cual sea su velocidad: por defecto no entra ninguno y los tuyos pueden salir. Bloquear los disparos también devuelve hacia dentro los tuyos. $(thing)Atravesar$() deja pasar a jugadores y mobs que vayan más lentos: se entra agachado y quien corre rebota."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las reglas las guarda el propio generador y se mantienen aunque quites la mesa. Sin reglas propias, el campo usa las reglas por defecto. Un sector caído deja pasar todo por su lado."
+    }
+  ]
+}

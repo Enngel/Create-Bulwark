@@ -1,0 +1,445 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/small_shield_generator.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/small_shield_generator",
+    "particle": "create_bulwark:block/machine/small_shield_generator"
+  },
+  "elements": [
+    {
+      "name": "bar_0_lit",
+      "from": [
+        6,
+        4,
+        14
+      ],
+      "to": [
+        7,
+        6.5,
+        14.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8,
+            12.75,
+            8.25,
+            13
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "bar_1_lit",
+      "from": [
+        7.5,
+        4,
+        14
+      ],
+      "to": [
+        8.5,
+        6.5,
+        14.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8,
+            12.75,
+            8.25,
+            13
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "bar_2_lit",
+      "from": [
+        9,
+        4,
+        14
+      ],
+      "to": [
+        10,
+        6.5,
+        14.5
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            3,
+            9.5,
+            3.25,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            8,
+            12.75,
+            8.25,
+            13
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "pillar_lens_ne_lit",
+      "from": [
+        12,
+        13,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            9.5,
+            14,
+            10
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "pillar_lens_nw_lit",
+      "from": [
+        2,
+        13,
+        2
+      ],
+      "to": [
+        4,
+        14,
+        4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            9.5,
+            14,
+            10
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "pillar_lens_se_lit",
+      "from": [
+        12,
+        13,
+        12
+      ],
+      "to": [
+        14,
+        14,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            9.5,
+            14,
+            10
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    },
+    {
+      "name": "pillar_lens_sw_lit",
+      "from": [
+        2,
+        13,
+        12
+      ],
+      "to": [
+        4,
+        14,
+        14
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4,
+            12.75,
+            4.5,
+            13
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            9.5,
+            14,
+            10
+          ],
+          "texture": "#0"
+        }
+      },
+      "shade": false,
+      "neoforge_data": {
+        "block_light": 15,
+        "sky_light": 15,
+        "ambient_occlusion": false
+      }
+    }
+  ]
+}

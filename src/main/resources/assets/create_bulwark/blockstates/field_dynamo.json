@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "create_bulwark:block/field_dynamo"
+    },
+    "axis=z": {
+      "model": "create_bulwark:block/field_dynamo",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "create_bulwark:block/field_dynamo",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Temperatura de bobinas",
+  "icon": "create_bulwark:radiator_fins",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Las bobinas se calientan con la carga y los impactos (láseres y fuego mucho más que flechas). Templado 90 °C: regenera menos. Caliente 140 °C: no regenera, -20 % de máximo. Sobrecalentado 190 °C durante 5 s, o 240 °C: colapso."
+    }
+  ]
+}

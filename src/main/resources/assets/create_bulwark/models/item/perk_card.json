@@ -1,0 +1,98 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "create_bulwark:item/perk_card"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.015625
+      },
+      "model": "create_bulwark:card/perk/rim_bracing"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.03125
+      },
+      "model": "create_bulwark:card/perk/blast_skirt"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.046875
+      },
+      "model": "create_bulwark:card/perk/sentry_light"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.0625
+      },
+      "model": "create_bulwark:card/perk/hearth"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.078125
+      },
+      "model": "create_bulwark:card/perk/second_dawn"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.09375
+      },
+      "model": "create_bulwark:card/perk/rebound"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.109375
+      },
+      "model": "create_bulwark:card/perk/thermal_lining"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.125
+      },
+      "model": "create_bulwark:card/perk/elastic_shell"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.140625
+      },
+      "model": "create_bulwark:card/perk/resonant_memory"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.15625
+      },
+      "model": "create_bulwark:card/perk/feather_field"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.171875
+      },
+      "model": "create_bulwark:card/perk/blast_baffles"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.1875
+      },
+      "model": "create_bulwark:card/perk/ram_plating"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.203125
+      },
+      "model": "create_bulwark:card/perk/slipstream"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.21875
+      },
+      "model": "create_bulwark:card/perk/dock_crew"
+    },
+    {
+      "predicate": {
+        "create_bulwark:perk": 0.234375
+      },
+      "model": "create_bulwark:card/perk/silent_running"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "replace": false,
+  "values": [
+    "create_bulwark:field_dynamo",
+    "create_bulwark:integrity_matrix",
+    "create_bulwark:regenerator_coil",
+    "create_bulwark:radiator_fins",
+    "create_bulwark:flywheel_capacitor",
+    "create_bulwark:signal_interface",
+    "create_bulwark:creative_field_cell",
+    "create_bulwark:threat_relay",
+    "create_bulwark:frequency_modulator",
+    "create_bulwark:pattern_projector",
+    "create_bulwark:field_link",
+    "create_bulwark:field_energy_port",
+    "create_bulwark:emergency_rack",
+    "create_bulwark:shape_lens",
+    "create_bulwark:field_impact_sensor",
+    "create_bulwark:sector_distributor",
+    "create_bulwark:field_architect_table",
+    "create_bulwark:lightning_collector",
+    "create_bulwark:overcharge_coil",
+    "create_bulwark:field_analyzer",
+    "create_bulwark:shield_generator_part",
+    "create_bulwark:mooring_coupler",
+    "create_bulwark:ward_plate",
+    "create_bulwark:service_meter",
+    "create_bulwark:reactor_field_coupling"
+  ]
+}

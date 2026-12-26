@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../../../../../docs/schema/pattern.schema.json",
+  "schema": 1,
+  "base_opacity": 0.14,
+  "layers": [
+    {
+      "type": "create_bulwark:brick_plates",
+      "color": "#879398",
+      "cell_size": 1.9,
+      "line_width": 0.066,
+      "opacity": 0.42,
+      "blend": "alpha",
+      "emissive": 0.31
+    },
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "color": "#BB9663",
+      "power": 4.4,
+      "opacity": 0.4
+    },
+    {
+      "type": "create_bulwark:grid",
+      "id": "damage",
+      "color": "integrity",
+      "cell_size": 0.95,
+      "line_width": 0.052,
+      "opacity": "max(0, 0.5 - integrity_pct) * 0.75",
+      "visible_when": "integrity_pct < 0.5"
+    }
+  ],
+  "ramps": {
+    "integrity": [
+      [
+        1.0,
+        "#5FD3FF"
+      ],
+      [
+        0.5,
+        "#F2C14E"
+      ],
+      [
+        0.25,
+        "#FF7A2F"
+      ],
+      [
+        0.0,
+        "#FF2D2D"
+      ]
+    ]
+  }
+}

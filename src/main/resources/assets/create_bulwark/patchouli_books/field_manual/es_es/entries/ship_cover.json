@@ -1,0 +1,16 @@
+{
+  "name": "Escudos en naves",
+  "icon": "minecraft:compass",
+  "category": "create_bulwark:shapes",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "En una nave ensamblada la $(thing)Cúpula$() deja abierta la base y la $(thing)Burbuja$() cubre todos los lados. Ambas se ajustan a la estructura. Sin tarjeta, la nave usa $(thing)Piel de casco$(). En tierra se usa Cúpula."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La Piel de casco sigue los bloques exteriores. Ruedas, herramientas y piezas expuestas pueden sobresalir. Revisa el puente, las puertas y las piezas móviles tras reconstruir. El margen para Cúpula y Burbuja no desplaza la piel."
+    }
+  ]
+}

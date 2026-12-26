@@ -1,0 +1,25 @@
+{
+  "name": "Signal Interface",
+  "icon": "create_bulwark:signal_interface",
+  "category": "create_bulwark:modules",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:signal_interface",
+      "text": "Redstone into the $(item)Signal Interface$() gives the field one $(thing)command$(); a comparator on it reads one of the field's $(thing)values$(). As it comes: a signal is standby, and the comparator reads the integrity."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The two $(thing)dials$() on its sides change that. Left: what the signal does (standby, enable, size, strength, open a side, strengthen a side, protocol...). Right: what the comparator reads (integrity, energy, heat, hostile near, time to the fall...). They are the same channels as on a $(l:create_bulwark:field_link)Field Link$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sneak-use with an empty hand for $(thing)pulse mode$(). Then each press of a button turns the command on or off, and empty-hand use does too. For standby, its latch takes the place of the generator's constant redstone signal."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A field obeys an Interface or a Link only while the player who set it up may change the field. One pasted with a schematic needs one use by somebody allowed. Cut off from its generator, it commands nothing and its comparator reads 0."
+    }
+  ]
+}

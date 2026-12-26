@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ETE",
+    "RPR",
+    "ICI"
+  ],
+  "key": {
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "T": {
+      "item": "create:stressometer"
+    },
+    "R": {
+      "item": "create_bulwark:resonant_brass_ingot"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:field_reactor_console",
+    "count": 1
+  }
+}

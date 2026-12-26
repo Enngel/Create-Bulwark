@@ -1,0 +1,281 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/reactor_casing.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/reactor_casing",
+    "particle": "create_bulwark:block/machine/reactor_casing"
+  },
+  "elements": [
+    {
+      "name": "hs__rim",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        3,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.75,
+            7.25,
+            3.75,
+            7.625
+          ],
+          "texture": "#0",
+          "cullface": "north"
+        },
+        "up": {
+          "uv": [
+            13.625,
+            0.125,
+            15.625,
+            2.125
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "hs__dome",
+      "from": [
+        0,
+        3,
+        3
+      ],
+      "to": [
+        16,
+        6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            7.25,
+            6,
+            7.625
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            12.375,
+            2.375,
+            14.375,
+            4
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "hs__crown",
+      "from": [
+        0,
+        6,
+        8
+      ],
+      "to": [
+        16,
+        9,
+        16
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.75,
+            7.25,
+            3.75,
+            7.625
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            7.625,
+            4.625,
+            9.625,
+            5.625
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "hs__hatch",
+      "from": [
+        5,
+        3,
+        1
+      ],
+      "to": [
+        11,
+        7,
+        5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13.5,
+            6.375,
+            14.25,
+            6.875
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            1,
+            7.25,
+            1.5,
+            7.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            1,
+            7.25,
+            1.5,
+            7.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.5,
+            6.375,
+            15.25,
+            6.875
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "hs__hatch_bolt_l",
+      "from": [
+        6,
+        7,
+        2
+      ],
+      "to": [
+        7,
+        8,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13.125,
+            8.625,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            13.125,
+            8.625,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            13.125,
+            8.625,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            13.125,
+            8.625,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            8.625,
+            13.625,
+            8.75
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "hs__hatch_bolt_r",
+      "from": [
+        9,
+        7,
+        2
+      ],
+      "to": [
+        10,
+        8,
+        3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13.125,
+            8.625,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            13.125,
+            8.625,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            13.125,
+            8.625,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            13.125,
+            8.625,
+            13.25,
+            8.75
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.5,
+            8.625,
+            13.625,
+            8.75
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

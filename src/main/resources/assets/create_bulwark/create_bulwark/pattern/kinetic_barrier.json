@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../../../../docs/schema/pattern.schema.json",
+  "schema": 1,
+  "base_opacity": 0.08,
+  "layers": [
+    {
+      "type": "create_bulwark:fill",
+      "id": "film",
+      "color": "#355D82",
+      "blend": "alpha",
+      "opacity": 0.085,
+      "emissive": 0.6
+    },
+    {
+      "type": "create_bulwark:bands",
+      "id": "flow",
+      "color": "#82AFCA",
+      "mapping": "axial",
+      "count": 1,
+      "cell_size": 0.72,
+      "line_width": 0.06,
+      "opacity": 0.19,
+      "scroll": [
+        0,
+        -0.42
+      ]
+    },
+    {
+      "type": "create_bulwark:noise_flow",
+      "id": "streaks",
+      "color": "#7AABC3",
+      "cell_size": 2.2,
+      "octaves": 2,
+      "opacity": 0.085,
+      "scroll": [
+        0.13,
+        0.035
+      ]
+    },
+    {
+      "type": "create_bulwark:fresnel_rim",
+      "id": "rim",
+      "color": "#A9D4FF",
+      "power": 3.8,
+      "opacity": 0.37
+    }
+  ],
+  "lod": [
+    {
+      "distance": 64,
+      "drop": [
+        "streaks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Mesa del arquitecto de campo",
+  "icon": "create_bulwark:field_architect_table",
+  "category": "create_bulwark:shapes",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_architect_table",
+      "text": "La $(item)Mesa del arquitecto de campo$() edita su campo con botones y deslizadores. $(thing)Aspecto$(): estilo, color, intensidad, velocidad, escala de textura (solo aspecto). $(thing)Forma$(): radio, tamaño y fuerza del escudo (el tipo de escudo lo da la tarjeta de la Lente de forma). $(thing)Paso$() y $(thing)Lados$(): mira las páginas siguientes. Conéctala al Bus de campo; sola te dice cómo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Activa $(thing)En vivo$() para ver cada cambio en el campo real al momento. Todo lo que aplicas lo guarda el propio campo (en su Generador de escudo), así que añadir o quitar módulos nunca lo pierde. El aspecto funciona con o sin Proyector de patrones."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pestaña $(thing)Lados$(): abre a propósito cualquier lado del campo (el de abajo para aterrizar una nave, uno como puerta), mira lo que le queda a cada lado y lee los $(thing)últimos golpes$(): qué golpeó el campo, con cuánta fuerza y si pasó. Un botón de lado actúa al momento, como una palanca."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "En $(thing)Resumen$(), abre $(thing)Acceso al campo$(). Como dueño, invita por nombre a un jugador en línea. Podrá editar este campo e intercambiar tarjetas. Pulsa $(thing)Revocar$() para retirarle el permiso, aunque esté desconectado. Cada dueño gestiona su propia lista."
+    }
+  ]
+}

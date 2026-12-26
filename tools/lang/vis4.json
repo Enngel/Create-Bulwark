@@ -1,0 +1,10 @@
+{
+  "en_us": {
+    "style.create_bulwark.deflector_screen": "Deflector Screen",
+    "style.create_bulwark.kinetic_barrier": "Kinetic Barrier"
+  },
+  "es_es": {
+    "style.create_bulwark.deflector_screen": "Pantalla deflectora",
+    "style.create_bulwark.kinetic_barrier": "Barrera cinética"
+  }
+}

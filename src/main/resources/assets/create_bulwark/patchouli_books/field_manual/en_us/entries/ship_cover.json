@@ -1,0 +1,16 @@
+{
+  "name": "Shields on ships",
+  "icon": "minecraft:compass",
+  "category": "create_bulwark:shapes",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "On an assembled ship, $(thing)Dome$() leaves the underside open and $(thing)Bubble$() covers all sides. Both fit the measured structure. With no card the ship uses $(thing)Hull Skin$(). On the ground the default is Dome."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hull Skin follows exterior blocks. Wheels, tools and exposed fittings may extend outside it. Check the bridge, doors and working parts after rebuilding. The hull margin for a fitted Dome or Bubble does not move this skin."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "items": [
+    "create:rose_quartz",
+    "create_compressed:rose_quartz"
+  ],
+  "integrity": 1.0,
+  "regen": 1.1
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Enlace de campo",
+  "icon": "create_bulwark:field_link",
+  "category": "create_bulwark:control",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_link",
+      "text": "El $(item)enlace de campo$() se une al bus como cualquier módulo y lleva delante las dos $(thing)ranuras de frecuencia$() de Create: pon dos objetos, igual que en un enlace de redstone. El dial de debajo elige qué $(thing)lleva$() el enlace."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La primera fila del dial $(thing)escucha$(): espera, activar (el campo solo funciona con señal), tamaño, estilo, tipo de escudo y fuerza (0 = lo del campo), modo aterrizaje, abrir un lado, reforzar un lado 3 s (1-6) y protocolo de operación (0 = el del campo, 1-5)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La segunda fila $(thing)envía$(): integridad, activo, forzado, crítico, colapsado, un pulso por impacto, temperatura, sobrecalentamiento, Pulso, energía guardada, falta de energía, hostiles, lados abiertos y el más débil, la ventaja en acción, celdas llenas y el tiempo hasta la caída (15 = en 10 s). Las gafas muestran el rango."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cabina: un botón de mando en Activar levanta el escudo; una palanca analógica en Tamaño lo agranda; un enlace que envía $(thing)Tiempo hasta la caída$() enciende una alarma en cualquier parte de la nave.$(br2)Un enlace roto, separado o en un chunk sin cargar deja de ordenar: la espera termina, y sin el enlace Activar el campo queda $(thing)encendido$()."
+    }
+  ]
+}

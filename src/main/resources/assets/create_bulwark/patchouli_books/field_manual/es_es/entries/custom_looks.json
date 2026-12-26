@@ -1,0 +1,16 @@
+{
+  "name": "Aspectos propios",
+  "icon": "create_bulwark:style_card",
+  "category": "create_bulwark:control",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Tus propios aspectos$(): abre la $(item)Mesa del arquitecto de campo$(), pestaña $(thing)Aspecto$(). Elige color, intensidad, velocidad y escala de textura (solo aspecto; el tamaño del escudo está en la pestaña Forma); también el estilo, salvo que lo dé la tarjeta de un $(item)Proyector de patrones$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Compartir un aspecto$(): en la pestaña Aspecto de la mesa, $(thing)Copiar código$() da un código; $(thing)Pégalo$() en otra mesa, o pásaselo a un amigo, para tener el mismo campo. Los modpacks pueden añadir estilos propios: salen junto a los de serie."
+    }
+  ]
+}

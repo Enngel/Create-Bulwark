@@ -1,0 +1,34 @@
+{
+  "en_us": {
+    "create_bulwark.goggles.selfcheck_failed": "Bulwark: a compatibility check failed at start-up, so some features are off. See the server log",
+    "create_bulwark.generator.title": "Shield Generator",
+    "create_bulwark.generator.title_class": "%s Shield Generator",
+    "create_bulwark.generator.waiting": "Waiting for the field's status...",
+    "create_bulwark.generator.integrity": "Integrity",
+    "create_bulwark.generator.energy": "Energy store",
+    "create_bulwark.generator.upkeep": "Upkeep: %s FE/t",
+    "create_bulwark.generator.intake": "Intake: %s FE/t",
+    "create_bulwark.generator.off": "Off: give it a redstone signal",
+    "create_bulwark.generator.fuel_empty": "Fuel: empty",
+    "create_bulwark.generator.fuel": "Fuel: %s x%s",
+    "create_bulwark.generator.burning": "In the fire: %s FE",
+    "create_bulwark.generator.help": "Right-click the generator with furnace fuel to load it, or feed it with a funnel or a hopper. FE goes in through any face. A redstone signal switches it on.",
+    "create_bulwark.goggles.body_intake": "Body intake: up to %s FE/t; Energy Ports add more"
+  },
+  "es_es": {
+    "create_bulwark.goggles.selfcheck_failed": "Bulwark: una comprobación de compatibilidad falló al arrancar, así que algunas funciones están apagadas. Mira el registro del servidor",
+    "create_bulwark.generator.title": "Generador de escudo",
+    "create_bulwark.generator.title_class": "Generador de escudo: %s",
+    "create_bulwark.generator.waiting": "Esperando el estado del campo...",
+    "create_bulwark.generator.integrity": "Integridad",
+    "create_bulwark.generator.energy": "Reserva de energía",
+    "create_bulwark.generator.upkeep": "Mantenimiento: %s FE/t",
+    "create_bulwark.generator.intake": "Entrada: %s FE/t",
+    "create_bulwark.generator.off": "Apagado: dale una señal de redstone",
+    "create_bulwark.generator.fuel_empty": "Combustible: vacío",
+    "create_bulwark.generator.fuel": "Combustible: %s x%s",
+    "create_bulwark.generator.burning": "En el fuego: %s FE",
+    "create_bulwark.generator.help": "Haz clic derecho en el generador con combustible de horno para cargarlo, o aliméntalo con un embudo o una tolva. El FE entra por cualquier cara. Una señal de redstone lo enciende.",
+    "create_bulwark.goggles.body_intake": "Entrada del cuerpo: hasta %s FE/t; los Puertos de energía añaden más"
+  }
+}

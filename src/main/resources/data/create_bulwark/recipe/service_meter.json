@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PCP",
+    "BKB",
+    "PRP"
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "tag": "c:plates/copper"
+    },
+    "B": {
+      "item": "create:electron_tube"
+    },
+    "K": {
+      "item": "minecraft:clock"
+    },
+    "R": {
+      "item": "create_bulwark:field_bus"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:service_meter",
+    "count": 1
+  }
+}

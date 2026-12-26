@@ -1,0 +1,20 @@
+{
+  "name": "Operating protocols",
+  "icon": "create_bulwark:field_architect_table",
+  "category": "create_bulwark:control",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A protocol says how a field spends itself. Choose one in the $(item)Field Architect's Table$(), next to the tuning. A change takes 5 seconds. Until it ends, the field has the worse side of both protocols.$(br2)$(thing)Balanced$(): no change."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Conservation$(): upkeep x0.6, but hits cost x1.2 and healing is slower.$(br2)$(thing)Fortify$(): hits cost x0.75, but upkeep x1.6 and very slow healing.$(br2)$(thing)Recovery$(): heals twice as fast after 3 seconds without a hit. Hits cost x1.25."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Automatic$(): fortifies when the field is hit, recovers 10 seconds after the last hit and saves energy after a minute of peace. It needs an $(item)Field Impact Sensor$() on the $(item)Field Bus$() to notice hits, and adds 10% to the upkeep. The goggles show the protocol in use."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+hud off
+wait 40
+chat READY
+hear LOOK
+field 8 -60 8 status=(ONLINE|STRAINED|CRITICAL)/[1-9].* be=true .*drawn=true
+snap beta_up
+chat SEEN
+hear TABLE
+use 9 -60 9 south
+wait 20
+screen
+snap beta_table
+close
+wait 5
+chat TRIED
+hear DOWN
+field 8 -60 8 status=LOCKOUT/0
+snap beta_down
+chat SEEN
+wait 40

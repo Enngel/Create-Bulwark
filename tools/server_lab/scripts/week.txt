@@ -1,0 +1,13 @@
+wait 5
+forceload add 0 0
+bwprobe life
+tick sprint 24000
+until 300 Sprint completed
+bwprobe books
+until 30 PROBE life books
+tick sprint 600000
+until 1200 Sprint completed
+bwprobe books
+until 30 PROBE life books balance
+save-all flush
+until 60 Saved the game

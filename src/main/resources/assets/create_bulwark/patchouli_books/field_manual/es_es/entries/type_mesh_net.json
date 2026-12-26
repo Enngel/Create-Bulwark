@@ -1,0 +1,13 @@
+{
+  "name": "Red de malla",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): todo lo que queda dentro.$(br2)$(2)+ Muy barata y fría; detiene proyectiles pesados y explosiones$()$(br2)$(4)- Los proyectiles ligeros (12 de daño o menos: flechas, balas) pasan sin más$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

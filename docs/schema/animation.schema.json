@@ -1,0 +1,126 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Create: Bulwark animation",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "crossfade": {
+      "type": "integer"
+    },
+    "states": {
+      "type": "object",
+      "propertyNames": {
+        "enum": [
+          "spool_up",
+          "idle",
+          "strained",
+          "critical",
+          "overheat",
+          "collapse",
+          "lockout",
+          "cold_start",
+          "shutdown",
+          "standby"
+        ]
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "duration": {
+            "type": "integer"
+          },
+          "loop": {
+            "type": "boolean"
+          },
+          "probability": {
+            "type": "number"
+          },
+          "tracks": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 3,
+                "items": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "enum": [
+                      "linear",
+                      "step",
+                      "ease_in_sine",
+                      "ease_in_quad",
+                      "ease_in_cubic",
+                      "ease_in_expo",
+                      "ease_in_back",
+                      "ease_in_elastic",
+                      "ease_in_bounce",
+                      "ease_out_sine",
+                      "ease_out_quad",
+                      "ease_out_cubic",
+                      "ease_out_expo",
+                      "ease_out_back",
+                      "ease_out_elastic",
+                      "ease_out_bounce",
+                      "ease_in_out_sine",
+                      "ease_in_out_quad",
+                      "ease_in_out_cubic",
+                      "ease_in_out_expo",
+                      "ease_in_out_back",
+                      "ease_in_out_elastic",
+                      "ease_in_out_bounce"
+                    ]
+                  }
+                ]
+              }
+            },
+            "description": "opacity, scale, emissive, sweep, noise_amplitude, or layer:<index|id>.opacity|speed|scale"
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "at": {
+                  "type": "integer"
+                },
+                "sound": {
+                  "type": "string"
+                },
+                "volume": {
+                  "type": "number"
+                },
+                "pitch": {
+                  "type": "number"
+                },
+                "particles": {
+                  "type": "string"
+                },
+                "count": {
+                  "type": "integer"
+                },
+                "where": {
+                  "enum": [
+                    "core",
+                    "surface_random"
+                  ]
+                },
+                "reaction": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

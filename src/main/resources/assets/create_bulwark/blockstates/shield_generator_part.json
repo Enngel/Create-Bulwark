@@ -1,0 +1,112 @@
+{
+  "variants": {
+    "facing=down,wing=0": {
+      "model": "create_bulwark:block/shield_generator_part"
+    },
+    "facing=down,wing=1": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing"
+    },
+    "facing=down,wing=2": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 90
+    },
+    "facing=down,wing=3": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 180
+    },
+    "facing=down,wing=4": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 270
+    },
+    "facing=up,wing=0": {
+      "model": "create_bulwark:block/shield_generator_part"
+    },
+    "facing=up,wing=1": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing"
+    },
+    "facing=up,wing=2": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 90
+    },
+    "facing=up,wing=3": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 180
+    },
+    "facing=up,wing=4": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 270
+    },
+    "facing=north,wing=0": {
+      "model": "create_bulwark:block/shield_generator_part"
+    },
+    "facing=north,wing=1": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing"
+    },
+    "facing=north,wing=2": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 90
+    },
+    "facing=north,wing=3": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 180
+    },
+    "facing=north,wing=4": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 270
+    },
+    "facing=south,wing=0": {
+      "model": "create_bulwark:block/shield_generator_part"
+    },
+    "facing=south,wing=1": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing"
+    },
+    "facing=south,wing=2": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 90
+    },
+    "facing=south,wing=3": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 180
+    },
+    "facing=south,wing=4": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 270
+    },
+    "facing=west,wing=0": {
+      "model": "create_bulwark:block/shield_generator_part"
+    },
+    "facing=west,wing=1": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing"
+    },
+    "facing=west,wing=2": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 90
+    },
+    "facing=west,wing=3": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 180
+    },
+    "facing=west,wing=4": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 270
+    },
+    "facing=east,wing=0": {
+      "model": "create_bulwark:block/shield_generator_part"
+    },
+    "facing=east,wing=1": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing"
+    },
+    "facing=east,wing=2": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 90
+    },
+    "facing=east,wing=3": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 180
+    },
+    "facing=east,wing=4": {
+      "model": "create_bulwark:block/gigantic_shield_generator_wing",
+      "y": 270
+    }
+  }
+}

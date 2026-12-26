@@ -1,0 +1,20 @@
+{
+  "name": "Protocolos de operación",
+  "icon": "create_bulwark:field_architect_table",
+  "category": "create_bulwark:control",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Un protocolo dice cómo se gasta un campo. Elige uno en la $(item)Mesa del arquitecto de campo$(), junto al ajuste. El cambio tarda 5 segundos. Hasta que termina, el campo tiene lo peor de los dos.$(br2)$(thing)Equilibrado$(): sin cambios."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Ahorro$(): mantenimiento x0,6, pero los impactos cuestan x1,2 y se regenera más despacio.$(br2)$(thing)Fortificar$(): los impactos cuestan x0,75, pero mantenimiento x1,6 y regeneración muy lenta.$(br2)$(thing)Recuperación$(): se regenera el doble de rápido tras 3 segundos sin impactos. Los impactos cuestan x1,25."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Automático$(): fortifica cuando recibe impactos, se recupera 10 segundos después del último y ahorra tras un minuto de paz. Necesita un $(item)Sensor de impactos del campo$() en el $(item)Bus de campo$() y sube el mantenimiento un 10 %. Las gafas muestran el protocolo en uso."
+    }
+  ]
+}

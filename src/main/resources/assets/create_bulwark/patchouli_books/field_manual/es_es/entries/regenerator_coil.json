@@ -1,0 +1,13 @@
+{
+  "name": "Bobina regeneradora",
+  "icon": "create_bulwark:regenerator_coil",
+  "category": "create_bulwark:modules",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:regenerator_coil",
+      "text": "Acelera la regeneración (hasta 4 bobinas). Empieza 3 s después del último impacto, es más rápida a media integridad y cuesta 2 FC por punto por defecto. La regeneración compite con disparos y empujes por el pulso."
+    }
+  ]
+}

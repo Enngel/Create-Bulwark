@@ -1,0 +1,78 @@
+wait 40
+chat READY
+hear PLACE
+slot 0
+use 8 -61 8 up
+wait 20
+chat PLACED
+hear OPEN
+use 8 -60 8 up
+wait 20
+screen
+snap generator
+close
+use 11 -60 9 up
+wait 30
+screen
+snap table_overview
+press Layout
+wait 5
+snap table_overview2
+press Layout
+wait 5
+snap table_overview3
+press Look
+wait 5
+snap table_look
+press Shape
+wait 5
+snap table_shape
+press Passage
+wait 15
+snap table_passage
+press Sides
+wait 15
+snap table_sides
+press Overview
+wait 5
+press Field access
+wait 15
+screen
+snap table_trust
+close
+wait 5
+close
+use 12 -60 9 up
+wait 30
+screen
+snap analyzer
+press Advanced
+wait 15
+snap analyzer_advanced
+close
+use 13 -60 9 up
+wait 15
+screen
+snap distributor
+close
+use 14 -60 9 up
+wait 15
+screen
+snap projector
+close
+use 9 -60 14 up
+wait 15
+screen
+snap anchor
+close
+use 15 -60 9 south
+use 16 -60 9 south
+use 17 -60 9 south
+wait 10
+screen
+inventory
+wait 10
+snap inventory
+close
+chat DONE
+wait 20

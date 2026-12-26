@@ -1,0 +1,64 @@
+{
+  "name": "Dome",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): top and sides, open underneath.$(br2)$(2)+ The standard: top and sides, average cost$()$(br2)$(4)- Open underneath (tunnels, mines, shots from below); the rim takes x1.25$()"
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perks",
+      "text": "$(thing)Perk cards$(): one at a time. Right-click the $(item)Shape Lens$() with the card, or use its screen.$(br2)What a card saves or does costs $(thing)Pulse$(). Without Pulse the shield still holds, but the card stops helping. Its weaknesses always count.$(br2)The goggles name the card and show how strongly it works."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_rim_bracing",
+      "title": "Rim Bracing",
+      "text": "One hit on the rim can't take more than 8% of the shield, and rim hits cost x0.8. Each softened hit costs Pulse."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_blast_skirt",
+      "title": "Blast Skirt",
+      "text": "Explosions outside can't dig under the edge: the ground is safe 3 blocks down. Blasts cost x0.7 and shrapnel x0.8, paid in Pulse. Solid shots hit x1.1."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_sentry_light",
+      "title": "Sentry Light",
+      "text": "Monsters within 12 blocks glow through walls, and so do strangers who get inside. Uses Pulse only while it lights someone. Energy hits x1.15."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_hearth",
+      "title": "Hearth",
+      "text": "After 10 seconds without a hit, it slowly heals your side, its pets and villagers inside. Each half heart costs Pulse. Piercing shots hit x1.15."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_second_dawn",
+      "title": "Second Dawn",
+      "text": "After a collapse the shield returns in half the time. Needs a quarter of the Pulse store and works once every 10 minutes. Solid shots hit x1.1."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_0",
+      "recipe": "create_bulwark:perk_card_rim_bracing",
+      "recipe2": "create_bulwark:perk_card_blast_skirt"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_1",
+      "recipe": "create_bulwark:perk_card_sentry_light",
+      "recipe2": "create_bulwark:perk_card_hearth"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_2",
+      "recipe": "create_bulwark:perk_card_second_dawn"
+    }
+  ]
+}

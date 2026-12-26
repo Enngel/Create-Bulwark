@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "style_opacity": 0.5,
+  "rim_sharpen": 2.6,
+  "description": "Rounded box: framed planar panels, a silhouette line on the edges and bright corners (the weak zone); assembles corners first, then the faces.",
+  "reveal": {
+    "coord": "zone",
+    "duration": 24,
+    "invert": true,
+    "ease": "ease_in_out_cubic"
+  },
+  "layers": [
+    {
+      "type": "create_bulwark:grid",
+      "id": "panels",
+      "color": "#A8BDC3",
+      "cell_size": 2.6,
+      "line_width": 0.042,
+      "opacity": 0.2,
+      "emissive": 0.83
+    },
+    {
+      "type": "create_bulwark:fill",
+      "id": "corners",
+      "color": "style",
+      "blend": "additive",
+      "opacity": "0.05 + 0.13 * (1 - integrity_pct)",
+      "mask": "zone",
+      "mask_min": 0.45,
+      "mask_max": 0.98
+    },
+    {
+      "type": "create_bulwark:fill",
+      "id": "weak_zone",
+      "color": "#FFC46B",
+      "blend": "additive",
+      "mask": "zone",
+      "mask_min": 0.15,
+      "mask_max": 0.9,
+      "opacity": "0.03 + 0.3 * (1 - integrity_pct)",
+      "emissive": 0.9,
+      "pulse": {
+        "speed": 0.35,
+        "amplitude": 0.15
+      }
+    }
+  ],
+  "edge": {
+    "color": "style",
+    "opacity": 0.85,
+    "ground": 0.9,
+    "emissive": 1.0
+  },
+  "weak_zone": {
+    "flare": 2.0
+  },
+  "reactions": [
+    {
+      "on": "weak_zone_hit",
+      "effects": [
+        {
+          "type": "hex_flash",
+          "radius": 2.4,
+          "color": "#FFC46B",
+          "duration": 8,
+          "intensity": 1.6
+        },
+        {
+          "type": "ripple",
+          "radius": 3.84,
+          "speed": 9,
+          "thickness": 0.5,
+          "color": "#FFC46B",
+          "duration": 12,
+          "intensity": 1.1
+        }
+      ]
+    },
+    {
+      "on": "recharge_start",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "zone",
+          "duration": 26,
+          "width": 0.09,
+          "color": "#D8FFF0",
+          "intensity": 0.75,
+          "reverse": true
+        }
+      ]
+    },
+    {
+      "on": "recharge_full",
+      "effects": [
+        {
+          "type": "coord_wave",
+          "coord": "zone",
+          "duration": 12,
+          "width": 0.16,
+          "color": "#FFFFFF",
+          "intensity": 0.55
+        }
+      ]
+    }
+  ]
+}

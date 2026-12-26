@@ -1,0 +1,13 @@
+{
+  "name": "Capsule",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): everything inside.$(br2)$(2)+ Full cover for long ships with much less shell than a bubble$()$(br2)$(4)- The round ends take x1.3: fire along the ship's length hurts$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

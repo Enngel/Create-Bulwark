@@ -1,0 +1,64 @@
+{
+  "name": "Burbuja",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$() todo lo que queda dentro. Su gran superficie requiere más energía para mantenerse.$(br2)Instala una $(item)tarjeta de Rebote$() en la Lente de forma para devolver disparos bloqueados a cambio de Pulso. Con Rebote, los láseres hacen un 50 % más de daño y la energía un 30 % más."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perks",
+      "text": "$(thing)Tarjetas de ventaja$(): una cada vez. Haz clic derecho en la $(item)Lente de forma$() con la tarjeta, o usa su pantalla.$(br2)Lo que una tarjeta ahorra o hace cuesta $(thing)Pulso$(). Sin Pulso el escudo aguanta, pero la tarjeta deja de ayudar. Sus debilidades siempre cuentan.$(br2)Las gafas dicen qué tarjeta hay y con cuánta fuerza actúa."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_rebound",
+      "title": "Rebote",
+      "text": "Los disparos bloqueados vuelven a quien los disparó. Cada uno cuesta Pulso, más los pesados. Los láseres pegan x1,5 y la energía x1,3."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_thermal_lining",
+      "title": "Forro térmico",
+      "text": "Los láseres cuestan x0,6 y la energía x0,8, y esos impactos no calientan las bobinas. Cada impacto suavizado cuesta Pulso. Las explosiones pegan x1,15."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_elastic_shell",
+      "title": "Capa elástica",
+      "text": "La mitad de cada impacto se paga durante los 6 segundos siguientes, para que el escudo pueda recuperarse entretanto. La deuda siempre se paga, aunque tumbe el escudo. Cuesta Pulso. Los proyectiles perforantes pegan x1,2."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_resonant_memory",
+      "title": "Memoria resonante",
+      "text": "Cada impacto repetido del mismo tipo cuesta un 7 % menos, hasta un 42 % menos. Un tipo de ataque nuevo cuesta x1,1 y empieza de cero. Lo olvida a los 10 segundos. Cuesta Pulso."
+    },
+    {
+      "type": "patchouli:text",
+      "anchor": "perk_feather_field",
+      "title": "Campo pluma",
+      "text": "Tu bando, sus mascotas y los aldeanos no reciben daño por caída dentro. Cada aterrizaje cuesta Pulso según la altura. Los choques pegan x1,25."
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_0",
+      "recipe": "create_bulwark:perk_card_rebound",
+      "recipe2": "create_bulwark:perk_card_thermal_lining"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_1",
+      "recipe": "create_bulwark:perk_card_elastic_shell",
+      "recipe2": "create_bulwark:perk_card_resonant_memory"
+    },
+    {
+      "type": "patchouli:crafting",
+      "anchor": "perk_recipe_2",
+      "recipe": "create_bulwark:perk_card_feather_field"
+    }
+  ]
+}

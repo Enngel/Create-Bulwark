@@ -1,0 +1,13 @@
+{
+  "name": "Field Dynamo",
+  "icon": "create_bulwark:field_dynamo",
+  "category": "create_bulwark:modules",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_dynamo",
+      "text": "Turns rotation into $(thing)Pulse$() (FC): 0.5 FC/t per RPM (10 FC/s per RPM), using 8 SU of stress per RPM. Below 32 RPM, or overstressed, it stops. Pulse powers outbound shots, Bubble's Rebound, pushes and regeneration."
+    }
+  ]
+}

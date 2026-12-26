@@ -1,0 +1,44 @@
+{
+  "name": "Energía del campo",
+  "icon": "minecraft:redstone",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)FE$() paga únicamente el mantenimiento continuo del campo y la quema propia del generador. Con la escala predeterminada, una cúpula de radio 8 a x1 necesita unos 199 FE/t (~3.990 FE/s o ~239.000 FE/min) de mantenimiento Bulwark, más unos 126 FE/t del generador base a calor máximo. Las gafas muestran el total actual usando la última quema base medida."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las gafas muestran un $(thing)consumo$() (mantener el campo + la quema del generador) frente a una $(thing)entrada$() (todas las fuentes: generador, Bus de campo, Puertos de energía), el balance y cuánto dura el almacén de FE. El almacén guarda 30 segundos del consumo completo del campo; bajar un ajuste nunca borra FE guardada."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Si falta FE$() (Mesa del arquitecto, pestaña Forma): $(thing)debilitar$() baja la fuerza hasta que el consumo cabe en la entrada (por defecto), $(thing)encoger$() hace más pequeño un escudo en el suelo, $(thing)soltar lados$() abre un lado tras otro, $(thing)aguantar$() mantiene la fuerza hasta vaciar el almacén y entonces el campo cae. Un aviso en pantalla te lo dice antes."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La espera cuesta un 5 % del mantenimiento normal; reactivar cuesta 10 segundos de mantenimiento. $(thing)Prioridad del pulso$(): equilibrada, primero regenerar (disparos, reflejos y empujes dejan el último 30 % del pulso para curar) o primero defender (la curación se lo deja a ellos)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "El $(thing)pulso$() (FC) paga acciones: tus disparos que salen del campo (según su daño: 5 % de la capacidad por un proyectil HE, menos los ligeros), el Rebote de la Burbuja (unos 15 % para HE de referencia y 34 % para AP), empujes y regeneración. La capacidad es 2.000 FC en el núcleo más 20.000 por Condensador de volante. Todo compite por el mismo almacén."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cada disparo saliente y reflejo pagado también genera calor. Las Aletas de radiador y sus caras al aire son esenciales para disparar de forma sostenida. La resonancia aumenta la integridad hasta un 75 % mientras el pulso esté al 25 % o más; se apaga por debajo del 20 % para evitar cambios rápidos."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La $(thing)opacidad$() es solo visual: no añade integridad, resistencia al daño ni consumo de FE. Usa Fuerza del escudo para potencia y el tipo de escudo para sus roles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los escudos son equipo de $(thing)final de partida$(): con la energía de mitad de partida mantienes uno pequeño, o uno normal solo durante un combate tirando de un acumulador. Tener uno fuerte o grande siempre encendido pide una central grande."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Un Generador de escudos $(thing)sin$() módulos Bulwark es más débil y también necesita FE: se apaga cuando le falta y no puede sostener campos muy grandes. Conecta módulos para tener toda la fuerza."
+    }
+  ]
+}

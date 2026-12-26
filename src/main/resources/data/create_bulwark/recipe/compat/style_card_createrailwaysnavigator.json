@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "createrailwaysnavigator"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create_bulwark:style_card"
+    },
+    {
+      "item": "createrailwaysnavigator:navigator"
+    }
+  ],
+  "result": {
+    "id": "create_bulwark:style_card",
+    "count": 1,
+    "components": {
+      "create_bulwark:style": "create_bulwark:glass_bubble"
+    }
+  }
+}

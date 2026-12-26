@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Create: Bulwark style",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "description": "Lang key shown on cards and in the Style Tuner"
+    },
+    "pattern": {
+      "type": "string"
+    },
+    "animation": {
+      "type": "string"
+    },
+    "reactions": {
+      "type": "string"
+    },
+    "card_color": {
+      "type": "string"
+    },
+    "extends": {
+      "type": "string",
+      "description": "Inherit missing parts from this style"
+    }
+  }
+}

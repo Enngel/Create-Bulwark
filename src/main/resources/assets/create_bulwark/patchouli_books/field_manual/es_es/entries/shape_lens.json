@@ -1,0 +1,21 @@
+{
+  "name": "Lente de forma",
+  "icon": "create_bulwark:shape_lens",
+  "category": "create_bulwark:shapes",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:shape_lens",
+      "text": "Pon una $(item)Lente de forma$() con una $(item)Tarjeta de forma$() en el Bus de campo para darle al campo su $(thing)tipo de escudo$(): la tarjeta fija el tipo. Sin lente con tarjeta no se puede cambiar el tipo. Agachado + clic derecho saca la tarjeta."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los tres tipos de escudo rodean lo que protegen, así que la lente no tiene dirección que ajustar. Sin lente, el generador mantiene su cúpula, o su envolvente en una nave."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ningún tipo es el mejor en todo. Las gafas sobre la lente o el generador muestran el tipo, qué protege y, en naves, cuánto de la nave cubre. Agáchate con las gafas para ver las cifras."
+    }
+  ]
+}

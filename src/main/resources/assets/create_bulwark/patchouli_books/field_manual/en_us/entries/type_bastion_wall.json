@@ -1,0 +1,13 @@
+{
+  "name": "Bastion Wall",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): one side (where the lens points). Ground only.$(br2)$(2)+ A tall flat wall where the lens points: very strong and very cheap$()$(br2)$(4)- One side only: anything from the flanks, behind or above goes around it; edges take x1.3. Ground only (it needs a fixed footing)$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

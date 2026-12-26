@@ -1,0 +1,23 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "create_bulwark:spent_resonant_rod"
+    }
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "count": 6,
+      "id": "create:brass_nugget"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:amethyst_shard"
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:obsidian"
+    }
+  ]
+}

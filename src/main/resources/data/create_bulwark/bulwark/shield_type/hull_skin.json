@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "order": 3,
+  "coverage": "full",
+  "shape": {
+    "ground": "none",
+    "ship": "hull",
+    "pad": 0
+  },
+  "modifiers": {
+    "integrity": 0.85,
+    "sustain": 0.5,
+    "spool": 0.8
+  },
+  "resist": {
+    "create_bulwark:explosive": 1.25
+  },
+  "style": "create_bulwark:deflector_screen",
+  "perks": [
+    {
+      "id": "create_bulwark:blast_baffles",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:explosive": 0.7,
+        "create_bulwark:kinetic": 1.1,
+        "create_bulwark:piercing": 1.1
+      },
+      "ability": "chain_blast",
+      "params": {
+        "share": 0.5,
+        "window": 2
+      }
+    },
+    {
+      "id": "create_bulwark:ram_plating",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:kinetic": 0.7,
+        "create_bulwark:impact": 0.7,
+        "create_bulwark:thermal": 1.2
+      },
+      "ability": "ram_energy",
+      "params": {
+        "fe_share": 0.5,
+        "brace": 0.75,
+        "hold": 6,
+        "knock": 5
+      }
+    },
+    {
+      "id": "create_bulwark:slipstream",
+      "cost": 1.0,
+      "ability": "slipstream",
+      "params": {
+        "max": 0.4,
+        "from": 4,
+        "full": 20,
+        "still": 1.1
+      }
+    },
+    {
+      "id": "create_bulwark:dock_crew",
+      "cost": 2.0,
+      "ability": "dock",
+      "params": {
+        "boost": 2,
+        "wait": 5,
+        "moving": 0.75
+      }
+    },
+    {
+      "id": "create_bulwark:silent_running",
+      "cost": 1.0,
+      "resist": {
+        "create_bulwark:explosive": 1.15
+      },
+      "ability": "silent",
+      "params": {
+        "reveal": 10,
+        "upkeep": 40,
+        "notice": 0.5
+      }
+    }
+  ]
+}

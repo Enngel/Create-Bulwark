@@ -1,0 +1,106 @@
+{
+  "name": "Reactor de campo",
+  "icon": "create_bulwark:field_reactor_console",
+  "category": "create_bulwark:modules",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_reactor_console",
+      "text": "Quema combustible procesado y alimenta campos de escudo, y nada más: ningún cable ni otra máquina puede sacarle energía.$(br2)No empieces por él: para un generador pequeño o mediano bastan el carbón o unas pocas dinamos de campo. Un reactor compensa a partir del grande, o cuando un campo necesita más de unos 1000 FE por tick."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "Una etapa",
+      "text": "Una base, de uno a tres canales de combustible, un accionador de barras encima y carcasas alrededor. La consola va en el centro de un lado.",
+      "multiblock": {
+        "mapping": {
+          "C": "create_bulwark:reactor_casing",
+          "0": "create_bulwark:reactor_casing",
+          "F": "create_bulwark:reactor_fuel_channel",
+          "D": "create_bulwark:reactor_rod_drive",
+          "O": "create_bulwark:field_reactor_console[facing=south]"
+        },
+        "pattern": [
+          [
+            "CCC",
+            "CDC",
+            "CCC"
+          ],
+          [
+            "CCC",
+            "CFC",
+            "COC"
+          ],
+          [
+            "CCC",
+            "C0C",
+            "CCC"
+          ]
+        ]
+      }
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mira una consola sin terminar con las gafas: los contornos muestran cada bloque que falta, y los rojos, un bloque equivocado.$(br2)Una, dos o tres $(thing)etapas$() dan 1, 2,5 y 5 veces la producción, y 1, 2 y 3,2 veces el calor.$(br2)Las máquinas van por fuera, en cualquier capa, mirando hacia afuera."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:reactor_fuel_injector",
+      "text": "Recibe combustible y entrega combustible gastado, a mano, con embudo o ducto. La mano vacía saca el gastado. Si no queda sitio para él, el reactor se para."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:reactor_circulator",
+      "text": "Mueve 1 mB de agua por tick por cada 4 RPM. El agua se evapora, así que no dejes que falte. Se abre a 500 °C.$(br2)Las $(item)aletas de radiador$() en la carcasa también enfrían, hasta 16, si ningún campo las usa."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:reactor_field_coupling",
+      "text": "Une el reactor a un campo, por un $(item)bus de campo$() o justo al lado de un generador. No usa ranura de módulo. Con varios acoplamientos, la caja del frente decide quién va primero."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Briqueta de ascuas$(): 20 000 FE por tick con una etapa. Lenta y fría, pero deja escoria en el núcleo.$(br2)$(thing)Barra revestida$(): 32 veces más. Sigue la demanda en medio minuto.$(br2)$(thing)Barra resonante$(): 1000 veces más y muy rápida. Nunca baja de un cuarto, y sigue caliente después de parar."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Las barras siguen lo que piden los campos. Cuando están llenos, el reactor queda en espera y no quema nada.$(br2)Un núcleo frío se calienta primero hasta 250 °C. Un $(item)quemador de blaze$() encendido bajo el centro de la base lo acelera.$(br2)La escoria se limpia sola con el reactor parado, por debajo de 150 °C y con un circulador girando y con agua."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Por encima de 850 °C la producción baja. A 1000 °C el reactor hace una $(thing)parada de emergencia$(): caen las barras, se abren las válvulas y se pierde el combustible del núcleo. No daña nada alrededor. Arranca de nuevo por debajo de 350 °C.$(br2)Tras tres paradas de emergencia en diez minutos de marcha queda apagado hasta que hagas clic derecho en la consola."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Una señal en la consola o en el accionador suelta las barras al instante. La caja inferior de la consola lo cambia: funcionar solo con señal o seguir su fuerza. La caja superior limita la producción.$(br2)Haz clic derecho en la consola con la mano vacía para pararlo con su palanca."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Los comparadores leen la temperatura en la consola (12 o más es demasiado), el combustible en el inyector, el agua en el circulador y la carga en el acoplamiento.$(br2)Los enlaces de visualización muestran estado, temperatura, producción y combustible. Los ordenadores lo ven como $(thing)bulwark_reactor$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:field_reactor_console",
+      "recipe2": "create_bulwark:reactor_casing",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:reactor_fuel_channel",
+      "recipe2": "create_bulwark:reactor_rod_drive",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:reactor_fuel_injector",
+      "recipe2": "create_bulwark:reactor_circulator",
+      "text": ""
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:reactor_field_coupling",
+      "text": ""
+    }
+  ]
+}

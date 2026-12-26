@@ -1,0 +1,26 @@
+{
+  "name": "Acople de amarre",
+  "icon": "create_bulwark:mooring_coupler",
+  "category": "create_bulwark:modules",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:mooring_coupler",
+      "text": "Llena el campo de una nave atracada desde tu base. Pon un acople en el $(item)Bus de campo$() de cada campo, con los enchufes mirándose."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cuando los dos están quietos a menos de 8 bloques durante 2 segundos, una manguera los une. Una base da FE a una nave. Dos naves, o dos bases, reparten hasta igualar sus reservas. La manguera se suelta cuando la nave se va."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Salen hasta 2.000 FE/t y se pierde un 10 % por el camino. Quien da siempre conserva un cuarto de su reserva. Solo te da FE un campo cuyo dueño confía en ti. Gira la caja de valor para elegir $(thing)Solo dar$(), $(thing)Solo recibir$() o $(thing)Apagado$(). Un comparador marca 15 mientras pasa FE."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "create_bulwark:mooring_coupler",
+      "text": ""
+    }
+  ]
+}

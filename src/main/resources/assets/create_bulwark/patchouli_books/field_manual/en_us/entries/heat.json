@@ -1,0 +1,12 @@
+{
+  "name": "Coil temperature",
+  "icon": "create_bulwark:radiator_fins",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Coils heat up with load and hits (lasers and fire much more than arrows). Warm 90 °C: slower regen. Hot 140 °C: no regen, -20 % max. Overheat 190 °C for 5 s, or 240 °C: collapse."
+    }
+  ]
+}

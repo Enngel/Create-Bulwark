@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "RER",
+    "QCQ",
+    "RER"
+  ],
+  "key": {
+    "R": {
+      "item": "create_bulwark:resonant_brass_ingot"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "Q": {
+      "item": "create:polished_rose_quartz"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "create_bulwark:small_shield_generator"
+  }
+}

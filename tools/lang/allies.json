@@ -1,0 +1,14 @@
+{
+  "en_us": {
+    "create_bulwark.passage.allies": "Your team",
+    "create_bulwark.passage.allies.pass": "always crosses",
+    "create_bulwark.passage.allies.rules": "follows the rules",
+    "create_bulwark.passage.allies_tip": "Always crosses: you (the field's owner) and your team pass whatever the gates say, together with your tamed pets and the vehicles you ride. Teams: FTB Teams, Open Parties and Claims (your party and its allies) or vanilla scoreboard teams. The owner is whoever placed the generator; for older fields, whoever first applies passage rules here."
+  },
+  "es_es": {
+    "create_bulwark.passage.allies": "Tu equipo",
+    "create_bulwark.passage.allies.pass": "siempre cruza",
+    "create_bulwark.passage.allies.rules": "sigue las reglas",
+    "create_bulwark.passage.allies_tip": "Siempre cruza: tú (el dueño del campo) y tu equipo pasáis digan lo que digan las compuertas, con vuestras mascotas domadas y los vehículos en que vais. Equipos: FTB Teams, Open Parties and Claims (tu grupo y sus aliados) o los equipos de marcador de vanilla. El dueño es quien colocó el generador; en campos antiguos, el primero que aplique aquí reglas de paso."
+  }
+}

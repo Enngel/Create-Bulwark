@@ -1,0 +1,12 @@
+{
+  "name": "Damage types",
+  "icon": "minecraft:arrow",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Each projectile has a damage type: kinetic, explosive, piercing, thermal, energy, shrapnel… Big Cannons shells, Gunsmithing bullets and vanilla projectiles all have profiles. Hits at a shallow angle do less damage."
+    }
+  ]
+}

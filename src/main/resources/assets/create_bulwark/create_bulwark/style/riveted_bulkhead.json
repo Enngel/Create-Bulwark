@@ -1,0 +1,10 @@
+{
+  "$schema": "../../../../../../../docs/schema/style.schema.json",
+  "schema": 1,
+  "name": "style.create_bulwark.riveted_bulkhead",
+  "pattern": "create_bulwark:riveted_bulkhead",
+  "animation": "create_bulwark:riveted_bulkhead",
+  "reactions": "create_bulwark:riveted_bulkhead",
+  "card_color": "#828784",
+  "exposure": 1.0
+}

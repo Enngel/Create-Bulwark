@@ -1,0 +1,17 @@
+{
+  "name": "Small Shield Generator",
+  "icon": "create_bulwark:small_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:small_shield_generator",
+      "text": "The first tier, and the one to start with. $(thing)4,000 integrity$() and $(thing)4 %/s$() regeneration paid from its own FE store, strength up to $(thing)x3$(), radius $(thing)1 to 64 blocks$() (8 by default), up to $(thing)8 modules$(). Cost factor $(thing)0.80$(): the highest; each class above pays less for the same shield."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Craft: $(item)Brass Casing$() in the middle, $(item)Resonant Brass$() in the corners, $(item)Polished Rose Quartz$() on the sides and $(item)Electron Tubes$() above and below. A redstone signal switches it on. It runs on FE or on furnace fuel: one coal holds the default 8-block dome for about a minute. After a collapse it is back in 5 seconds (3 s down, then 2 s of cold start in which it is already up)."
+    }
+  ]
+}

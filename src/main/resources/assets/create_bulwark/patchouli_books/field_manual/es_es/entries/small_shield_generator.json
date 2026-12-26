@@ -1,0 +1,17 @@
+{
+  "name": "Generador de escudo pequeño",
+  "icon": "create_bulwark:small_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:small_shield_generator",
+      "text": "El primer nivel, con el que se empieza. $(thing)4.000 de integridad$() y $(thing)4 %/s$() de regeneración pagada con su propia reserva de FE, fuerza hasta $(thing)x3$(), radio de $(thing)1 a 64 bloques$() (8 por defecto), hasta $(thing)8 módulos$(). Factor de coste $(thing)0,80$(): el más alto; cada clase superior paga menos por el mismo escudo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Receta: $(item)Revestimiento de latón$() en el centro, $(item)Latón resonante$() en las esquinas, $(item)Cuarzo rosa pulido$() a los lados y $(item)Tubos de electrones$() arriba y abajo. Una señal de redstone lo enciende. Funciona con FE o con combustible de horno: un carbón mantiene la cúpula de 8 bloques por defecto durante cerca de un minuto. Tras un colapso vuelve en 5 segundos (3 s caído y luego 2 s de arranque en frío en los que ya está en pie)."
+    }
+  ]
+}

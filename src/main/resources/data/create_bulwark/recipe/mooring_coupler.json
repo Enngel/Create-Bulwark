@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WPW",
+    "FCF",
+    "IBI"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:chain"
+    },
+    "P": {
+      "item": "create:sticker"
+    },
+    "F": {
+      "item": "create_bulwark:field_coil"
+    },
+    "C": {
+      "item": "create_bulwark:field_energy_port"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "B": {
+      "item": "create:brass_casing"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:mooring_coupler",
+    "count": 1
+  }
+}

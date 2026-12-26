@@ -1,0 +1,175 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/reactor_field_coupling.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/reactor_field_coupling",
+    "particle": "create_bulwark:block/machine/reactor_field_coupling"
+  },
+  "elements": [
+    {
+      "name": "glow_a",
+      "from": [
+        2.8,
+        5.8461,
+        5.5
+      ],
+      "to": [
+        13.2,
+        10.1539,
+        11
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0.25,
+            8.75,
+            1.75,
+            10
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.25,
+            8.75,
+            1.75,
+            10
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "glow_b1",
+      "from": [
+        5.8461,
+        2.8,
+        5.5
+      ],
+      "to": [
+        10.1539,
+        5.8461,
+        11
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            12.75,
+            4.5,
+            14,
+            6
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "glow_b2",
+      "from": [
+        5.8461,
+        10.1539,
+        5.5
+      ],
+      "to": [
+        10.1539,
+        13.2,
+        11
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            14.5,
+            4.5,
+            15.75,
+            6
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "glow_c",
+      "from": [
+        2.8,
+        5.8461,
+        5.53
+      ],
+      "to": [
+        13.2,
+        10.1539,
+        10.97
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          8.25
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            0.25,
+            8.75,
+            1.75,
+            10
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.25,
+            8.75,
+            1.75,
+            10
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "glow_d",
+      "from": [
+        5.8461,
+        2.8,
+        5.56
+      ],
+      "to": [
+        10.1539,
+        13.2,
+        10.94
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          8,
+          8,
+          8.25
+        ]
+      },
+      "faces": {
+        "up": {
+          "uv": [
+            14.5,
+            4.5,
+            15.75,
+            6
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            12.75,
+            4.5,
+            14,
+            6
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

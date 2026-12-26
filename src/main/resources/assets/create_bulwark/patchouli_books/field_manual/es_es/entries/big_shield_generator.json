@@ -1,0 +1,25 @@
+{
+  "name": "Generador de escudo grande",
+  "icon": "create_bulwark:big_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:big_shield_generator",
+      "text": "$(thing)16.000 de integridad$() y $(thing)2,5 %/s$() de regeneración, fuerza hasta $(thing)x8$(), radio de $(thing)16 a 128 bloques$() (32 por defecto), hasta $(thing)24 módulos$(). Factor de coste $(thing)0,62$(): cada clase superior paga menos por el mismo escudo, cada inferior más."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Es una máquina de $(thing)3 x 3 x 2$(): necesita libre el área de 3 x 3 a su alrededor y la capa de encima. Cada bloque es el generador: la redstone en cualquier cara exterior lo enciende, y cables de FE, embudos, gafas, enlaces de pantalla y ordenadores funcionan en cualquiera. Romper cualquier bloque suelta el generador; los módulos de su bus se quedan donde están."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Energía$(): sin módulos a x1 y radio máximo consume unos $(thing)122.869 FE/t$(); a fuerza máxima con todas las ranuras en matrices, unos $(thing)6.950.525 FE/t$(). Su cuerpo acepta hasta 20.000 FE por tick; cada $(item)Puerto de energía del campo$() de su bus suma su propio caudal. Tras un colapso: 8 s caído y luego 4 s de arranque en frío, en los que el campo ya está en pie y recupera su integridad."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Receta: arriba: $(item)Latón resonante$() + $(item)Matrices de integridad$(); en medio: $(item)Mecanismos de precisión$() + $(item)el Generador de escudo mediano$(); abajo: $(item)Revestimiento de latón$() + $(item)Bloques de latón$()."
+    }
+  ]
+}

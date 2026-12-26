@@ -1,0 +1,65 @@
+hud off
+cmd time set 5000
+cmd gamemode creative
+cam 3 -58 3 0 -60 0
+wait 8
+cmd item replace entity @s weapon.mainhand with create_bulwark:medium_shield_generator
+wait 3
+use 0 -61 0 up
+wait 4
+cmd setblock 0 -61 0 minecraft:redstone_block
+cmd setblock 1 -60 0 create_bulwark:field_bus
+cam 9 -58 3 8 -60 0
+wait 8
+cmd item replace entity @s weapon.mainhand with create_bulwark:medium_shield_generator
+wait 3
+use 8 -61 0 up
+wait 4
+cmd setblock 8 -61 0 minecraft:redstone_block
+cmd setblock 7 -60 0 create_bulwark:field_bus
+fe 0 -60 0 5000000
+fe 8 -60 0 5000000
+wait 260
+fe 8 -60 0 0
+fe 0 -60 0 0
+wait 40
+field 0 -60 0
+field 8 -60 0
+wait 40
+field 0 -60 0
+field 8 -60 0
+fe 0 -60 0 5000000
+cmd setblock 2 -60 0 create_bulwark:mooring_coupler[facing=east]
+cmd setblock 6 -60 0 create_bulwark:mooring_coupler[facing=west]
+cmd item replace entity @s armor.head with create:goggles
+cam 2.6 -58.8 2.2 2.5 -59.6 0.3
+wait 60
+cmd data merge block 8 -60 0 {create_bulwark:{FeStored:20000.0d}}
+wait 5
+field 8 -60 0
+wait 40
+field 8 -60 0
+snap x_giving
+wait 40
+field 8 -60 0
+fe 0 -60 0 0
+cmd data merge block 2 -60 0 {ScrollValue:1}
+cmd data merge block 0 -60 0 {create_bulwark:{FeStored:100000.0d}}
+cmd data merge block 8 -60 0 {create_bulwark:{FeStored:150000.0d}}
+wait 5
+field 0 -60 0
+field 8 -60 0
+wait 40
+field 0 -60 0
+field 8 -60 0
+snap x_reserve
+cmd data merge block 0 -60 0 {create_bulwark:{FeStored:250000.0d}}
+cmd data merge block 8 -60 0 {"neoforge:attachments":{"create_bulwark:field_owner":[I;0,0,0,1]}}
+cmd data get block 8 -60 0 neoforge:attachments
+wait 40
+field 0 -60 0
+field 8 -60 0
+wait 40
+field 0 -60 0
+field 8 -60 0
+snap x_foreign

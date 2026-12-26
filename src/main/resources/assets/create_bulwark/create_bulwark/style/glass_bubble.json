@@ -1,0 +1,10 @@
+{
+  "$schema": "../../../../../../../docs/schema/style.schema.json",
+  "schema": 1,
+  "name": "style.create_bulwark.glass_bubble",
+  "pattern": "create_bulwark:glass_bubble",
+  "animation": "create_bulwark:glass_bubble",
+  "reactions": "create_bulwark:glass_bubble",
+  "card_color": "#D0EAE9",
+  "exposure": 1.1
+}

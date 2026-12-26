@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "match": {
+        "entity": "minecraft:arrow"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 4,
+      "speed_reference": 3.0,
+      "speed_exponent": 2.0
+    },
+    {
+      "match": {
+        "entity": "minecraft:spectral_arrow"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 4,
+      "speed_reference": 3.0,
+      "speed_exponent": 2.0
+    },
+    {
+      "match": {
+        "entity": "minecraft:trident"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 12,
+      "speed_reference": 2.5,
+      "speed_exponent": 2.0
+    },
+    {
+      "match": {
+        "entity": "minecraft:small_fireball"
+      },
+      "damage_type": "create_bulwark:thermal",
+      "damage": 10
+    },
+    {
+      "match": {
+        "entity": "minecraft:fireball"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 60,
+      "on_shield": "impact"
+    },
+    {
+      "match": {
+        "entity": "minecraft:wither_skull"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 120,
+      "on_shield": "impact"
+    },
+    {
+      "match": {
+        "entity": "minecraft:dragon_fireball"
+      },
+      "damage_type": "create_bulwark:arcane",
+      "damage": 80,
+      "on_shield": "impact"
+    },
+    {
+      "match": {
+        "entity": "minecraft:shulker_bullet"
+      },
+      "damage_type": "create_bulwark:energy",
+      "damage": 8
+    },
+    {
+      "match": {
+        "entity": "minecraft:llama_spit"
+      },
+      "damage_type": "create_bulwark:fluid",
+      "damage": 1
+    },
+    {
+      "match": {
+        "entity": "minecraft:snowball"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 0.5
+    },
+    {
+      "match": {
+        "entity": "minecraft:egg"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 0.5
+    },
+    {
+      "match": {
+        "entity": "minecraft:ender_pearl"
+      },
+      "damage_type": "create_bulwark:kinetic",
+      "damage": 1
+    },
+    {
+      "match": {
+        "entity": "minecraft:potion"
+      },
+      "damage_type": "create_bulwark:fluid",
+      "damage": 2
+    },
+    {
+      "match": {
+        "entity": "minecraft:firework_rocket"
+      },
+      "damage_type": "create_bulwark:explosive",
+      "damage": 30,
+      "on_shield": "impact"
+    },
+    {
+      "match": {
+        "entity": "minecraft:wind_charge"
+      },
+      "damage_type": "create_bulwark:impact",
+      "damage": 6,
+      "on_shield": "impact"
+    },
+    {
+      "match": {
+        "entity": "minecraft:breeze_wind_charge"
+      },
+      "damage_type": "create_bulwark:impact",
+      "damage": 8,
+      "on_shield": "impact"
+    }
+  ]
+}

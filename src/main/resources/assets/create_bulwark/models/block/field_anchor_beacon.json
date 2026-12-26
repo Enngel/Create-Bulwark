@@ -1,0 +1,61 @@
+{
+  "credit": "Create: Bulwark (Enngel_0) - source art/blockbench/machines/field_anchor.bbmodel",
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "create_bulwark:block/machine/field_anchor",
+    "particle": "create_bulwark:block/machine/field_anchor"
+  },
+  "elements": [
+    {
+      "name": "beacon__lamp",
+      "from": [
+        11.6,
+        13.4,
+        12.1
+      ],
+      "to": [
+        13.4,
+        15.2,
+        13.9
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1.25,
+            7,
+            1.75,
+            7.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            1.25,
+            7,
+            1.75,
+            7.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            1.25,
+            7,
+            1.75,
+            7.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            1.25,
+            7,
+            1.75,
+            7.5
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ]
+}

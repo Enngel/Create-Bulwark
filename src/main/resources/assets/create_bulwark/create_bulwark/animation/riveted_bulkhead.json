@@ -1,0 +1,440 @@
+{
+  "$schema": "../../../../../../../docs/schema/animation.schema.json",
+  "schema": 1,
+  "crossfade": 6,
+  "states": {
+    "spool_up": {
+      "duration": 30,
+      "tracks": {
+        "scale": [
+          [
+            0,
+            1.15
+          ],
+          [
+            30,
+            1.0,
+            "ease_out_bounce"
+          ]
+        ],
+        "opacity": [
+          [
+            0,
+            0.0
+          ],
+          [
+            10,
+            1.0
+          ]
+        ]
+      }
+    },
+    "idle": {
+      "loop": true,
+      "duration": 80,
+      "tracks": {
+        "emissive": [
+          [
+            0,
+            0.92
+          ],
+          [
+            40,
+            1.12,
+            "ease_in_out_sine"
+          ],
+          [
+            80,
+            0.92
+          ]
+        ],
+        "noise_amplitude": [
+          [
+            0,
+            0.008
+          ],
+          [
+            20,
+            0.022,
+            "ease_in_out_sine"
+          ],
+          [
+            40,
+            0.008
+          ],
+          [
+            60,
+            0.022,
+            "ease_in_out_sine"
+          ],
+          [
+            80,
+            0.008
+          ]
+        ]
+      }
+    },
+    "strained": {
+      "loop": true,
+      "duration": 40,
+      "tracks": {
+        "opacity": [
+          [
+            0,
+            1.0
+          ],
+          [
+            5,
+            0.88,
+            "ease_out_cubic"
+          ],
+          [
+            8,
+            1.0,
+            "ease_out_cubic"
+          ],
+          [
+            28,
+            0.82,
+            "ease_out_cubic"
+          ],
+          [
+            34,
+            1.0,
+            "ease_out_cubic"
+          ],
+          [
+            40,
+            1.0
+          ]
+        ],
+        "emissive": [
+          [
+            0,
+            1.0
+          ],
+          [
+            10,
+            1.18,
+            "ease_in_out_sine"
+          ],
+          [
+            20,
+            0.94,
+            "ease_in_out_sine"
+          ],
+          [
+            30,
+            1.16,
+            "ease_in_out_sine"
+          ],
+          [
+            40,
+            1.0
+          ]
+        ],
+        "noise_amplitude": [
+          [
+            0,
+            0.025
+          ],
+          [
+            20,
+            0.075,
+            "ease_in_out_sine"
+          ],
+          [
+            40,
+            0.025
+          ]
+        ]
+      }
+    },
+    "critical": {
+      "loop": true,
+      "duration": 40,
+      "tracks": {
+        "opacity": [
+          [
+            0,
+            1.0
+          ],
+          [
+            2,
+            1.06,
+            "ease_out_cubic"
+          ],
+          [
+            5,
+            0.9,
+            "ease_in_out_sine"
+          ],
+          [
+            8,
+            1.04,
+            "ease_out_cubic"
+          ],
+          [
+            13,
+            0.86,
+            "ease_in_out_sine"
+          ],
+          [
+            40,
+            0.92,
+            "ease_in_out_sine"
+          ]
+        ],
+        "emissive": [
+          [
+            0,
+            0.92
+          ],
+          [
+            2,
+            1.5,
+            "ease_out_cubic"
+          ],
+          [
+            5,
+            1.0,
+            "ease_in_out_sine"
+          ],
+          [
+            8,
+            1.32,
+            "ease_out_cubic"
+          ],
+          [
+            13,
+            0.9,
+            "ease_in_out_sine"
+          ],
+          [
+            40,
+            0.92
+          ]
+        ],
+        "noise_amplitude": [
+          [
+            0,
+            0.05
+          ],
+          [
+            2,
+            0.12,
+            "ease_out_cubic"
+          ],
+          [
+            9,
+            0.07,
+            "ease_in_out_sine"
+          ],
+          [
+            40,
+            0.05
+          ]
+        ]
+      },
+      "events": [
+        {
+          "at": 0,
+          "sound": "@critical",
+          "volume": 0.7
+        },
+        {
+          "at": 2,
+          "particles": "minecraft:electric_spark",
+          "count": 5,
+          "where": "surface_random"
+        }
+      ]
+    },
+    "collapse": {
+      "duration": 24,
+      "tracks": {
+        "opacity": [
+          [
+            0,
+            1.6
+          ],
+          [
+            24,
+            0.0,
+            "ease_in_expo"
+          ]
+        ],
+        "noise_amplitude": [
+          [
+            0,
+            0.0
+          ],
+          [
+            10,
+            0.6
+          ]
+        ],
+        "scale": [
+          [
+            0,
+            1.0
+          ],
+          [
+            24,
+            1.08,
+            "ease_out_quad"
+          ]
+        ]
+      }
+    },
+    "cold_start": {
+      "duration": 120,
+      "tracks": {
+        "sweep": [
+          [
+            0,
+            0.0
+          ],
+          [
+            120,
+            1.0
+          ]
+        ],
+        "opacity": [
+          [
+            0,
+            0.22
+          ],
+          [
+            28,
+            0.52,
+            "ease_out_cubic"
+          ],
+          [
+            120,
+            1.0,
+            "ease_in_out_sine"
+          ]
+        ],
+        "emissive": [
+          [
+            0,
+            0.42
+          ],
+          [
+            64,
+            0.72,
+            "ease_in_out_sine"
+          ],
+          [
+            120,
+            1.0
+          ]
+        ],
+        "noise_amplitude": [
+          [
+            0,
+            0.014
+          ],
+          [
+            120,
+            0.01
+          ]
+        ]
+      }
+    },
+    "shutdown": {
+      "duration": 18,
+      "tracks": {
+        "opacity": [
+          [
+            0,
+            1.0
+          ],
+          [
+            18,
+            0.0,
+            "ease_in_cubic"
+          ]
+        ],
+        "scale": [
+          [
+            0,
+            1.0
+          ],
+          [
+            18,
+            0.94,
+            "ease_in_cubic"
+          ]
+        ],
+        "noise_amplitude": [
+          [
+            0,
+            0.02
+          ],
+          [
+            5,
+            0.08,
+            "ease_out_cubic"
+          ],
+          [
+            18,
+            0.0
+          ]
+        ]
+      }
+    },
+    "standby": {
+      "loop": true,
+      "duration": 120,
+      "tracks": {
+        "opacity": [
+          [
+            0,
+            0.12
+          ],
+          [
+            60,
+            0.2,
+            "ease_in_out_sine"
+          ],
+          [
+            120,
+            0.12
+          ]
+        ],
+        "emissive": [
+          [
+            0,
+            0.55
+          ],
+          [
+            60,
+            0.72,
+            "ease_in_out_sine"
+          ],
+          [
+            120,
+            0.55
+          ]
+        ],
+        "noise_amplitude": [
+          [
+            0,
+            0.006
+          ],
+          [
+            60,
+            0.012,
+            "ease_in_out_sine"
+          ],
+          [
+            120,
+            0.006
+          ]
+        ]
+      }
+    }
+  }
+}

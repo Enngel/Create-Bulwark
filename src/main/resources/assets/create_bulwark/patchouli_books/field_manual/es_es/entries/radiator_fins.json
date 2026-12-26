@@ -1,0 +1,13 @@
+{
+  "name": "Aletas de radiador",
+  "icon": "create_bulwark:radiator_fins",
+  "category": "create_bulwark:modules",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:radiator_fins",
+      "text": "Enfría las bobinas. Cada cara al aire enfría más, así que no las entierres."
+    }
+  ]
+}

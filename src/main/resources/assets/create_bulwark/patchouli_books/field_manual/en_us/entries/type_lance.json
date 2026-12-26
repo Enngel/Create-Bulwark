@@ -1,0 +1,13 @@
+{
+  "name": "Lance",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protects$(): the front cone only.$(br2)$(2)+ A pointed shield spear where the lens points: its slope deflects shots, strongest per block$()$(br2)$(4)- Only the front: the rear and sides are open; runs hot (x1.2); rim takes x1.3$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

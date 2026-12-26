@@ -1,0 +1,13 @@
+{
+  "name": "Relé de amenazas",
+  "icon": "create_bulwark:threat_relay",
+  "category": "create_bulwark:modules",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:threat_relay",
+      "text": "Colócalo tocando un Controlador de red de $(item)Create Radar$() (o un radar o monitor de esa red) y en el Bus de campo. Los hostiles a 128 bloques levantan el campo; con solo aliados, o nadie durante 30 s, el campo pasa a espera."
+    }
+  ]
+}

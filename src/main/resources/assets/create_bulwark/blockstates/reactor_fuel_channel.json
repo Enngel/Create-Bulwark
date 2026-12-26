@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "create_bulwark:block/reactor_fuel_channel"
+      }
+    },
+    {
+      "when": {
+        "formed": "false"
+      },
+      "apply": {
+        "model": "create_bulwark:block/reactor_absorbers"
+      }
+    }
+  ]
+}

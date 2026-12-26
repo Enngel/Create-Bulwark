@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "order": 6,
+  "coverage": "full",
+  "shape": {
+    "ground": "capsule",
+    "ship": "capsule"
+  },
+  "modifiers": {
+    "integrity": 1.1,
+    "regen": 1.1
+  },
+  "resist": {},
+  "style": "create_bulwark:riveted_bulkhead",
+  "weak_zone": {
+    "zone": "cap_end",
+    "multiplier": 1.3
+  },
+  "enabled": false,
+  "fallback": "create_bulwark:bubble"
+}

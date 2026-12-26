@@ -1,0 +1,19 @@
+jar old
+include old_world.txt
+config capacitorFc = 25000.0
+config lockoutTicks = 300
+config accessCreativeBypass = false
+include old_world_checks.txt
+expect state=(OFFLINE|STANDBY) <- execute positioned 30 -60 8 run bulwark inspect
+expect state=(OFFLINE|STANDBY) <- execute positioned 8 -59 40 run bulwark inspect
+jar new
+include old_world_checks.txt
+expect state=(OFFLINE|STANDBY) <- execute positioned 30 -60 8 run bulwark inspect
+expect state=(OFFLINE|STANDBY) <- execute positioned 8 -59 40 run bulwark inspect
+config capacitorFc is 25000.0
+config lockoutTicks is 300
+config accessCreativeBypass is false
+setblock 33 -60 8 minecraft:air
+setblock 58 -61 8 minecraft:stone
+await 60 state=(ONLINE|STRAINED|CRITICAL|COLD_START) <- execute positioned 30 -60 8 run bulwark inspect
+await 60 state=(OFFLINE|STANDBY) <- execute positioned 52 -60 8 run bulwark inspect

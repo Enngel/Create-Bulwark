@@ -1,0 +1,25 @@
+{
+  "name": "Big Shield Generator",
+  "icon": "create_bulwark:big_shield_generator",
+  "category": "create_bulwark:basics",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:big_shield_generator",
+      "text": "$(thing)16,000 integrity$() and $(thing)2.5 %/s$() regeneration, strength up to $(thing)x8$(), radius $(thing)16 to 128 blocks$() (32 by default), up to $(thing)24 modules$(). Cost factor $(thing)0.62$(): each class above pays less for the same shield, each class below more."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "It is a $(thing)3 x 3 x 2$() machine: it needs the 3 x 3 area around it and the layer above free. Every block of it is the generator: redstone on any outer face switches it on, and FE cables, funnels, goggles, Display Links and computers work on any of them. Breaking any block drops the generator; the modules on its bus stay where they are."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Power$(): a bare generator at x1 on its largest radius draws about $(thing)122,869 FE/t$(); at full strength with every slot on matrices about $(thing)6,950,525 FE/t$(). Its body takes up to 20,000 FE per tick; every $(item)Field Energy Port$() on its bus adds its own rate. After a collapse: 8 s down, then 4 s of cold start in which the field is already up and rebuilds its integrity."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Craft: top: $(item)Resonant Brass$() + $(item)Integrity Matrices$(); middle: $(item)Precision Mechanisms$() + $(item)the Medium Shield Generator$(); bottom: $(item)Brass Casing$() + $(item)Blocks of Brass$()."
+    }
+  ]
+}

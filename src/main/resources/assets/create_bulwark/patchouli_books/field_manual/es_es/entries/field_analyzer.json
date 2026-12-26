@@ -1,0 +1,17 @@
+{
+  "name": "Analizador de campo",
+  "icon": "create_bulwark:field_analyzer",
+  "category": "create_bulwark:control",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:field_analyzer",
+      "text": "El $(item)Analizador de campo$() se une al Bus de campo como un módulo pero $(thing)no ocupa ranura$(). Su cristal nixie muestra la $(thing)integridad$() y el $(thing)estado$() del campo, en rojo cuando está crítico o bloqueado."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clic derecho para la pantalla de datos: los últimos $(thing)60 segundos$() de integridad, pulso, FE y calor; el $(thing)mapa de brechas$() (32 paneles, de amarillo a rojo según su estrés, rojo vivo con una brecha abierta); el $(thing)mapa de sectores$(); y el $(thing)registro de daños$(), lo más nuevo arriba, con el lado, el origen y si aguantó."
+    }
+  ]
+}

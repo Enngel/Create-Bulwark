@@ -1,0 +1,13 @@
+{
+  "name": "Lanza",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): solo el cono frontal.$(br2)$(2)+ Una punta de escudo hacia donde apunta la lente: su inclinación desvía disparos, la más fuerte por bloque$()$(br2)$(4)- Solo el frente: la popa y los lados quedan abiertos; se calienta (x1,2); el borde recibe x1,3$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

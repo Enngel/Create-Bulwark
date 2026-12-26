@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "name": "Emerald Grid",
+  "pattern": "mypack:emerald_grid",
+  "extends": "create_bulwark:deflector_screen",
+  "card_color": "#4FBF5F"
+}

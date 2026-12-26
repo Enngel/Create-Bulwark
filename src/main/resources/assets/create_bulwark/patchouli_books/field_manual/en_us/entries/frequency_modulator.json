@@ -1,0 +1,17 @@
+{
+  "name": "Frequency Modulator",
+  "icon": "create_bulwark:frequency_modulator",
+  "category": "create_bulwark:modules",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:frequency_modulator",
+      "text": "Right-click its upper half with an item and its lower half with another: that pair is the field's $(thing)frequency$(). Shots fired from inside another field on the same frequency pass without damage if this field accepts that field's owner and, when it is known, whoever fired: you, your allies and the people this field trusts."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Known crystals have a role without being consumed: one $(item)Amethyst Shard$() raises maximum integrity by 10 %, while Rose Quartz raises regeneration by 10 %. They remain in the modulator and also keep its frequency."
+    }
+  ]
+}

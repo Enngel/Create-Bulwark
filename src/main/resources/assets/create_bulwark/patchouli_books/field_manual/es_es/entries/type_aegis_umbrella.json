@@ -1,0 +1,13 @@
+{
+  "name": "Paraguas égida",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): solo desde arriba.$(br2)$(2)+ Un techo siempre hacia el cielo, contra artillería y ataques aéreos: aguanta explosiones y se regenera rápido$()$(br2)$(4)- Los lados y la parte de abajo quedan abiertos al fuego directo$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

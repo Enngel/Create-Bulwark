@@ -1,0 +1,13 @@
+{
+  "name": "Capa espejo",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): todo lo que queda dentro.$(br2)$(2)+ Devuelve los disparos bloqueados a quien los disparó$()$(br2)$(4)- Cada disparo devuelto cuesta x1,3 de integridad; láseres y energía la funden (x1,5 / x1,3)$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}

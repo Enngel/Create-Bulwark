@@ -1,0 +1,6 @@
+{
+  "name": "Módulos",
+  "description": "Cada bloque que puedes conectar a un núcleo.",
+  "icon": "create_bulwark:field_dynamo",
+  "sortnum": 1
+}

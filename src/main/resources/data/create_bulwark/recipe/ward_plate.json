@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BGB",
+    "FMF",
+    "SSS"
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "G": {
+      "item": "create:polished_rose_quartz"
+    },
+    "F": {
+      "item": "create_bulwark:field_coil"
+    },
+    "M": {
+      "item": "create_bulwark:integrity_matrix"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    }
+  },
+  "result": {
+    "id": "create_bulwark:ward_plate",
+    "count": 1
+  }
+}

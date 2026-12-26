@@ -1,0 +1,13 @@
+{
+  "name": "Pattern Projector",
+  "icon": "create_bulwark:pattern_projector",
+  "category": "create_bulwark:modules",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "create_bulwark:pattern_projector",
+      "text": "Decides how the field $(thing)looks$(): put a $(item)Style Card$() in it and the field takes the card's style. Colour, intensity, speed and texture scale (look only) are set at the $(item)Field Architect's Table$(), $(thing)Look$() tab. Sneak and right-click with an empty hand to take the card out."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Dual resonance",
+  "icon": "minecraft:amethyst_shard",
+  "category": "create_bulwark:mechanics",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Dual resonance$(): feed the core with rotation $(l)and$() a crystal/fuel/FE source at the same time. It gives $(thing)x1.75$() integrity and regenerates $(thing)x1.5$(). A fuel/FE source without rotation gives half regen."
+    }
+  ]
+}

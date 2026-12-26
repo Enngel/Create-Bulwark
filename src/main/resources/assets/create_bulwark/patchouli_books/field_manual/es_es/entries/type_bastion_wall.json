@@ -1,0 +1,13 @@
+{
+  "name": "Muro bastión",
+  "icon": "create_bulwark:shape_card",
+  "category": "create_bulwark:shapes",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Protege$(): un lado (hacia donde apunta la lente). Solo en tierra.$(br2)$(2)+ Un muro alto y plano hacia donde apunta la lente: muy fuerte y muy barato$()$(br2)$(4)- Solo un lado: lo que llega por los flancos, por detrás o desde arriba lo rodea; los bordes reciben x1,3$()"
+    }
+  ],
+  "flag": "create_bulwark:disabled_shield_types"
+}
