@@ -94,8 +94,6 @@ Enngel_0
 
 ## License
 
-[MIT](LICENSE): use it, change it, share it and put it in modpacks, and keep the licence text with it.
-
-One exception: 40 sound files contain a layer cut from Pixabay recordings. The MIT licence does not cover those files. You may share them as part of this mod, but not as a sound collection; [SOUND_CREDITS.md](SOUND_CREDITS.md) names them and shows how to build the mod without them.
+[ALL RIGHTS RESERVED]: You can use it on your modpack.
 
 Bulwark is an independent addon. It is not made or approved by the authors of Create, Sable or Minecraft. The mods it works with are not included and keep their own licences.
